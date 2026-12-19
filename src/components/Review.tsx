@@ -153,6 +153,11 @@ function ReviewCard({ word, revealed }: { word: Word; revealed: boolean }) {
       {!revealed && <div className="hint">提示：{firstMeaning}</div>}
       {revealed && (
         <>
+          {canSpeak() && (
+            <button className="link-btn" onClick={() => speak(context.sentence)}>
+              🔊 朗讀整句
+            </button>
+          )}
           <div className="card-word small-word">{word.word}</div>
           {word.phonetic && <div className="phonetic">/{word.phonetic}/</div>}
           <Answer word={word} hideContexts />

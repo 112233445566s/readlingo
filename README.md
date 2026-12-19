@@ -9,6 +9,10 @@ A personal web app (PWA) for learning English by reading books.
 - FSRS spaced-repetition review that alternates word cards and fill-in-the-blank sentence cards.
 - Dark mode, adjustable font size and line spacing, and backup export / import.
 
+**v2 features**
+- Difficult-word marks: words rarer than the chosen vocabulary size get a dotted underline, and words from the word list get a light blue background. Words marked "I know this" are skipped.
+- Read aloud: reads sentence by sentence with highlighting, in continuous mode or shadowing mode (it pauses after each sentence so you can repeat it). You can choose the voice, the speed and the shadowing pause.
+
 ## Development
 
 ```

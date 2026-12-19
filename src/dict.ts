@@ -35,7 +35,7 @@ function shardOf(key: string): string {
 function loadShard(name: string): Promise<Record<string, RawEntry>> {
   let p = shardCache.get(name)
   if (!p) {
-    p = fetch(`${import.meta.env.BASE_URL}dict/${name}.json`)
+    p = fetch(dictUrl(`${name}.json`))
       .then((r) => (r.ok ? r.json() : {}))
       .catch(() => {
         shardCache.delete(name)
@@ -158,7 +158,7 @@ export async function lookup(text: string): Promise<LookupResult> {
 
 /** Fetch every shard so the dictionary works offline (the service worker caches them). */
 export async function prefetchAll(onProgress?: (done: number, total: number) => void) {
-  const res = await fetch(`${import.meta.env.BASE_URL}dict/index.json`)
+  const res = await fetch(dictUrl("index.json"))
   if (!res.ok) throw new Error('無法下載字典清單')
   const names: string[] = await res.json()
   let done = 0
@@ -171,4 +171,14 @@ export async function prefetchAll(onProgress?: (done: number, total: number) => 
     }
   }
   await Promise.all(Array.from({ length: 6 }, worker))
+}
+
+/**
+ * Dictionary files are cached forever by the service worker; bump this
+ * whenever scripts/build-dict.mjs output changes so devices fetch the new data.
+ */
+const DICT_VERSION = 2
+
+export function dictUrl(file: string): string {
+  return `${import.meta.env.BASE_URL}dict/${file}?v=${DICT_VERSION}`
 }

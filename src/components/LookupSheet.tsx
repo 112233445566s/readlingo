@@ -74,6 +74,12 @@ export default function LookupSheet({ state, onClose }: { state: LookupState; on
             </div>
           )}
 
+          {state.context?.sentence && canSpeak() && (
+            <button className="link-btn" onClick={() => speak(state.context!.sentence)}>
+              🔊 朗讀整句
+            </button>
+          )}
+
           <div className="sheet-actions">
             <span className="small muted">{known ? '✓ 已標記為認識' : '✓ 已加入生字本'}</span>
             {!known && (

@@ -8,6 +8,15 @@ export interface Settings {
   lineHeight: number
   newPerDay: number
   fontFamily: 'serif' | 'sans'
+  /** Estimated vocabulary size: words rarer than this rank are marked as difficult. */
+  vocabSize: number
+  highlightHard: boolean
+  highlightLearning: boolean
+  /** Name of the chosen English voice ('' = automatic). */
+  ttsVoice: string
+  ttsRate: number
+  /** Shadowing: pause after each sentence = sentence duration × this factor. */
+  shadowPause: number
 }
 
 const DEFAULTS: Settings = {
@@ -16,6 +25,12 @@ const DEFAULTS: Settings = {
   lineHeight: 1.7,
   newPerDay: 20,
   fontFamily: 'serif',
+  vocabSize: 5000,
+  highlightHard: true,
+  highlightLearning: true,
+  ttsVoice: '',
+  ttsRate: 0.9,
+  shadowPause: 1.3,
 }
 
 const KEY = 'readlingo.settings'

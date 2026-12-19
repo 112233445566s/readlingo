@@ -25,3 +25,7 @@ dist-ssr
 
 # Local Claude preview config
 .claude/
+
+# Personal books (never publish)
+book/
+*.epub

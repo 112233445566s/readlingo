@@ -15,6 +15,8 @@
   --good: #2f855a;
   --easy: #2b6cb0;
   --shadow: 0 8px 30px rgba(60, 40, 20, 0.14);
+  --learning-bg: #dcebf7;
+  --speaking-bg: #e3f1dc;
   --ui-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Noto Sans TC',
     'Microsoft JhengHei', sans-serif;
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Noto Serif', 'Noto Serif TC',
@@ -40,6 +42,8 @@
   --good: #5cc28a;
   --easy: #6aa6e8;
   --shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  --learning-bg: #23384a;
+  --speaking-bg: #2c4227;
   color-scheme: dark;
 }
 
@@ -491,9 +495,132 @@ h1 {
   margin-left: auto;
 }
 
+::highlight(hard) {
+  text-decoration: underline dotted var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+::highlight(learning) {
+  background-color: var(--learning-bg);
+}
+
+::highlight(speaking) {
+  background-color: var(--speaking-bg);
+}
+
 ::highlight(lookup) {
   background-color: var(--highlight);
   color: inherit;
+}
+
+.icon-btn.on {
+  background: var(--accent-soft);
+}
+
+.toggle {
+  width: 46px;
+  height: 28px;
+  border-radius: 14px;
+  border: none;
+  background: var(--border);
+  position: relative;
+  flex-shrink: 0;
+  transition: background 0.15s;
+}
+
+.toggle span {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s;
+}
+
+.toggle.on {
+  background: var(--accent);
+}
+
+.toggle.on span {
+  transform: translateX(18px);
+}
+
+/* ---------- Read aloud ---------- */
+
+.aloud-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 25;
+  max-width: 680px;
+  margin: 0 auto;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  border-radius: 16px 16px 0 0;
+  padding: 8px 12px calc(10px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.aloud-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.play-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-size: 1.3rem;
+}
+
+.seg-btn {
+  min-width: 56px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 0.9rem;
+}
+
+.shadow-prompt {
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+
+.shadow-timer {
+  height: 3px;
+  margin-top: 6px;
+  background: var(--accent);
+  border-radius: 2px;
+  transform-origin: left;
+  animation: shrink linear forwards;
+}
+
+@keyframes shrink {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+.selection-btn.raised {
+  bottom: calc(110px + env(safe-area-inset-bottom));
 }
 
 .panel {
@@ -887,6 +1014,17 @@ mark {
 .settings h2 {
   font-size: 1rem;
   margin: 12px 0 4px;
+}
+
+.select {
+  max-width: 60%;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
 }
 
 .preview {

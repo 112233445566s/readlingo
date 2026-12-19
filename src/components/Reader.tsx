@@ -5,6 +5,8 @@ import { lookup, type LookupResult } from '../dict'
 import { saveLookup } from '../words'
 import { updateSettings, useSettings } from '../settings'
 import LookupSheet from './LookupSheet'
+import ReadAloudBar, { PAUSE_EVENT } from './ReadAloudBar'
+import { useWordMarks } from './useWordMarks'
 
 export interface LookupState {
   loading: boolean
@@ -37,6 +39,8 @@ export default function Reader({ bookId }: { bookId: number }) {
 
   const chapters = content?.chapters ?? []
   const current = chapter !== null ? chapters[chapter] : undefined
+  const [aloud, setAloud] = useState(false)
+  const { hardCount } = useWordMarks(articleRef, current, settings)
 
   // Scroll to the saved paragraph once the chapter is rendered.
   useLayoutEffect(() => {
@@ -140,6 +144,7 @@ export default function Reader({ bookId }: { bookId: number }) {
       if (lookupState) closeLookup()
       return
     }
+    window.dispatchEvent(new Event(PAUSE_EVENT))
     const para = hit.node.parentElement?.closest<HTMLElement>('[data-i]')
     const sentence = para ? sentenceAround(hit.node.textContent ?? '', hit.start, hit.end) : ''
     runLookup(
@@ -200,6 +205,13 @@ export default function Reader({ bookId }: { bookId: number }) {
           <span className="reader-chapter">{current.title} ▾</span>
         </button>
         <button
+          className={'icon-btn' + (aloud ? ' on' : '')}
+          aria-label="朗讀"
+          onClick={() => setAloud(!aloud)}
+        >
+          🎧
+        </button>
+        <button
           className="icon-btn aa"
           aria-label="顯示設定"
           onClick={() => setPanel(panel === 'display' ? 'none' : 'display')}
@@ -258,6 +270,20 @@ export default function Reader({ bookId }: { bookId: number }) {
               </div>
             </div>
             <div className="row">
+              <span>標示難字{settings.highlightHard && hardCount ? `（本章 ${hardCount} 個）` : ''}</span>
+              <Toggle
+                on={settings.highlightHard}
+                onChange={(v) => updateSettings({ highlightHard: v })}
+              />
+            </div>
+            <div className="row">
+              <span>標示生字本裡的字</span>
+              <Toggle
+                on={settings.highlightLearning}
+                onChange={(v) => updateSettings({ highlightLearning: v })}
+              />
+            </div>
+            <div className="row">
               <span>主題</span>
               <div className="seg">
                 {(['system', 'light', 'dark'] as const).map((t) => (
@@ -298,8 +324,12 @@ export default function Reader({ bookId }: { bookId: number }) {
         </div>
       </article>
 
+      {aloud && (
+        <ReadAloudBar key={chapter} articleRef={articleRef} onClose={() => setAloud(false)} />
+      )}
+
       {selection && !lookupState && (
-        <button className="selection-btn" onMouseDown={(e) => e.preventDefault()} onClick={lookupSelection}>
+        <button className={'selection-btn' + (aloud ? ' raised' : '')} onMouseDown={(e) => e.preventDefault()} onClick={lookupSelection}>
           查詢「{selection.length > 24 ? selection.slice(0, 24) + '…' : selection}」
         </button>
       )}
@@ -312,6 +342,14 @@ export default function Reader({ bookId }: { bookId: number }) {
         />
       )}
     </div>
+  )
+}
+
+export function Toggle({ on, onChange }: { on: boolean; onChange: (v: boolean) => void }) {
+  return (
+    <button role="switch" aria-checked={on} className={'toggle' + (on ? ' on' : '')} onClick={() => onChange(!on)}>
+      <span />
+    </button>
   )
 }
 

@@ -1,11 +1,24 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { download, exportBackup, importBackup } from '../backup'
 import { localDay } from '../db'
 import { prefetchAll } from '../dict'
 import { updateSettings, useSettings, type Theme } from '../settings'
+import { englishVoices, onVoicesChanged, speak } from '../speech'
+import { Toggle } from './Reader'
+
+const VOCAB_LEVELS = [
+  { size: 2000, label: '2,000 字（初級）' },
+  { size: 3500, label: '3,500 字' },
+  { size: 5000, label: '5,000 字（中級）' },
+  { size: 8000, label: '8,000 字' },
+  { size: 12000, label: '12,000 字（中高級）' },
+  { size: 20000, label: '20,000 字（進階）' },
+]
 
 export default function SettingsPage() {
   const s = useSettings()
+  const [voices, setVoices] = useState(englishVoices)
+  useEffect(() => onVoicesChanged(() => setVoices(englishVoices())), [])
   const fileRef = useRef<HTMLInputElement>(null)
   const [msg, setMsg] = useState<string | null>(null)
   const [dictProgress, setDictProgress] = useState<string | null>(null)
@@ -82,6 +95,78 @@ export default function SettingsPage() {
         <p className="preview" style={{ fontSize: s.fontSize, lineHeight: s.lineHeight }} lang="en">
           It was the best of times, it was the worst of times.
         </p>
+      </section>
+
+      <section>
+        <h2>難字標示</h2>
+        <div className="row">
+          <span>標示難字（虛線底線）</span>
+          <Toggle on={s.highlightHard} onChange={(v) => updateSettings({ highlightHard: v })} />
+        </div>
+        <div className="row">
+          <span>標示生字本裡的字（淡藍底色）</span>
+          <Toggle on={s.highlightLearning} onChange={(v) => updateSettings({ highlightLearning: v })} />
+        </div>
+        <div className="row">
+          <span>我的字彙量</span>
+          <select
+            className="select"
+            value={s.vocabSize}
+            onChange={(e) => updateSettings({ vocabSize: Number(e.target.value) })}
+          >
+            {VOCAB_LEVELS.map((l) => (
+              <option key={l.size} value={l.size}>
+                {l.label}
+              </option>
+            ))}
+          </select>
+        </div>
+        <p className="muted small">
+          比這個字彙量更少見的字會被標成難字。在查字卡片按「我其實認識」的字不會再被標示，所以越用會越準。如果標太多，就把字彙量調高。
+        </p>
+      </section>
+
+      <section>
+        <h2>朗讀</h2>
+        <div className="row">
+          <span>聲音</span>
+          <select className="select" value={s.ttsVoice} onChange={(e) => updateSettings({ ttsVoice: e.target.value })}>
+            <option value="">自動選擇</option>
+            {voices.map((v) => (
+              <option key={v.name} value={v.name}>
+                {v.name} ({v.lang})
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="row">
+          <span>語速</span>
+          <input
+            type="range"
+            min={0.5}
+            max={1.3}
+            step={0.05}
+            value={s.ttsRate}
+            onChange={(e) => updateSettings({ ttsRate: Number(e.target.value) })}
+          />
+          <span className="value">{s.ttsRate.toFixed(2)}</span>
+        </div>
+        <div className="row">
+          <span>跟讀停頓</span>
+          <input
+            type="range"
+            min={0.8}
+            max={2.5}
+            step={0.1}
+            value={s.shadowPause}
+            onChange={(e) => updateSettings({ shadowPause: Number(e.target.value) })}
+          />
+          <span className="value">{s.shadowPause.toFixed(1)}×</span>
+        </div>
+        <p className="muted small">跟讀模式每讀完一句，會停「句子長度 × 這個倍數」的時間讓你跟著唸。</p>
+        <button className="btn" onClick={() => speak('The quick brown fox jumps over the lazy dog.')}>
+          🔊 試聽
+        </button>
       </section>
 
       <section>

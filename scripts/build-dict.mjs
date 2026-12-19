@@ -133,6 +133,36 @@ for (const [form, lemma] of lemmaOf) {
   }
 }
 
+// Frequency table for difficult-word highlighting, one line per plain word:
+//   "word\t1234"        frequency rank (lower = more common; 99999 = rare/unknown)
+//   "told\t>tell\t103"  inflected form: base form and effective rank
+// Irregular forms ECDICT doesn't link to their base form.
+const IRREGULAR = {
+  am: 'be', are: 'be', is: 'be', was: 'be', were: 'be', been: 'be', being: 'be',
+  has: 'have', had: 'have', having: 'have', does: 'do', did: 'do', done: 'do',
+}
+const ownRank = (key) => {
+  const e = entries.get(key)
+  return e && e[1] && e[3] > 0 ? e[3] : Infinity
+}
+const rankLines = []
+for (const [key, e] of entries) {
+  if (key.includes(' ')) continue
+  const lemma = IRREGULAR[key] ?? e[5] ?? lemmaOf.get(key)
+  // ECDICT ranks inflected forms on their own ("told" #39533 vs "tell" #103),
+  // so a word counts as common as the more common of itself and its base form.
+  const candidates = [IRREGULAR[key] ? Infinity : ownRank(key)]
+  if (lemma) candidates.push(ownRank(lemma))
+  // Adverbs: "critically" is as easy as "critical", "happily" as "happy".
+  if (key.endsWith('ly')) {
+    candidates.push(ownRank(key.slice(0, -2)))
+    if (key.endsWith('ily')) candidates.push(ownRank(key.slice(0, -3) + 'y'))
+  }
+  const rank = Math.min(...candidates)
+  if (lemma && lemma !== key && entries.has(lemma)) rankLines.push(`${key}\t>${lemma}\t${Number.isFinite(rank) ? rank : 99999}`)
+  else rankLines.push(`${key}\t${Number.isFinite(rank) ? rank : 99999}`)
+}
+
 const shardOf = (key) => {
   const s = key.replace(/[^a-z]/g, '').slice(0, 2)
   return s.length === 2 ? s : (s + '_').slice(0, 2)
@@ -155,4 +185,6 @@ for (const [s, obj] of shards) {
   fs.writeFileSync(path.join(outDir, `${s}.json`), json)
 }
 fs.writeFileSync(path.join(outDir, 'index.json'), JSON.stringify([...shards.keys()].sort()))
+fs.writeFileSync(path.join(outDir, 'rank.txt'), rankLines.join('\n'))
+console.log(`rank table: ${rankLines.length} words, ${(Buffer.byteLength(rankLines.join('\n')) / 1e6).toFixed(2)} MB`)
 console.log(`entries: ${kept}, lemma pointers: ${pointers}, shards: ${shards.size}, size: ${(total / 1e6).toFixed(1)} MB`)
