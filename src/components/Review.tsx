@@ -167,6 +167,25 @@ function ReviewCard({ word, revealed }: { word: Word; revealed: boolean }) {
   )
 }
 
+export function AiNoteView({ word }: { word: Word }) {
+  if (!word.ai) return null
+  return (
+    <div className="ai-result">
+      <div className="ai-meaning">
+        🤖 <span className="muted">{word.ai.partOfSpeech}</span> {word.ai.meaning}
+      </div>
+      <p>{word.ai.explanation}</p>
+      {word.ai.exampleEn && (
+        <p className="ai-example" lang="en">
+          {word.ai.exampleEn}
+          <br />
+          <span className="muted">{word.ai.exampleZh}</span>
+        </p>
+      )}
+    </div>
+  )
+}
+
 function Answer({ word, hideContexts }: { word: Word; hideContexts?: boolean }) {
   return (
     <div className="answer">
@@ -178,6 +197,7 @@ function Answer({ word, hideContexts }: { word: Word; hideContexts?: boolean }) 
             <li key={i}>{l}</li>
           ))}
       </ul>
+      <AiNoteView word={word} />
       {!hideContexts &&
         word.contexts.map((c, i) => (
           <blockquote key={i} className="context" lang="en">

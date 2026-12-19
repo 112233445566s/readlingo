@@ -3,7 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db'
 import { speak } from '../speech'
 import { formatInterval, markKnown, State, unmarkKnown } from '../words'
-import { Highlighted } from './Review'
+import { AiNoteView, Highlighted } from './Review'
 
 export default function WordList() {
   const [tab, setTab] = useState<'learning' | 'known'>('learning')
@@ -72,6 +72,7 @@ export default function WordList() {
                       <li key={i}>{l}</li>
                     ))}
                   </ul>
+                  <AiNoteView word={w} />
                   {w.contexts.map((c, i) => (
                     <blockquote key={i} className="context" lang="en">
                       <Highlighted sentence={c.sentence} surface={c.surface} />

@@ -1,6 +1,6 @@
 // Word list and spaced-repetition (FSRS) logic.
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Grade } from 'ts-fsrs'
-import { db, localDay, type Word, type WordContext } from './db'
+import { db, localDay, type AiNote, type Word, type WordContext } from './db'
 import type { LookupResult } from './dict'
 import { getSettings } from './settings'
 
@@ -33,6 +33,34 @@ export async function saveLookup(result: LookupResult, context: WordContext | nu
       addedAt: Date.now(),
       contexts: context ? [context] : [],
       card: createEmptyCard(new Date()),
+    })
+  })
+}
+
+/**
+ * Attach an AI explanation to a word. If the word isn't in the list yet
+ * (e.g. a phrase the dictionary doesn't have), add it with the AI's meaning.
+ */
+export async function saveAiNote(key: string, note: AiNote, context: WordContext | null) {
+  await db.transaction('rw', db.words, db.known, async () => {
+    await db.known.delete(key)
+    const existing = await db.words.get(key)
+    if (existing) {
+      existing.ai = note
+      if (context && !existing.contexts.some((c) => c.sentence === context.sentence)) {
+        existing.contexts = [context, ...existing.contexts].slice(0, MAX_CONTEXTS)
+      }
+      await db.words.put(existing)
+      return
+    }
+    await db.words.put({
+      word: key,
+      phonetic: '',
+      zh: `${note.partOfSpeech} ${note.meaning}`.trim(),
+      addedAt: Date.now(),
+      contexts: context ? [context] : [],
+      card: createEmptyCard(new Date()),
+      ai: note,
     })
   })
 }

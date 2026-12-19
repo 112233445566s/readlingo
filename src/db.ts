@@ -44,6 +44,32 @@ export interface Word {
   card: Card
   /** Local date (YYYY-MM-DD) of the first review, used for the daily new-card limit. */
   firstReviewDay?: string
+  /** AI explanation of the word in its context, if the user asked for one. */
+  ai?: AiNote
+}
+
+export interface AiNote {
+  meaning: string
+  partOfSpeech: string
+  explanation: string
+  exampleEn: string
+  exampleZh: string
+}
+
+/** Cached chapter quiz, so reopening it doesn't cost another API call. */
+export interface StoredQuiz {
+  /** `${bookId}:${chapter}` */
+  key: string
+  createdAt: number
+  questions: {
+    question: string
+    options: string[]
+    answer_index: number
+    explanation_zh: string
+    quote: string
+  }[]
+  /** Best score so far. */
+  best?: number
 }
 
 /** Words the user marked as already known. */
@@ -57,6 +83,7 @@ class ReadlingoDB extends Dexie {
   contents!: Table<BookContent, number>
   words!: Table<Word, string>
   known!: Table<KnownWord, string>
+  quizzes!: Table<StoredQuiz, string>
 
   constructor() {
     super('readlingo')
@@ -65,6 +92,9 @@ class ReadlingoDB extends Dexie {
       contents: 'bookId',
       words: 'word, addedAt, card.due, firstReviewDay',
       known: 'word',
+    })
+    this.version(2).stores({
+      quizzes: 'key',
     })
   }
 }

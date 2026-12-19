@@ -5,6 +5,7 @@ import { prefetchAll } from '../dict'
 import { updateSettings, useSettings, type Theme } from '../settings'
 import { englishVoices, onVoicesChanged, speak } from '../speech'
 import { Toggle } from './Reader'
+import { AI_MODELS, getUsage, loadAi, setApiKey, setModel, useAiConfig, type AiModel } from '../aiConfig'
 
 const VOCAB_LEVELS = [
   { size: 2000, label: '2,000 字（初級）' },
@@ -14,6 +15,88 @@ const VOCAB_LEVELS = [
   { size: 12000, label: '12,000 字（中高級）' },
   { size: 20000, label: '20,000 字（進階）' },
 ]
+
+function AiSettings() {
+  const { apiKey, model } = useAiConfig()
+  const [draft, setDraft] = useState(apiKey)
+  const [show, setShow] = useState(false)
+  const [test, setTest] = useState<string | null>(null)
+  const usage = getUsage()
+
+  async function save() {
+    setApiKey(draft)
+    setTest(null)
+    if (!draft.trim()) return
+    setTest('測試連線中…')
+    try {
+      const ai = await loadAi()
+      await ai.testConnection()
+      setTest('✓ 連線成功，可以使用 AI 功能了')
+    } catch (e) {
+      setTest('✗ ' + (e as Error).message)
+    }
+  }
+
+  return (
+    <section>
+      <h2>AI（Claude）</h2>
+      <p className="muted small">
+        AI 解釋、整句翻譯和理解測驗需要你自己的 Claude API key，費用依用量計算，直接由你的 API 帳戶付費。到 Claude
+        Console（platform.claude.com）登入後，在「API Keys」建立一組 key，再貼到下面。
+      </p>
+      <div className="row">
+        <input
+          className="search key-input"
+          type={show ? 'text' : 'password'}
+          placeholder="sk-ant-…"
+          value={draft}
+          autoComplete="off"
+          spellCheck={false}
+          onChange={(e) => setDraft(e.target.value)}
+        />
+        <button className="btn" onClick={() => setShow(!show)}>
+          {show ? '隱藏' : '顯示'}
+        </button>
+      </div>
+      <div className="row-actions">
+        <button className="btn primary" onClick={save} disabled={!draft.trim() && !apiKey}>
+          儲存並測試
+        </button>
+        {apiKey && (
+          <button
+            className="btn danger"
+            onClick={() => {
+              setDraft('')
+              setApiKey('')
+              setTest(null)
+            }}
+          >
+            移除 key
+          </button>
+        )}
+      </div>
+      {test && <p className="small">{test}</p>}
+      <p className="muted small">
+        🔒 key 只存在這個瀏覽器裡，只會傳送給 Anthropic，不會包含在匯出的備份檔裡。換裝置時要重新貼一次。
+      </p>
+
+      <div className="row">
+        <span>模型</span>
+        <select className="select" value={model} onChange={(e) => setModel(e.target.value as AiModel)}>
+          {AI_MODELS.map((m) => (
+            <option key={m.id} value={m.id}>
+              {m.label}
+            </option>
+          ))}
+        </select>
+      </div>
+      <p className="muted small">{AI_MODELS.find((m) => m.id === model)?.note}</p>
+      <p className="small">
+        本月估計花費：US${usage.usd.toFixed(3)}（{usage.calls} 次）
+      </p>
+    </section>
+  )
+}
 
 export default function SettingsPage() {
   const s = useSettings()
@@ -168,6 +251,8 @@ export default function SettingsPage() {
           🔊 試聽
         </button>
       </section>
+
+      <AiSettings />
 
       <section>
         <h2>複習</h2>

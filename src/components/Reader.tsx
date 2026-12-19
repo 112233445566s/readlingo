@@ -6,6 +6,8 @@ import { saveLookup } from '../words'
 import { updateSettings, useSettings } from '../settings'
 import LookupSheet from './LookupSheet'
 import ReadAloudBar, { PAUSE_EVENT } from './ReadAloudBar'
+import TranslateSheet from './TranslateSheet'
+import QuizView from './QuizView'
 import { useWordMarks } from './useWordMarks'
 
 export interface LookupState {
@@ -24,6 +26,8 @@ export default function Reader({ bookId }: { bookId: number }) {
   const [chapter, setChapter] = useState<number | null>(null)
   const [lookupState, setLookupState] = useState<LookupState | null>(null)
   const [selection, setSelection] = useState<string>('')
+  const [translateState, setTranslateState] = useState<{ passage: string; context: string } | null>(null)
+  const [quizOpen, setQuizOpen] = useState(false)
   const [panel, setPanel] = useState<'none' | 'toc' | 'display'>('none')
   const articleRef = useRef<HTMLElement>(null)
   const restoreTo = useRef<number | null>(null)
@@ -95,7 +99,7 @@ export default function Reader({ bookId }: { bookId: number }) {
         return
       }
       const text = sel.toString().trim()
-      setSelection(text.length > 0 && text.length <= 80 && /[a-z]/i.test(text) ? text : '')
+      setSelection(text.length > 0 && text.length <= 2000 && /[a-z]/i.test(text) ? text : '')
     }
     document.addEventListener('selectionchange', onSel)
     return () => document.removeEventListener('selectionchange', onSel)
@@ -140,6 +144,7 @@ export default function Reader({ bookId }: { bookId: number }) {
     const sel = window.getSelection()
     if (sel && !sel.isCollapsed) return
     const hit = wordAtPoint(e.clientX, e.clientY)
+    if (translateState) setTranslateState(null)
     if (!hit) {
       if (lookupState) closeLookup()
       return
@@ -169,9 +174,22 @@ export default function Reader({ bookId }: { bookId: number }) {
     runLookup(text, { sentence, surface: text, bookTitle: book?.title ?? '' }, range)
   }
 
+  function translateSelection() {
+    const sel = window.getSelection()
+    if (!sel || sel.isCollapsed) return
+    const text = sel.toString().replace(/\s+/g, ' ').trim()
+    const para = sel.getRangeAt(0).startContainer.parentElement?.closest<HTMLElement>('[data-i]')
+    sel.removeAllRanges()
+    setSelection('')
+    closeLookup()
+    window.dispatchEvent(new Event(PAUSE_EVENT))
+    setTranslateState({ passage: text, context: para?.textContent ?? '' })
+  }
+
   function goChapter(i: number) {
     if (i < 0 || i >= chapters.length) return
     closeLookup()
+    setTranslateState(null)
     setPanel('none')
     restoreTo.current = 0
     setChapter(i)
@@ -308,6 +326,11 @@ export default function Reader({ bookId }: { bookId: number }) {
             {p}
           </p>
         ))}
+        {current.paragraphs.join(' ').split(' ').length > 150 && (
+          <button className="quiz-entry" onClick={() => setQuizOpen(true)}>
+            🧠 讀完這章了？來做理解測驗
+          </button>
+        )}
         <div className="chapter-nav">
           {chapter > 0 && (
             <button className="btn" onClick={() => goChapter(chapter - 1)}>
@@ -328,10 +351,19 @@ export default function Reader({ bookId }: { bookId: number }) {
         <ReadAloudBar key={chapter} articleRef={articleRef} onClose={() => setAloud(false)} />
       )}
 
-      {selection && !lookupState && (
-        <button className={'selection-btn' + (aloud ? ' raised' : '')} onMouseDown={(e) => e.preventDefault()} onClick={lookupSelection}>
-          查詢「{selection.length > 24 ? selection.slice(0, 24) + '…' : selection}」
-        </button>
+      {selection && !lookupState && !translateState && (
+        <div className={'selection-bar' + (aloud ? ' raised' : '')} onMouseDown={(e) => e.preventDefault()}>
+          {selection.length <= 80 && (
+            <button className="selection-btn" onClick={lookupSelection}>
+              查詢「{selection.length > 18 ? selection.slice(0, 18) + '…' : selection}」
+            </button>
+          )}
+          {selection.split(/\s+/).length >= 3 && (
+            <button className="selection-btn alt" onClick={translateSelection}>
+              🤖 翻譯
+            </button>
+          )}
+        </div>
       )}
 
       {lookupState && (
@@ -339,6 +371,23 @@ export default function Reader({ bookId }: { bookId: number }) {
           key={lookupState.surface + '|' + (lookupState.context?.sentence ?? '')}
           state={lookupState}
           onClose={closeLookup}
+        />
+      )}
+
+      {translateState && (
+        <TranslateSheet
+          key={translateState.passage}
+          passage={translateState.passage}
+          context={translateState.context}
+          onClose={() => setTranslateState(null)}
+        />
+      )}
+
+      {quizOpen && (
+        <QuizView
+          quizKey={`${bookId}:${chapter}`}
+          chapter={current}
+          onClose={() => setQuizOpen(false)}
         />
       )}
     </div>

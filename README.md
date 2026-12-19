@@ -13,6 +13,12 @@ A personal web app (PWA) for learning English by reading books.
 - Difficult-word marks: words rarer than the chosen vocabulary size get a dotted underline, and words from the word list get a light blue background. Words marked "I know this" are skipped.
 - Read aloud: reads sentence by sentence with highlighting, in continuous mode or shadowing mode (it pauses after each sentence so you can repeat it). You can choose the voice, the speed and the shadowing pause.
 
+**v3 features (AI, using your own Claude API key)**
+- AI explanation in the lookup sheet: what the word or phrase means in this sentence, with an example and a translation of the sentence. The note is saved to the word list.
+- Select three or more words, then tap "翻譯" to stream a Traditional Chinese translation.
+- Chapter comprehension quiz: 5 multiple-choice questions. The quiz is cached, so reopening it is free.
+- The API key is stored only in the browser (never in backups). You can choose the model; Opus 5.5 is the default. The settings page shows an estimate of this month's spending.
+
 ## Development
 
 ```
