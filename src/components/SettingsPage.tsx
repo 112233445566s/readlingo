@@ -252,7 +252,17 @@ export default function SettingsPage() {
         </button>
       </section>
 
-      <AiSettings />
+      <section>
+        <h2>AI 功能</h2>
+        <div className="row">
+          <span>啟用 AI 功能</span>
+          <Toggle on={s.aiEnabled} onChange={(v) => updateSettings({ aiEnabled: v })} />
+        </div>
+        <p className="muted small">
+          AI 解釋、整句翻譯和理解測驗需要你自己的 Claude API key（另外付費）。不開啟的話，這些按鈕都不會出現，也不會產生任何費用。
+        </p>
+      </section>
+      {s.aiEnabled && <AiSettings />}
 
       <section>
         <h2>複習</h2>

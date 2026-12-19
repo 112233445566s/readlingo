@@ -3,12 +3,14 @@ import type { Explanation } from '../ai'
 import { loadAi, useAiConfig } from '../aiConfig'
 import { normalize, type DictEntry } from '../dict'
 import { canSpeak, speak } from '../speech'
+import { useSettings } from '../settings'
 import { markKnown, saveAiNote } from '../words'
 import type { LookupState } from './Reader'
 
 export default function LookupSheet({ state, onClose }: { state: LookupState; onClose: () => void }) {
   const [showEn, setShowEn] = useState(false)
   const [known, setKnown] = useState(false)
+  const { aiEnabled } = useSettings()
   const { result, loading, surface } = state
   const entry = result?.entry
 
@@ -32,10 +34,11 @@ export default function LookupSheet({ state, onClose }: { state: LookupState; on
           <div className="sheet-word">{surface}</div>
           <p className="muted">
             {surface.includes(' ')
-              ? '字典裡沒有這個片語，可以請 AI 解釋。'
-              : '字典裡查不到這個字，可能是專有名詞或拼字變體，可以請 AI 解釋。'}
+              ? '字典裡沒有這個片語。'
+              : '字典裡查不到這個字，可能是專有名詞或拼字變體。'}
+            {aiEnabled && '可以請 AI 解釋。'}
           </p>
-          <AiExplain state={state} saveKey={null} />
+          {aiEnabled && <AiExplain state={state} saveKey={null} />}
         </div>
       )}
 
@@ -77,7 +80,7 @@ export default function LookupSheet({ state, onClose }: { state: LookupState; on
             </div>
           )}
 
-          <AiExplain state={state} saveKey={result.headword} />
+          {aiEnabled && <AiExplain state={state} saveKey={result.headword} />}
 
           {state.context?.sentence && canSpeak() && (
             <button className="link-btn" onClick={() => speak(state.context!.sentence)}>

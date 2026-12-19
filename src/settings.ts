@@ -17,6 +17,8 @@ export interface Settings {
   ttsRate: number
   /** Shadowing: pause after each sentence = sentence duration × this factor. */
   shadowPause: number
+  /** Show AI features (explanations, translation, quizzes). Off by default. */
+  aiEnabled: boolean
 }
 
 const DEFAULTS: Settings = {
@@ -31,6 +33,7 @@ const DEFAULTS: Settings = {
   ttsVoice: '',
   ttsRate: 0.9,
   shadowPause: 1.3,
+  aiEnabled: false,
 }
 
 const KEY = 'readlingo.settings'

@@ -326,7 +326,7 @@ export default function Reader({ bookId }: { bookId: number }) {
             {p}
           </p>
         ))}
-        {current.paragraphs.join(' ').split(' ').length > 150 && (
+        {settings.aiEnabled && current.paragraphs.join(' ').split(' ').length > 150 && (
           <button className="quiz-entry" onClick={() => setQuizOpen(true)}>
             🧠 讀完這章了？來做理解測驗
           </button>
@@ -351,14 +351,14 @@ export default function Reader({ bookId }: { bookId: number }) {
         <ReadAloudBar key={chapter} articleRef={articleRef} onClose={() => setAloud(false)} />
       )}
 
-      {selection && !lookupState && !translateState && (
+      {selection && (settings.aiEnabled || selection.length <= 80) && !lookupState && !translateState && (
         <div className={'selection-bar' + (aloud ? ' raised' : '')} onMouseDown={(e) => e.preventDefault()}>
           {selection.length <= 80 && (
             <button className="selection-btn" onClick={lookupSelection}>
               查詢「{selection.length > 18 ? selection.slice(0, 18) + '…' : selection}」
             </button>
           )}
-          {selection.split(/\s+/).length >= 3 && (
+          {settings.aiEnabled && selection.split(/\s+/).length >= 3 && (
             <button className="selection-btn alt" onClick={translateSelection}>
               🤖 翻譯
             </button>
