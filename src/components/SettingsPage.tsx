@@ -191,6 +191,14 @@ export default function SettingsPage() {
           <Toggle on={s.highlightLearning} onChange={(v) => updateSettings({ highlightLearning: v })} />
         </div>
         <div className="row">
+          <span>難字上方顯示中文</span>
+          <Toggle on={s.showGloss} onChange={(v) => updateSettings({ showGloss: v })} />
+        </div>
+        <div className="row">
+          <span>章節開頭顯示讀前生字</span>
+          <Toggle on={s.showPreview} onChange={(v) => updateSettings({ showPreview: v })} />
+        </div>
+        <div className="row">
           <span>我的字彙量</span>
           <select
             className="select"

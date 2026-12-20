@@ -171,6 +171,8 @@ export async function prefetchAll(onProgress?: (done: number, total: number) => 
     }
   }
   await Promise.all(Array.from({ length: 6 }, worker))
+  // Tables used for difficult-word marks and glosses.
+  await Promise.all(['rank.txt', 'gloss.txt'].map((f) => fetch(dictUrl(f))))
 }
 
 /**
@@ -178,7 +180,9 @@ export async function prefetchAll(onProgress?: (done: number, total: number) => 
  * whenever scripts/build-dict.mjs output changes so devices fetch the new data.
  */
 const DICT_VERSION = 2
+/** Files that changed on their own since then, so devices needn't re-download every shard. */
+const FILE_VERSIONS: Record<string, number> = { 'rank.txt': 3 }
 
 export function dictUrl(file: string): string {
-  return `${import.meta.env.BASE_URL}dict/${file}?v=${DICT_VERSION}`
+  return `${import.meta.env.BASE_URL}dict/${file}?v=${FILE_VERSIONS[file] ?? DICT_VERSION}`
 }

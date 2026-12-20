@@ -94,7 +94,7 @@ ablative	39014
 ablaze	16903
 able	385
 ablution	31213
-ably	21469
+ably	385
 abm	43900
 abnegate	99999
 abnegation	42346
@@ -110,7 +110,7 @@ abolition	13737
 abolitionism	38308
 abolitionist	17150
 abominable	22568
-abominably	37795
+abominably	22568
 abominate	99999
 abomination	19107
 aboriginal	10042
@@ -141,7 +141,7 @@ abrasiveness	40982
 abreast	16406
 abridge	26746
 abridged	>abridge	26746
-abridgement	39597
+abridgement	38637
 abridgment	38637
 abroad	3363
 abrogate	21800
@@ -252,7 +252,7 @@ accentuation	38094
 accept	766
 acceptability	15203
 acceptable	3415
-acceptably	31017
+acceptably	3415
 acceptance	3443
 accepted	>accept	766
 accepting	>accept	766
@@ -274,7 +274,7 @@ acclaimed	>acclaim	11493
 acclamation	31381
 acclimate	21471
 acclimation	37457
-acclimatisation	42076
+acclimatisation	37765
 acclimatise	22466
 acclimatization	37765
 acclimatize	35160
@@ -391,7 +391,7 @@ ackerman	42002
 ackland	41753
 acknowledge	1654
 acknowledged	>acknowledge	1654
-acknowledgement	13380
+acknowledgement	9911
 acknowledgment	9911
 ackroyd	28941
 acland	45442
@@ -457,7 +457,7 @@ acton	15853
 actor	1497
 actress	3236
 actual	1739
-actualise	49705
+actualise	22543
 actuality	15096
 actualization	30250
 actualize	22543
@@ -604,7 +604,7 @@ administrative	3510
 administratively	3510
 administrator	2484
 admirable	10469
-admirably	18012
+admirably	10469
 admiral	10814
 admiralty	24790
 admiration	6964
@@ -648,7 +648,7 @@ adopting	>adopt	1632
 adoption	3674
 adoptive	10779
 adorable	12799
-adorably	41323
+adorably	12799
 adoral	32164
 adoration	16233
 adore	7705
@@ -798,7 +798,7 @@ afc	39962
 aff	49228
 affability	33389
 affable	16207
-affably	34358
+affably	16207
 affair	1364
 affaire	41891
 affairs	>affair	1364
@@ -836,7 +836,7 @@ affluent	7167
 afford	1846
 affordability	18327
 affordable	5234
-affordably	34309
+affordably	5234
 afforestation	45910
 affray	23569
 affront	16245
@@ -888,7 +888,7 @@ aftershock	18079
 aftertaste	25093
 afterthought	14016
 afterward	4195
-afterwards	5652
+afterwards	4195
 afterword	32531
 afterworld	39625
 aga	21949
@@ -964,9 +964,9 @@ agnostic	23380
 agnosticism	32839
 ago	316
 agog	31365
-agonise	24244
-agonised	>agonise	23699
-agonising	>agonise	14588
+agonise	15401
+agonised	>agonise	15401
+agonising	>agonise	12407
 agonisingly	14588
 agonist	33823
 agonistes	31338
@@ -987,7 +987,7 @@ agrarianism	46792
 agree	514
 agreeable	13667
 agreeableness	35055
-agreeably	27235
+agreeably	13667
 agreed	>agree	514
 agreement	1059
 agribusiness	18875
@@ -1226,7 +1226,7 @@ alewife	44019
 alex	3752
 alexander	2971
 alexandra	6249
-alexandre	27660
+alexandre	2971
 alexandria	15402
 alexei	9395
 alexis	17065
@@ -1582,9 +1582,9 @@ amherst	47489
 ami	28936
 amiability	36102
 amiable	15763
-amiably	22835
+amiably	15763
 amicable	21684
-amicably	24809
+amicably	21684
 amid	3825
 amidships	29449
 amidst	9845
@@ -1629,7 +1629,7 @@ amorality	35041
 amoroso	42981
 amorous	18893
 amorphous	15741
-amortise	40775
+amortise	29906
 amortization	25776
 amortize	29906
 amory	44367
@@ -1645,7 +1645,7 @@ amphetamine	18794
 amphibian	16433
 amphibious	17848
 amphitheater	14626
-amphitheatre	19285
+amphitheatre	14626
 amphora	31838
 amphotericin	36544
 ampicillin	35769
@@ -1656,7 +1656,7 @@ amplified	>amplify	9595
 amplifier	15529
 amplify	9595
 amplitude	14205
-amply	17815
+amply	6289
 ampoule	41002
 ampule	39253
 ampulla	46492
@@ -1713,12 +1713,12 @@ analogical	23114
 analogize	34765
 analogous	10202
 analogously	10202
-analogue	19447
+analogue	9985
 analogy	5913
 analysable	48879
 analysand	42751
-analyse	12788
-analysed	>analyse	12788
+analyse	2316
+analysed	>analyse	2316
 analyser	17321
 analysis	811
 analyst	1672
@@ -1870,8 +1870,8 @@ anglia	6484
 anglian	10468
 anglican	14186
 anglicanism	26342
-anglicise	48878
-anglicised	>anglicise	42842
+anglicise	44956
+anglicised	>anglicise	36653
 anglicize	44956
 anglicized	>anglicize	36653
 angling	>angle	2989
@@ -1968,7 +1968,7 @@ annoyed	>annoy	8654
 annoying	>annoy	8290
 annoyingly	8290
 annual	1361
-annualised	47193
+annualised	23560
 annualized	23560
 annually	1361
 annuity	12850
@@ -2017,7 +2017,7 @@ answering	>answer	767
 answerphone	24417
 ant	5811
 antacid	26085
-antagonise	19892
+antagonise	17720
 antagonism	13988
 antagonist	15957
 antagonistic	16230
@@ -2241,7 +2241,7 @@ apologetic	14720
 apologetically	18625
 apologetics	>apologetic	14720
 apologia	30771
-apologise	5315
+apologise	3739
 apologist	18916
 apologize	3739
 apology	4944
@@ -2293,8 +2293,8 @@ appendicitis	27964
 appendix	12249
 apperception	42212
 appertain	23727
-appetiser	42293
-appetising	36528
+appetiser	9260
+appetising	24374
 appetite	5205
 appetitive	40957
 appetizer	9260
@@ -2339,7 +2339,7 @@ appraiser	18108
 appraising	>appraise	13123
 appraisingly	36351
 appreciable	20337
-appreciably	20981
+appreciably	20337
 appreciate	1738
 appreciated	>appreciate	1738
 appreciating	>appreciate	1738
@@ -2441,7 +2441,7 @@ arboreal	29842
 arboretum	22153
 arborist	31975
 arborvitae	38076
-arbour	35695
+arbour	16473
 arbroath	27627
 arbuthnot	30159
 arc	5923
@@ -2511,7 +2511,7 @@ ardenne	39826
 ardent	10839
 ardently	10839
 ardor	20355
-ardour	20938
+ardour	20355
 ards	18298
 arduous	12441
 arduously	12441
@@ -2611,9 +2611,9 @@ armored	8233
 armorer	32275
 armorial	44383
 armory	23703
-armour	41329
-armoured	>armour	41329
-armourer	42604
+armour	5785
+armoured	>armour	5785
+armourer	32275
 armoury	13778
 armpit	13086
 armrest	18702
@@ -2876,7 +2876,7 @@ assemble	3557
 assembled	>assemble	3557
 assembler	27756
 assembling	>assemble	3557
-assembly	3965
+assembly	3557
 assemblyman	25264
 assemblywoman	32397
 assent	16073
@@ -3066,7 +3066,7 @@ atoll	23542
 atom	5184
 atomic	5438
 atomically	44035
-atomised	46286
+atomised	37211
 atomism	46261
 atomistic	31708
 atomization	38042
@@ -3184,7 +3184,7 @@ auden	23792
 audi	23848
 audibility	44696
 audible	10350
-audibly	25301
+audibly	10350
 audience	1074
 audio	5975
 audiobook	32107
@@ -3284,9 +3284,9 @@ authenticity	8177
 author	685
 authoress	39432
 authorial	17830
-authorisation	12295
-authorise	5775
-authorised	>authorise	5775
+authorisation	9750
+authorise	4767
+authorised	>authorise	4767
 authoritarian	7061
 authoritarianism	15860
 authoritative	9152
@@ -3625,7 +3625,7 @@ backtracking	>backtrack	17377
 backup	5476
 backward	5204
 backwardness	22947
-backwards	6719
+backwards	5204
 backwash	29254
 backwater	15628
 backwood	34586
@@ -3922,8 +3922,8 @@ banzai	38685
 bao	30786
 baobab	36926
 bap	46365
-baptise	16416
-baptised	>baptise	16416
+baptise	12832
+baptised	>baptise	12832
 baptism	11608
 baptismal	22237
 baptist	7211
@@ -4489,11 +4489,11 @@ behaviorally	3752
 behaviorism	32658
 behaviorist	22841
 behavioristic	45089
-behaviour	10352
-behavioural	31578
-behaviourally	31578
+behaviour	658
+behavioural	3752
+behaviourally	24492
 behaviourism	28005
-behaviourist	24074
+behaviourist	22841
 behead	18382
 beheaded	>behead	18382
 beheading	>behead	18382
@@ -4516,7 +4516,7 @@ beirut	7447
 beith	29428
 bejesus	33413
 bejeweled	30566
-bejewelled	34222
+bejewelled	30566
 bekaa	31063
 bel	28224
 bela	49350
@@ -4546,7 +4546,7 @@ belie	14713
 belief	1378
 believability	32472
 believable	13443
-believably	40253
+believably	13443
 believe	212
 believer	5362
 believing	>believe	212
@@ -4825,7 +4825,7 @@ bev	29326
 bevan	15467
 bevel	30048
 beveled	29610
-bevelled	>bevel	30048
+bevelled	>bevel	29610
 beverage	6831
 beveridge	12993
 beverley	10419
@@ -5981,7 +5981,7 @@ bourgeoise	44791
 bourgeoisie	16014
 bourget	44737
 bourgogne	49346
-bourn	30215
+bourn	1088
 bourne	16909
 bournemouth	9801
 bourse	41397
@@ -6412,7 +6412,7 @@ briskly	9149
 briskness	45362
 bristle	11066
 bristling	>bristle	11066
-bristly	24091
+bristly	11066
 bristol	2790
 bristow	27417
 brit	11898
@@ -6615,7 +6615,7 @@ brusqueness	42483
 brussels	4385
 brut	41965
 brutal	4697
-brutalise	38499
+brutalise	19138
 brutality	8623
 brutalization	37597
 brutalize	19138
@@ -6652,7 +6652,7 @@ bubba	25909
 bubble	4104
 bubblegum	32123
 bubbling	>bubble	4104
-bubbly	15178
+bubbly	4104
 bubonic	29176
 buccal	35560
 buccaneer	29129
@@ -6871,7 +6871,7 @@ bureaucrat	6933
 bureaucratese	43185
 bureaucratic	6447
 bureaucratically	35461
-bureaucratisation	40440
+bureaucratisation	33951
 bureaucratization	33951
 bureaucratized	43031
 burford	27625
@@ -7232,7 +7232,7 @@ calibrate	14027
 calibrated	>calibrate	14027
 calibration	16497
 calibrator	39004
-calibre	38624
+calibre	10694
 caliche	40158
 calico	23048
 california	3311
@@ -7408,7 +7408,7 @@ candlelit	22534
 candles	>candle	3928
 candlestick	17734
 candor	13158
-candour	20687
+candour	13158
 candy	3446
 candyfloss	41625
 cane	5299
@@ -7427,7 +7427,7 @@ cannelloni	38824
 cannery	23135
 cannes	15999
 cannibal	17643
-cannibalise	37149
+cannibalise	22996
 cannibalism	17002
 cannibalistic	29674
 cannibalize	22996
@@ -7439,7 +7439,7 @@ cannoli	30905
 cannon	8430
 cannonade	40123
 cannonball	21805
-cannot	99999
+cannot	>can	37
 cannula	34382
 cannulation	46935
 canny	19263
@@ -7450,8 +7450,8 @@ canola	16250
 canon	8526
 canonic	45196
 canonical	14227
-canonisation	42068
-canonise	36136
+canonisation	25563
+canonise	23777
 canonist	39829
 canonization	25563
 canonize	23777
@@ -7490,7 +7490,7 @@ cao	46456
 cap	2306
 capability	2958
 capable	2392
-capably	33665
+capably	2392
 capacious	23330
 capacitance	27326
 capacitive	32677
@@ -7507,8 +7507,8 @@ capetian	31361
 capful	43565
 capillary	21650
 capital	1061
-capitalisation	23783
-capitalise	11696
+capitalisation	16857
+capitalise	7953
 capitalism	5107
 capitalist	7856
 capitalistic	24082
@@ -7574,7 +7574,7 @@ caracas	27624
 caradoc	47632
 carafe	26092
 caramel	14369
-caramelised	47315
+caramelised	22648
 caramelize	22962
 caramelized	>caramelize	22648
 carapace	23667
@@ -7760,7 +7760,7 @@ carpool	26276
 carport	27417
 carr	9216
 carrara	49618
-carre	41903
+carre	26406
 carrel	34321
 carrera	27230
 carriage	6534
@@ -7917,13 +7917,13 @@ catalina	45786
 catalog	4443
 cataloger	43597
 cataloging	>catalog	4443
-catalogue	6793
+catalogue	4443
 cataloguer	47671
-cataloguing	>catalogue	6793
+cataloguing	>catalogue	4443
 catalonia	25840
 catalonian	40370
 catalpa	40784
-catalyse	25099
+catalyse	22190
 catalysis	38957
 catalyst	7915
 catalytic	17722
@@ -7964,8 +7964,8 @@ categorial	47313
 categoric	43223
 categorical	14789
 categorically	14789
-categorisation	22229
-categorise	11914
+categorisation	15587
+categorise	7985
 categorization	15587
 categorize	7985
 categorized	>categorize	7985
@@ -8041,7 +8041,7 @@ causes	>cause	601
 causeway	20171
 caustic	18453
 caustically	37092
-cauterise	48859
+cauterise	33877
 cauterize	33877
 cautery	38973
 caution	5286
@@ -8196,9 +8196,9 @@ centipede	38565
 central	743
 centrale	49992
 centralisation	16506
-centralise	19865
-centralised	>centralise	12392
-centralising	>centralise	19865
+centralise	16971
+centralised	>centralise	9675
+centralising	>centralise	16971
 centralism	38317
 centralist	42373
 centrality	12978
@@ -8255,7 +8255,7 @@ certain	577
 certainly	577
 certainty	5560
 certifiable	31249
-certifiably	32955
+certifiably	31249
 certificate	5237
 certificated	>certificate	5237
 certificates	>certificate	5237
@@ -8429,8 +8429,8 @@ char	15921
 charabanc	38282
 character	786
 characterful	35244
-characterisation	12551
-characterise	4638
+characterisation	8311
+characterise	2859
 characteristic	2032
 characteristically	14524
 characterization	8311
@@ -8459,7 +8459,7 @@ charioteer	37625
 charisma	11606
 charismatic	8535
 charitable	6772
-charitably	28622
+charitably	6772
 charity	3287
 charlatan	21841
 charlemagne	13412
@@ -9159,10 +9159,10 @@ civics	>civic	3970
 civil	1050
 civilian	3219
 civilianization	45738
-civilisation	7162
-civilise	34323
-civilised	>civilise	34323
-civilising	>civilise	34323
+civilisation	3459
+civilise	27624
+civilised	>civilise	7204
+civilising	>civilise	24063
 civility	12195
 civilization	3459
 civilizational	30318
@@ -9197,7 +9197,7 @@ clammy	19376
 clamor	12008
 clamoring	40623
 clamorous	29877
-clamour	14466
+clamour	12008
 clamp	8228
 clampdown	32835
 clamping	>clamp	8228
@@ -9862,7 +9862,7 @@ collecting	>collect	1318
 collection	1045
 collective	3342
 collectively	3342
-collectivisation	42142
+collectivisation	30819
 collectivism	26570
 collectivist	23506
 collectivistic	37909
@@ -9928,9 +9928,9 @@ colonial	3321
 colonialism	10777
 colonialist	27181
 colonic	36469
-colonisation	17369
-colonise	15908
-colonised	>colonise	15908
+colonisation	10613
+colonise	13280
+colonised	>colonise	13280
 colonist	9569
 colonization	10613
 colonize	13280
@@ -9963,14 +9963,14 @@ colossus	20646
 colostomy	32675
 colostrum	35253
 colour	642
-colourant	48160
-colouration	42676
+colourant	36735
+colouration	19029
 coloured	>colour	642
-coloureds	>coloured	22818
-colourful	33859
-colourfully	33859
+coloureds	>coloured	5142
+colourful	4462
+colourfully	24655
 colouring	>colour	642
-colourist	34093
+colourist	24591
 colourless	15137
 colourway	28646
 colson	43744
@@ -10036,7 +10036,7 @@ cometary	26003
 comeuppance	27182
 comfort	2928
 comfortable	1701
-comfortably	6887
+comfortably	1701
 comforter	16393
 comforting	>comfort	2928
 comfortingly	7742
@@ -10069,7 +10069,7 @@ commence	9454
 commencement	13566
 commend	10548
 commendable	19247
-commendably	40633
+commendably	19247
 commendation	21328
 commended	>commend	10548
 commensal	45087
@@ -10083,9 +10083,9 @@ commentate	35536
 commentator	5355
 commerce	4647
 commercial	1027
-commercialisation	25548
-commercialise	39137
-commercialised	>commercialise	39137
+commercialisation	15905
+commercialise	18042
+commercialised	>commercialise	18042
 commercialism	19499
 commercialization	15905
 commercialize	18042
@@ -10174,7 +10174,7 @@ compagnie	29299
 companies	>company	189
 companion	3547
 companionable	26758
-companionably	33259
+companionably	26758
 companionate	46219
 companionship	12816
 companionway	33956
@@ -10182,14 +10182,14 @@ company	189
 compaq	13515
 comparability	24939
 comparable	4639
-comparably	23629
+comparably	4639
 comparative	6267
 comparatively	6267
 comparator	27965
 compare	831
 comparison	2166
 compartment	6561
-compartmentalise	36979
+compartmentalise	22604
 compartmentalization	31915
 compartmentalize	22604
 compartmentalized	>compartmentalize	22604
@@ -10199,7 +10199,7 @@ compassionate	7812
 compassionately	7812
 compatibility	12951
 compatible	7017
-compatibly	45250
+compatibly	7017
 compatriot	15497
 compel	4449
 compelling	>compel	4449
@@ -10325,7 +10325,7 @@ computed	>compute	7824
 computer	589
 computerisation	22902
 computerise	24569
-computerised	>computerise	8210
+computerised	>computerise	8037
 computerization	28709
 computerize	30944
 computerized	>computerize	8037
@@ -10352,7 +10352,7 @@ concede	4192
 conceit	17757
 conceited	28968
 conceivable	10412
-conceivably	11991
+conceivably	10412
 conceive	4169
 conceiving	>conceive	4169
 concentrate	2358
@@ -10363,7 +10363,7 @@ concentric	16458
 concept	1158
 conception	4636
 conceptual	5522
-conceptualise	22839
+conceptualise	11003
 conceptualism	38103
 conceptualist	38951
 conceptualization	12703
@@ -10723,7 +10723,7 @@ conserver	44580
 consett	29731
 consider	394
 considerable	2855
-considerably	4645
+considerably	2855
 considerate	17092
 considerately	17092
 consideration	2487
@@ -10811,7 +10811,7 @@ constructive	7446
 constructively	7446
 constructivism	21360
 constructivist	17130
-constructor	99999
+constructor	29875
 construe	11000
 consubstantial	44372
 consul	19215
@@ -11445,7 +11445,7 @@ councilor	25712
 councilwoman	23966
 counsel	3418
 counseling	3399
-counselling	>counsel	3418
+counselling	>counsel	3399
 counsellor	23853
 counselor	2973
 count	1331
@@ -11791,11 +11791,11 @@ credentials	9700
 credenza	29169
 credibility	4048
 credible	5991
-credibly	24969
+credibly	5991
 credit	1125
 creditability	46337
 creditable	30817
-creditably	44294
+creditably	30817
 credited	>credit	1125
 creditor	8246
 creditworthiness	31881
@@ -11872,7 +11872,7 @@ crime	828
 crimea	23847
 crimean	28361
 criminal	1953
-criminalise	35127
+criminalise	18938
 criminalist	31802
 criminality	17978
 criminalization	30867
@@ -11889,7 +11889,7 @@ cringe	10670
 cringing	>cringe	10670
 crinkle	18991
 crinkled	>crinkle	18991
-crinkly	28833
+crinkly	18991
 crinoline	32102
 criollo	33655
 cripes	33894
@@ -11921,7 +11921,7 @@ critic	1355
 critical	1126
 criticality	32176
 critically	1126
-criticise	3439
+criticise	2550
 criticism	2093
 criticize	2550
 critique	4982
@@ -12077,7 +12077,7 @@ crumb	7218
 crumble	7038
 crumbled	>crumble	7038
 crumbling	>crumble	7038
-crumbly	7218
+crumbly	7038
 crummy	21566
 crump	31240
 crumpet	35082
@@ -12134,9 +12134,9 @@ cryptosporidium	29659
 crystal	3574
 crystalize	37781
 crystalline	14902
-crystallisation	39300
-crystallise	19421
-crystallised	>crystallise	19421
+crystallisation	28058
+crystallise	14941
+crystallised	>crystallise	14941
 crystallite	47043
 crystallization	28058
 crystallize	14941
@@ -12178,7 +12178,7 @@ cucumber	8294
 cud	31654
 cuddle	14556
 cuddling	>cuddle	14556
-cuddly	20852
+cuddly	14556
 cuddy	42110
 cudgel	31492
 cue	4874
@@ -12202,7 +12202,7 @@ culmination	12765
 culotte	37649
 culpability	19365
 culpable	20145
-culpably	43353
+culpably	20145
 culpeper	48138
 culprit	8877
 cult	5245
@@ -12358,8 +12358,8 @@ customary	8505
 customer	1098
 customers	>customer	1098
 customisation	47304
-customise	24852
-customised	>customise	24852
+customise	11372
+customised	>customise	11372
 customizable	31464
 customize	11372
 customized	>customize	11372
@@ -12571,7 +12571,7 @@ damming	>dam	4399
 dammit	16046
 damn	4414
 damnable	29785
-damnably	38812
+damnably	29785
 damnation	20189
 damndest	38505
 damned	>damn	4414
@@ -12616,7 +12616,7 @@ dangerously	1457
 dangerousness	29547
 dangle	5695
 dangling	>dangle	5695
-dangly	41620
+dangly	5695
 danie	44187
 daniel	4377
 daniele	42654
@@ -12932,9 +12932,9 @@ decent	3878
 decentered	35505
 decentering	43294
 decently	3878
-decentralisation	17086
-decentralise	23638
-decentralised	>decentralise	23638
+decentralisation	15743
+decentralise	23572
+decentralised	>decentralise	13489
 decentralization	15743
 decentralize	23572
 decentralized	>decentralize	13489
@@ -13099,7 +13099,7 @@ defect	5946
 defection	13837
 defective	10995
 defector	15798
-defence	21674
+defence	657
 defenceless	14878
 defend	1750
 defendable	44767
@@ -13198,8 +13198,8 @@ degreaser	39778
 degree	789
 degustation	46120
 dehiscence	46721
-dehumanise	35875
-dehumanising	>dehumanise	35875
+dehumanise	20438
+dehumanising	>dehumanise	20438
 dehumanization	31167
 dehumanize	20438
 dehumanized	>dehumanize	20438
@@ -13242,7 +13242,7 @@ delay	3105
 delayed	>delay	3105
 delaying	>delay	3105
 delectable	18357
-delectably	42514
+delectably	18357
 delectation	35920
 delegate	5227
 delegated	>delegate	5227
@@ -13338,7 +13338,7 @@ deme	32246
 demean	17616
 demeaning	>demean	15952
 demeanor	8554
-demeanour	15033
+demeanour	8554
 demented	17632
 dementia	11181
 demerara	48608
@@ -13351,7 +13351,7 @@ demetrio	45010
 demetrius	43743
 demi	28826
 demigod	28714
-demilitarised	48841
+demilitarised	22397
 demilitarization	28578
 demilitarize	36813
 demilitarized	>demilitarize	22397
@@ -13363,16 +13363,16 @@ demitasse	34709
 demiurge	39466
 demo	12334
 demob	35530
-demobilisation	35315
-demobilise	39608
+demobilisation	25187
+demobilise	27171
 demobilization	25187
 demobilize	27171
 democracy	1502
 democrat	903
 democratic	853
 democratically	14264
-democratisation	26012
-democratise	35529
+democratisation	8428
+democratise	17881
 democratization	8428
 democratize	17881
 democratized	>democratize	17881
@@ -13404,10 +13404,10 @@ demonstration	3142
 demonstrative	24654
 demonstratively	24654
 demonstrator	8307
-demoralisation	34637
-demoralise	22365
-demoralised	>demoralise	20966
-demoralising	>demoralise	22365
+demoralisation	31280
+demoralise	16505
+demoralised	>demoralise	16505
+demoralising	>demoralise	16505
 demoralization	31280
 demoralize	16505
 demoralized	>demoralize	16505
@@ -13508,7 +13508,7 @@ departure	3867
 depend	1475
 dependability	24336
 dependable	12873
-dependably	32958
+dependably	12873
 dependant	36947
 dependence	5814
 dependency	7839
@@ -13524,7 +13524,7 @@ deplete	10191
 depleted	>deplete	10191
 depletion	11633
 deplorable	17599
-deplorably	45504
+deplorably	17599
 deplore	13986
 deploy	4495
 deployable	34338
@@ -13728,9 +13728,9 @@ despotic	23171
 despotism	23378
 dessert	4269
 dessie	29789
-destabilisation	40107
-destabilise	22811
-destabilising	>destabilise	22811
+destabilisation	23000
+destabilise	11302
+destabilising	>destabilise	11302
 destabilization	23000
 destabilize	11302
 destabilized	>destabilize	11302
@@ -13962,7 +13962,7 @@ dialectic	13710
 dialectical	16715
 dialectically	16715
 dialing	>dial	6092
-dialling	37765
+dialling	34658
 dialog	16198
 dialogic	21612
 dialogical	27586
@@ -14109,8 +14109,8 @@ digit	8519
 digital	2356
 digitalis	35062
 digitally	2356
-digitise	45156
-digitised	>digitise	27256
+digitise	17645
+digitised	>digitise	17645
 digitization	32180
 digitize	17645
 digitized	>digitize	17645
@@ -14293,7 +14293,7 @@ disaggregated	>disaggregate	28974
 disaggregation	34645
 disagree	2679
 disagreeable	19879
-disagreeably	46117
+disagreeably	19879
 disagreement	5117
 disallow	20751
 disambiguate	39993
@@ -14320,7 +14320,7 @@ disarray	12019
 disarticulation	43592
 disassemble	18473
 disassembled	>disassemble	18473
-disassembly	30761
+disassembly	18473
 disassociate	21409
 disassociation	36683
 disaster	2321
@@ -14348,7 +14348,7 @@ discarding	>discard	5416
 discern	7711
 discernable	27606
 discernible	13124
-discernibly	41861
+discernibly	13124
 discerning	>discern	7711
 discernment	19767
 discharge	6214
@@ -14371,7 +14371,7 @@ discography	37465
 discoloration	21323
 discolored	28879
 discolour	32959
-discolouration	36285
+discolouration	21323
 discoloured	>discolour	20147
 discombobulate	99999
 discombobulated	>discombobulate	99999
@@ -14480,7 +14480,7 @@ disestablish	42696
 disestablishment	43284
 disfavor	28920
 disfavored	42224
-disfavour	33433
+disfavour	28920
 disfigure	18538
 disfigured	>disfigure	18538
 disfigurement	26165
@@ -14512,18 +14512,18 @@ disheartening	>dishearten	18344
 dishes	>dish	1935
 dishevel	99999
 disheveled	21541
-dishevelled	>dishevel	37415
+dishevelled	>dishevel	21541
 dishevelment	45252
 dishonest	12320
 dishonestly	12320
 dishonesty	17519
 dishonor	21366
 dishonorable	24763
-dishonorably	39984
+dishonorably	24763
 dishonored	41542
-dishonour	22127
-dishonourable	32706
-dishonoured	>dishonour	22127
+dishonour	21366
+dishonourable	24763
+dishonoured	>dishonour	21366
 dishpan	40570
 dishrag	33002
 dishtowel	30628
@@ -14605,9 +14605,9 @@ disobey	15476
 disorder	2368
 disordered	>disorder	2368
 disorderly	2368
-disorganisation	40635
-disorganise	33963
-disorganised	>disorganise	32790
+disorganisation	23059
+disorganise	19875
+disorganised	>disorganise	19875
 disorganization	23059
 disorganize	19875
 disorganized	>disorganize	19875
@@ -15157,7 +15157,7 @@ dorado	36140
 doran	29009
 dorchester	16035
 dordogne	34193
-dore	27713
+dore	22704
 doreen	7478
 dorian	13500
 doric	32900
@@ -15215,7 +15215,7 @@ doublespeak	36908
 doublet	25725
 doubling	>double	2202
 doubloon	37294
-doubly	13332
+doubly	2202
 doubt	1906
 doubter	19874
 doubtful	9015
@@ -15308,7 +15308,7 @@ downtrodden	32921
 downturn	8416
 downward	8257
 downwardly	8257
-downwards	25950
+downwards	8257
 downwind	18944
 downwinder	46614
 downy	24891
@@ -15372,9 +15372,9 @@ drama	2631
 dramatic	2119
 dramatically	3364
 dramatics	>dramatic	2119
-dramatisation	38177
-dramatise	21448
-dramatised	>dramatise	21448
+dramatisation	24174
+dramatise	12771
+dramatised	>dramatise	12771
 dramatist	21749
 dramatization	24174
 dramatize	12771
@@ -15497,7 +15497,7 @@ driveway	4769
 driving	>drive	490
 drizzle	9773
 drizzling	>drizzle	9773
-drizzly	33111
+drizzly	9773
 drogheda	37071
 drogue	45347
 droid	27327
@@ -15638,7 +15638,7 @@ duel	12498
 dueling	28951
 duelist	42543
 duell	36589
-duelling	>duell	36589
+duelling	>duell	28951
 duellist	46969
 dues	10492
 duet	12125
@@ -15757,7 +15757,7 @@ dura	27876
 durability	11734
 durable	7949
 durables	>durable	7949
-durably	45331
+durably	7949
 dural	43941
 duran	28929
 durance	31976
@@ -15952,7 +15952,7 @@ eastleigh	25130
 eastman	25464
 easton	13407
 eastward	14236
-eastwards	14945
+eastwards	14236
 eastwood	16083
 easy	549
 easy-going	99999
@@ -16134,7 +16134,7 @@ edvard	38576
 edward	1377
 edwardes	49753
 edwardian	24540
-edwards	4876
+edwards	1377
 edwin	9073
 edwina	25409
 ee	9371
@@ -16643,12 +16643,12 @@ empath	37068
 empathetic	17215
 empathetically	36280
 empathic	20127
-empathise	33663
+empathise	16751
 empathize	16751
 empathy	7585
 emperor	7060
 emphasis	2346
-emphasise	2686
+emphasise	1975
 emphasize	1975
 emphatic	14058
 emphatically	10680
@@ -16781,7 +16781,7 @@ endearing	>endear	15909
 endearingly	15909
 endearment	24643
 endeavor	5892
-endeavour	31964
+endeavour	5892
 endemic	12069
 endemism	37876
 ender	39603
@@ -16841,7 +16841,7 @@ energetic	7129
 energetically	18803
 energetics	>energetic	7129
 energies	>energy	615
-energise	22455
+energise	9205
 energize	9205
 energized	>energize	9205
 energizer	27240
@@ -16915,7 +16915,7 @@ enjambment	46682
 enjoin	19159
 enjoy	881
 enjoyable	9019
-enjoyably	42558
+enjoyably	9019
 enjoyment	7629
 enlarge	7530
 enlarged	>enlarge	7530
@@ -16946,11 +16946,11 @@ enormity	15686
 enormous	1994
 enormously	1994
 enough	374
-enquire	29201
+enquire	6687
 enquirer	13831
-enquiring	>enquire	23510
+enquiring	>enquire	6687
 enquiringly	23510
-enquiry	24159
+enquiry	3367
 enrage	12957
 enraged	>enrage	12957
 enrapture	26757
@@ -17045,7 +17045,7 @@ entrant	14110
 entrap	22164
 entrapment	20052
 entrapped	>entrap	22164
-entre	44759
+entre	709
 entreat	27532
 entreaty	21942
 entree	8922
@@ -17076,7 +17076,7 @@ envelope	3879
 enveloping	>envelop	10650
 envelopment	43155
 enviable	17454
-enviably	41257
+enviably	17454
 envied	>envy	8491
 envious	15366
 enviously	15366
@@ -17125,7 +17125,7 @@ ephesus	27148
 ephraim	44395
 epic	8602
 epicenter	16896
-epicentre	34707
+epicentre	16896
 epicure	43349
 epicurean	32071
 epicycle	45838
@@ -17181,7 +17181,7 @@ epithelial	24731
 epithelium	27495
 epithet	14731
 epitome	15775
-epitomise	15018
+epitomise	12479
 epitomize	12479
 epitope	42337
 epizootic	45185
@@ -17202,7 +17202,7 @@ eqn	9445
 equable	43969
 equably	43833
 equal	1830
-equalisation	36646
+equalisation	24396
 equalise	13004
 equaliser	13409
 equality	4590
@@ -17233,7 +17233,7 @@ equipment	1352
 equipoise	45548
 equipping	>equip	4145
 equitable	9927
-equitably	23141
+equitably	9927
 equity	3863
 equivalence	17793
 equivalency	20467
@@ -17532,7 +17532,7 @@ eugenie	28771
 eugenius	45943
 eukaryote	36073
 eukaryotic	41091
-eulogise	44472
+eulogise	26118
 eulogistic	99999
 eulogize	26118
 eulogy	17738
@@ -17563,7 +17563,7 @@ eurodollar	30519
 europa	16640
 europe	558
 european	1263
-europeanisation	49174
+europeanisation	43779
 europeanization	43779
 europeanized	38725
 europhile	44487
@@ -17598,9 +17598,9 @@ evanescence	38403
 evanescent	26321
 evangelical	6254
 evangelicalism	26086
-evangelisation	49917
-evangelise	41356
-evangelising	>evangelise	41356
+evangelisation	23077
+evangelise	25624
+evangelising	>evangelise	25624
 evangelism	20612
 evangelist	12170
 evangelista	39746
@@ -18227,7 +18227,7 @@ fable	12174
 fabled	13925
 fabliau	18380
 fabliaux	18379
-fabre	40093
+fabre	17202
 fabric	3059
 fabricate	10365
 fabricated	>fabricate	10365
@@ -18406,7 +18406,7 @@ familia	48822
 familial	10809
 familiar	1492
 familiarisation	33100
-familiarise	19670
+familiarise	17746
 familiarity	8057
 familiarization	34346
 familiarize	17746
@@ -18440,7 +18440,7 @@ fanon	31551
 fanshawe	29062
 fantail	34007
 fantasia	26327
-fantasise	22452
+fantasise	11858
 fantasist	40102
 fantasize	11858
 fantasized	>fantasize	11858
@@ -18514,7 +18514,7 @@ fascistic	37529
 fashanu	28045
 fashion	1922
 fashionable	7651
-fashionably	24859
+fashionably	7651
 fashioned	>fashion	1922
 fashioning	>fashion	1922
 fashionista	31118
@@ -18595,17 +18595,17 @@ favela	24042
 faversham	33682
 favor	2500
 favorable	4790
-favorably	10196
+favorably	4790
 favored	9922
 favoring	41543
 favorite	1593
 favoritism	17614
-favour	28142
-favourable	28013
-favourably	43049
-favoured	>favour	28142
-favourite	22274
-favouritism	19946
+favour	2500
+favourable	4790
+favourably	10196
+favoured	>favour	2500
+favourite	1593
+favouritism	17614
 fawcett	17626
 fawkes	22772
 fawley	37550
@@ -18640,7 +18640,7 @@ fearsome	14773
 fearsomely	14773
 feasibility	11824
 feasible	7591
-feasibly	39494
+feasibly	7591
 feast	5910
 feasting	>feast	5910
 feat	7177
@@ -18683,7 +18683,7 @@ fedorov	31401
 fee	1826
 feeble	12083
 feebleness	42345
-feebly	22219
+feebly	12083
 feed	>fee	1317
 feedback	3888
 feeder	10915
@@ -18816,10 +18816,10 @@ ferry	6492
 ferryboat	34064
 ferryman	36321
 fertile	7458
-fertilisation	23198
-fertilise	23467
-fertilised	>fertilise	23467
-fertiliser	9068
+fertilisation	13121
+fertilise	13459
+fertilised	>fertilise	13459
+fertiliser	6367
 fertility	6103
 fertilization	13121
 fertilize	13459
@@ -18830,7 +18830,7 @@ fervent	14117
 fervently	14117
 fervid	33475
 fervor	11027
-fervour	11217
+fervour	11027
 fescue	27132
 fess	27500
 fest	45700
@@ -18896,7 +18896,7 @@ fib	29376
 fiber	2594
 fiberboard	33636
 fiberglass	13397
-fibre	24899
+fibre	2594
 fibreboard	45925
 fibreglass	20228
 fibril	39016
@@ -18929,7 +18929,7 @@ fiddle	11650
 fiddlehead	35968
 fiddler	22951
 fiddling	>fiddle	11650
-fiddly	19632
+fiddly	11650
 fide	43470
 fidel	24151
 fidelity	10174
@@ -19358,9 +19358,9 @@ flavored	>flavor	3118
 flavorful	14833
 flavoring	>flavor	3118
 flavorless	34481
-flavour	3966
-flavoured	>flavour	3966
-flavouring	>flavour	3966
+flavour	3118
+flavoured	>flavour	3118
+flavouring	>flavour	3118
 flavoursome	45617
 flaw	5399
 flawed	>flaw	5399
@@ -19404,7 +19404,7 @@ fleury	29974
 flex	8856
 flexibility	4323
 flexible	4227
-flexibly	27469
+flexibly	4227
 flexing	>flex	8856
 flexion	18947
 flexitime	49533
@@ -19818,7 +19818,7 @@ forerunner	17730
 foresee	7614
 foreseeability	44272
 foreseeable	11604
-foreseeably	45384
+foreseeably	11604
 foreshadow	15685
 foreshadowing	>foreshadow	15685
 foreshore	46785
@@ -19877,9 +19877,9 @@ form	523
 formal	2211
 formaldehyde	19919
 formalin	39107
-formalisation	39853
-formalise	19232
-formalised	>formalise	19232
+formalisation	33928
+formalise	17424
+formalised	>formalise	17424
 formalism	22167
 formalist	38567
 formalistic	34383
@@ -19903,7 +19903,7 @@ formerly	442
 formic	45577
 formica	22414
 formidable	6229
-formidably	37709
+formidably	6229
 forming	>form	523
 formless	24555
 formlessness	39170
@@ -19969,8 +19969,8 @@ foss	41025
 fossa	23732
 fosse	37567
 fossil	5043
-fossilise	49678
-fossilised	>fossilise	35065
+fossilise	31133
+fossilised	>fossilise	22480
 fossilization	39381
 fossilize	31133
 fossilized	>fossilize	22480
@@ -20002,7 +20002,7 @@ foundry	18136
 fount	29001
 fountain	5279
 fountainhead	35172
-four	247
+four	13
 four-poster	99999
 fourfold	23621
 fourier	29684
@@ -20116,7 +20116,7 @@ franz	12703
 fraser	5843
 frat	19132
 fraternal	14687
-fraternise	44636
+fraternise	31364
 fraternity	9247
 fraternization	32874
 fraternize	31364
@@ -20673,8 +20673,8 @@ galsworthy	36146
 galton	28129
 galumph	43687
 galvanic	32707
-galvanise	20490
-galvanised	>galvanise	20490
+galvanise	14044
+galvanised	>galvanise	14044
 galvanization	99999
 galvanize	14044
 galvanized	>galvanize	14044
@@ -20967,9 +20967,9 @@ genealogy	14582
 general	804
 generale	45659
 generalisable	40620
-generalisation	12216
-generalise	15274
-generalised	>generalise	15274
+generalisation	8708
+generalise	10707
+generalised	>generalise	10707
 generalissimo	34633
 generalist	20021
 generality	17375
@@ -21243,7 +21243,7 @@ gigantism	41515
 gigawatt	36344
 giggle	7352
 giggling	>giggle	7352
-giggly	39445
+giggly	7352
 giggs	29342
 gigi	48051
 gigli	45094
@@ -21375,13 +21375,13 @@ glam	22038
 glamis	44022
 glamor	9073
 glamorgan	10732
-glamorise	40507
+glamorise	24565
 glamorization	44850
 glamorize	24565
 glamorous	8060
 glamorously	8060
 glamour	8154
-glamourous	45784
+glamourous	8060
 glance	2417
 glancing	>glance	2417
 glancingly	28906
@@ -21471,7 +21471,7 @@ gloat	17861
 gloating	>gloat	17861
 glob	23216
 global	1110
-globalisation	36583
+globalisation	6449
 globalism	26467
 globalization	6449
 globalize	24911
@@ -22323,7 +22323,7 @@ grudging	>grudge	14032
 grudgingly	14184
 gruel	25887
 grueling	14218
-gruelling	44115
+gruelling	14218
 gruesome	11393
 gruesomely	11393
 gruff	16108
@@ -22947,7 +22947,7 @@ harbinger	16191
 harbor	5726
 harbored	>harbor	5726
 harborough	28668
-harbour	36866
+harbour	5726
 harcourt	22654
 hard	438
 hard-boiled	99999
@@ -23031,8 +23031,8 @@ harmonically	35956
 harmonious	12523
 harmoniously	12523
 harmonisation	16592
-harmonise	15174
-harmonised	>harmonise	15174
+harmonise	14919
+harmonised	>harmonise	14919
 harmonium	40765
 harmonization	24268
 harmonize	14919
@@ -23378,7 +23378,7 @@ heave	9170
 heaven	2626
 heavenly	2626
 heavenward	25658
-heavenwards	36641
+heavenwards	25658
 heavily	1005
 heaviness	21045
 heaving	>heave	9170
@@ -24145,7 +24145,7 @@ holster	12973
 holstered	>holster	12973
 holt	12766
 holton	39886
-holy	2375
+holy	1213
 holyfield	30791
 holyhead	25499
 holyrood	26023
@@ -24196,7 +24196,7 @@ homesteading	>homestead	12668
 homestretch	34493
 hometown	5471
 homeward	24925
-homewards	38479
+homewards	24925
 homework	4778
 homeworker	31115
 homey	15996
@@ -24220,8 +24220,8 @@ homogenate	45803
 homogeneity	15566
 homogeneous	11195
 homogeneously	11195
-homogenisation	49808
-homogenise	46048
+homogenisation	26675
+homogenise	23413
 homogenization	26675
 homogenize	23413
 homogenized	>homogenize	23413
@@ -24273,7 +24273,7 @@ honky	30222
 honolulu	35811
 honor	2057
 honorable	7084
-honorably	23253
+honorably	7084
 honorarium	32525
 honorary	10265
 honored	13385
@@ -24281,11 +24281,11 @@ honoree	20135
 honorific	29695
 honoring	>honor	2057
 honorius	43815
-honour	32290
-honourable	33544
+honour	2057
+honourable	7084
 honourably	21411
-honoured	>honour	14230
-honouring	>honour	32290
+honoured	>honour	2057
+honouring	>honour	2057
 hoo	28768
 hooch	30282
 hood	5182
@@ -24374,7 +24374,7 @@ horowitz	29951
 horrendous	11785
 horrendously	11785
 horrible	3750
-horribly	12255
+horribly	3750
 horrid	17286
 horrific	9137
 horrifically	37255
@@ -24428,10 +24428,10 @@ hoskyns	30114
 hosni	30487
 hospice	10316
 hospitable	14491
-hospitably	42585
+hospitably	14491
 hospital	647
-hospitalisation	33290
-hospitalise	26096
+hospitalisation	11450
+hospitalise	10071
 hospitality	8356
 hospitalization	11450
 hospitalize	10071
@@ -24608,7 +24608,7 @@ human	399
 humane	8511
 humanely	8511
 humaneness	39471
-humanise	37917
+humanise	18160
 humanism	15197
 humanist	15277
 humanistic	16807
@@ -24632,7 +24632,7 @@ humble	5970
 humbled	>humble	5970
 humbleness	41912
 humbling	>humble	5970
-humbly	18569
+humbly	5970
 humboldt	36926
 humbug	27711
 humdinger	44438
@@ -24665,10 +24665,10 @@ humorless	22522
 humorlessly	22522
 humorous	9877
 humorously	9877
-humour	3219
-humoured	>humour	3219
+humour	3057
+humoured	>humour	3057
 humourless	21870
-humourous	42902
+humourous	9877
 hump	13883
 humpback	21537
 humpbacked	>humpback	21537
@@ -24775,7 +24775,7 @@ hyacinth	21107
 hyatt	34133
 hybrid	6840
 hybridisation	18094
-hybridise	30205
+hybridise	28384
 hybridity	27991
 hybridization	21995
 hybridize	28384
@@ -24906,7 +24906,7 @@ hypnotherapist	40348
 hypnotherapy	37303
 hypnotic	14877
 hypnotically	32317
-hypnotise	23224
+hypnotise	18341
 hypnotism	39697
 hypnotist	27760
 hypnotize	18341
@@ -24942,7 +24942,7 @@ hypothermia	17686
 hypothermic	36284
 hypotheses	>hypothesis	3377
 hypothesis	3377
-hypothesise	23355
+hypothesise	8799
 hypothesize	8799
 hypothesized	>hypothesize	8799
 hypothetical	8049
@@ -25048,9 +25048,9 @@ idc	31446
 ide	28882
 idea	311
 ideal	2815
-idealisation	41585
-idealise	41697
-idealised	>idealise	20993
+idealisation	24641
+idealise	17388
+idealised	>idealise	14349
 idealism	11045
 idealist	17991
 idealistic	11860
@@ -25066,7 +25066,7 @@ idem	30767
 identical	3822
 identically	3822
 identifiable	10546
-identifiably	40280
+identifiably	10546
 identification	3289
 identified	>identify	770
 identifier	22729
@@ -25102,13 +25102,13 @@ idled	>idle	8146
 idleness	23589
 idler	36265
 idling	>idle	8146
-idly	8858
+idly	8146
 idol	9381
 idolater	39692
 idolatrize	99999
 idolatrous	32744
 idolatry	22843
-idolise	25893
+idolise	18359
 idolization	46732
 idolize	18359
 idris	27208
@@ -25277,8 +25277,8 @@ imminence	30614
 imminent	6712
 imminently	6712
 immobile	16603
-immobilise	20455
-immobilised	>immobilise	20455
+immobilise	16616
+immobilised	>immobilise	16616
 immobility	23903
 immobilization	29912
 immobilize	16616
@@ -25294,13 +25294,13 @@ immoral	9751
 immorality	19298
 immorally	9751
 immortal	11365
-immortalise	21384
+immortalise	17923
 immortality	12858
 immortalize	17923
 immovable	22467
 immune	4200
-immunisation	23141
-immunise	25764
+immunisation	13077
+immunise	18368
 immunity	6941
 immunization	13077
 immunize	18368
@@ -25364,7 +25364,7 @@ impeachable	18414
 impeached	>impeach	13892
 impeachment	7636
 impeccable	12871
-impeccably	18951
+impeccably	12871
 impecunious	37761
 impedance	25837
 impede	8791
@@ -25377,11 +25377,11 @@ impend	99999
 impending	>impend	8308
 impenetrability	40051
 impenetrable	13690
-impenetrably	43129
+impenetrably	13690
 impenitent	99999
 imperative	8360
 imperceptible	19580
-imperceptibly	19643
+imperceptibly	19580
 imperfect	10063
 imperfection	12940
 imperfectly	10063
@@ -25402,7 +25402,7 @@ impermanent	36170
 impermeability	46779
 impermeable	26837
 impermissible	24286
-impermissibly	37133
+impermissibly	24286
 impersonal	12028
 impersonality	33730
 impersonally	12028
@@ -25412,7 +25412,7 @@ impersonator	22307
 impertinence	30600
 impertinent	28609
 imperturbable	31906
-imperturbably	44313
+imperturbably	31906
 impervious	15239
 impetigo	41815
 impetuosity	39790
@@ -25429,14 +25429,14 @@ impish	24974
 impishly	24974
 implacability	44405
 implacable	18770
-implacably	33906
+implacably	18770
 implant	6359
 implantable	27505
 implantation	18976
 implanted	>implant	6359
 implausibility	38472
 implausible	17010
-implausibly	35530
+implausibly	17010
 implement	2285
 implementation	3530
 implemented	>implement	2285
@@ -25477,7 +25477,7 @@ imposing	>impose	2334
 imposition	11155
 impossibility	12861
 impossible	1606
-impossibly	12189
+impossibly	1606
 impost	45852
 imposter	26902
 impostor	21752
@@ -25526,7 +25526,7 @@ imprisoned	>imprison	8465
 imprisonment	9862
 improbability	31032
 improbable	10684
-improbably	21769
+improbably	10684
 impromptu	13281
 improper	8245
 improperly	8245
@@ -25609,7 +25609,7 @@ inattention	18567
 inattentive	22435
 inattentiveness	35697
 inaudible	6808
-inaudibly	33171
+inaudibly	6808
 inaugural	8015
 inaugurate	11908
 inauguration	9602
@@ -25626,7 +25626,7 @@ inbuilt	18991
 inc	1607
 inca	17387
 incalculable	21333
-incalculably	40426
+incalculably	21333
 incan	35299
 incandescence	34691
 incandescent	16089
@@ -25708,7 +25708,7 @@ incommensurable	29972
 incommensurate	43644
 incommunicado	36680
 incomparable	18700
-incomparably	30010
+incomparably	18700
 incompatibility	19361
 incompatible	10142
 incompetence	11975
@@ -25721,11 +25721,11 @@ incompleteness	27309
 incompletion	36401
 incomprehensibility	35640
 incomprehensible	11659
-incomprehensibly	33837
+incomprehensibly	11659
 incomprehension	26223
 incompressible	39068
 inconceivable	13249
-inconceivably	35672
+inconceivably	13249
 inconclusive	14046
 inconclusively	14046
 incongruence	34849
@@ -25741,7 +25741,7 @@ inconsistency	9298
 inconsistent	7031
 inconsistently	7031
 inconsolable	26616
-inconsolably	36978
+inconsolably	26616
 inconspicuous	20229
 inconspicuously	20229
 inconstancy	37595
@@ -25750,7 +25750,7 @@ incontestable	35738
 incontinence	17963
 incontinent	27616
 incontrovertible	24368
-incontrovertibly	38533
+incontrovertibly	24368
 inconvenience	10754
 inconvenient	13410
 inconveniently	13410
@@ -25763,7 +25763,7 @@ incorrectly	7280
 incorrectness	40064
 incorrigibility	99999
 incorrigible	25104
-incorrigibly	40943
+incorrigibly	25104
 incorruptibility	42440
 incorruptible	30321
 increase	660
@@ -25771,7 +25771,7 @@ increased	>increase	660
 increasing	>increase	660
 increasingly	1585
 incredible	3026
-incredibly	4271
+incredibly	3026
 incredulity	22402
 incredulous	14129
 incredulously	14129
@@ -25795,7 +25795,7 @@ incumbency	25902
 incumbent	7904
 incur	8042
 incurable	17200
-incurably	35457
+incurably	17200
 incurious	40168
 incursion	13983
 incus	32078
@@ -25813,14 +25813,14 @@ indecisiveness	31783
 indecorous	40811
 indeed	848
 indefatigable	23369
-indefatigably	45368
+indefatigably	23369
 indefensible	21778
 indefinable	26368
-indefinably	44616
+indefinably	26368
 indefinite	13974
 indefinitely	8418
 indelible	15418
-indelibly	23337
+indelibly	15418
 indelicate	32961
 indemnification	33904
 indemnify	34150
@@ -25836,7 +25836,7 @@ independent	1265
 independently	1265
 inder	32218
 indescribable	21007
-indescribably	35272
+indescribably	21007
 indestructible	20106
 indeterminacy	22934
 indeterminate	16129
@@ -25894,18 +25894,18 @@ indispensible	41922
 indisposed	33526
 indisposition	44885
 indisputable	17939
-indisputably	21903
+indisputably	17939
 indissoluble	35437
-indissolubly	44198
+indissolubly	35437
 indistinct	17925
 indistinctly	17925
 indistinguishable	12351
-indistinguishably	48376
+indistinguishably	12351
 indite	99999
 indium	36456
 individual	762
-individualise	37384
-individualised	>individualise	25573
+individualise	19755
+individualised	>individualise	12700
 individualism	10574
 individualist	20896
 individualistic	14947
@@ -25956,9 +25956,9 @@ indurate	99999
 induration	46150
 indus	28876
 industrial	1913
-industrialisation	13034
-industrialise	36171
-industrialised	>industrialise	12687
+industrialisation	12437
+industrialise	23391
+industrialised	>industrialise	7950
 industrialism	32024
 industrialist	14888
 industrialization	12437
@@ -25981,7 +25981,7 @@ inebriated	>inebriate	26349
 inebriation	35707
 inedible	25934
 ineffable	21779
-ineffably	42762
+ineffably	21779
 ineffaceable	99999
 ineffective	7869
 ineffectively	7869
@@ -26000,14 +26000,14 @@ inelegantly	31158
 ineligibility	40154
 ineligible	15452
 ineluctable	29606
-ineluctably	34232
+ineluctably	29606
 inept	13957
 ineptitude	20958
 ineptly	13957
 ineptness	33698
 inequality	6991
 inequitable	24251
-inequitably	46115
+inequitably	24251
 inequity	12110
 ineradicable	32384
 inerrancy	35030
@@ -26015,15 +26015,15 @@ inert	13911
 inertia	12961
 inertial	24563
 inescapable	12878
-inescapably	25030
+inescapably	12878
 inessential	37631
 inestimable	30046
 inevitability	14091
 inevitable	3561
-inevitably	4649
+inevitably	3561
 inexact	26569
 inexcusable	21493
-inexcusably	40812
+inexcusably	21493
 inexhaustible	20014
 inexorable	17682
 inexorably	15492
@@ -26036,9 +26036,9 @@ inexpert	40275
 inexpertly	40275
 inexpiable	99999
 inexplicable	13006
-inexplicably	14738
+inexplicably	13006
 inexpressible	31054
-inexpressibly	37602
+inexpressibly	31054
 inexpressive	40018
 inextinguishable	45152
 inextricable	27017
@@ -26047,7 +26047,7 @@ inez	31373
 inf	49905
 infallibility	25311
 infallible	19542
-infallibly	35668
+infallibly	19542
 infamous	7661
 infamously	7661
 infamy	23921
@@ -26124,7 +26124,7 @@ inflection	16353
 inflectional	43577
 inflexibility	27887
 inflexible	17102
-inflexibly	44324
+inflexibly	17102
 inflexion	33643
 inflict	6479
 infliction	28692
@@ -26340,13 +26340,13 @@ insanely	6471
 insanitary	33363
 insanity	9821
 insatiable	15425
-insatiably	42427
+insatiably	15425
 inscribe	9201
 inscribed	>inscribe	9201
 inscription	8978
 inscrutability	41745
 inscrutable	18390
-inscrutably	46249
+inscrutably	18390
 inseam	37604
 insect	3405
 insecticidal	35140
@@ -26363,14 +26363,14 @@ insemination	21824
 insensate	39220
 insensibility	44931
 insensible	31098
-insensibly	43617
+insensibly	31098
 insensitive	11592
 insensitively	11592
 insensitivity	17432
 insentient	99999
 inseparability	34970
 inseparable	12640
-inseparably	33284
+inseparably	12640
 insert	4301
 inserted	>insert	4301
 insertion	14660
@@ -26460,9 +26460,9 @@ institute	7980
 institutes	>institute	7980
 institution	987
 institutional	3206
-institutionalisation	39690
-institutionalise	20962
-institutionalised	>institutionalise	20961
+institutionalisation	16948
+institutionalise	11149
+institutionalised	>institutionalise	11149
 institutionalism	41713
 institutionalization	16948
 institutionalize	11149
@@ -26489,7 +26489,7 @@ insubordinate	36912
 insubordination	25028
 insubstantial	21275
 insufferable	24043
-insufferably	35256
+insufferably	24043
 insufficiency	23952
 insufficient	7113
 insufficiently	7113
@@ -26554,7 +26554,7 @@ intelligently	3709
 intelligentsia	17796
 intelligibility	24302
 intelligible	17337
-intelligibly	39332
+intelligibly	17337
 intemperance	36520
 intemperate	28682
 intend	1536
@@ -26606,7 +26606,7 @@ intercessory	33940
 interchange	13656
 interchangeability	36889
 interchangeable	14996
-interchangeably	21938
+interchangeably	14996
 intercity	32268
 intercoastal	44888
 intercollegiate	16366
@@ -26685,7 +26685,7 @@ interment	29083
 intermesh	48793
 intermezzo	46367
 interminable	16867
-interminably	32210
+interminably	16867
 intermingle	22330
 intermingled	>intermingle	22330
 intermingling	>intermingle	22330
@@ -26699,8 +26699,8 @@ intermolecular	46415
 intermountain	32202
 intern	8079
 internal	1728
-internalise	33059
-internalised	>internalise	33059
+internalise	10853
+internalised	>internalise	10853
 internalization	24179
 internalize	10853
 internalized	>internalize	10853
@@ -26708,8 +26708,8 @@ internalizing	>internalize	10853
 internally	1728
 international	500
 internationale	26286
-internationalisation	26623
-internationalise	37329
+internationalisation	22940
+internationalise	26874
 internationalism	21019
 internationalist	22904
 internationalization	22940
@@ -26836,7 +26836,7 @@ intimidator	38947
 intimidatory	40610
 into	65
 intolerable	12516
-intolerably	32991
+intolerably	12516
 intolerance	10250
 intolerant	15308
 intonation	18321
@@ -26990,7 +26990,7 @@ inviolable	26584
 inviolate	34695
 invisibility	17123
 invisible	3811
-invisibly	23624
+invisibly	3811
 invitation	4072
 invitational	20252
 invite	1601
@@ -27014,7 +27014,7 @@ invulnerable	23429
 inward	11176
 inwardly	11176
 inwardness	32769
-inwards	31079
+inwards	11176
 io	44237
 ioc	41938
 iod	43733
@@ -27026,8 +27026,8 @@ ion	10273
 iona	23512
 ionian	43092
 ionic	27298
-ionise	39229
-ionised	>ionise	39229
+ionise	21826
+ionised	>ionise	21826
 ionization	25838
 ionize	21826
 ionized	>ionize	21826
@@ -27114,9 +27114,9 @@ irredeemable	36773
 irredentism	41743
 irredentist	36900
 irreducible	22082
-irreducibly	37905
+irreducibly	22082
 irrefutable	20892
-irrefutably	38627
+irrefutably	20892
 irregardless	40617
 irregular	8410
 irregularity	12549
@@ -27128,22 +27128,22 @@ irrelevantly	5782
 irreligion	42851
 irreligious	33366
 irremediable	36749
-irremediably	38908
+irremediably	36749
 irreparable	20436
-irreparably	26886
+irreparably	20436
 irreplaceable	18029
 irrepressible	20380
-irrepressibly	36577
+irrepressibly	20380
 irreproachable	39794
 irresistible	9066
-irresistibly	23760
+irresistibly	9066
 irresolute	38088
 irresolution	35788
 irresolvable	37335
 irrespective	14501
 irresponsibility	19863
 irresponsible	7972
-irresponsibly	26098
+irresponsibly	7972
 irretrievable	29781
 irretrievably	26591
 irreverence	25545
@@ -27151,7 +27151,7 @@ irreverent	16657
 irreverently	16657
 irreversibility	31700
 irreversible	12545
-irreversibly	26370
+irreversibly	12545
 irrevocable	19624
 irrevocably	17752
 irrigate	16313
@@ -27160,7 +27160,7 @@ irrigation	6974
 irrigator	33937
 irritability	19072
 irritable	14272
-irritably	22377
+irritably	14272
 irritant	18052
 irritate	8466
 irritated	>irritate	8466
@@ -27260,8 +27260,8 @@ italia	25329
 italian	2637
 italianate	27596
 italic	40711
-italicise	36747
-italicised	>italicise	36747
+italicise	32360
+italicised	>italicise	32360
 italicize	32360
 italicized	>italicize	32360
 italics	>italic	18391
@@ -27418,7 +27418,7 @@ janey	45423
 jangle	20883
 jangled	>jangle	20883
 jangling	>jangle	20883
-jangly	43343
+jangly	20883
 janice	10848
 janie	38089
 janine	28239
@@ -27541,7 +27541,7 @@ jennings	15862
 jenny	3882
 jens	>jen	18170
 jensen	22296
-jeopardise	11690
+jeopardise	7976
 jeopardize	7976
 jeopardy	8398
 jepson	49305
@@ -27592,7 +27592,7 @@ jeweled	22406
 jeweler	13520
 jewell	45142
 jewelled	>jewel	6074
-jeweller	45083
+jeweller	13520
 jewellery	34122
 jewelry	4187
 jewels	>jewel	6074
@@ -27831,8 +27831,8 @@ judea	38690
 judean	34082
 judge	1115
 judged	>judge	1115
-judgement	14669
-judgemental	23282
+judgement	1900
+judgemental	16131
 judgeship	24729
 judging	>judge	1115
 judgment	1900
@@ -27894,7 +27894,7 @@ june	691
 jung	21280
 jungian	24519
 jungle	4507
-jungly	21280
+jungly	4507
 junior	2451
 juniper	13393
 junk	5130
@@ -27927,7 +27927,7 @@ just	66
 justice	1481
 justiciable	39587
 justifiable	15440
-justifiably	17609
+justifiably	15440
 justification	5816
 justificatory	44251
 justified	>justify	2834
@@ -28519,7 +28519,7 @@ knowingness	37863
 knowledgable	44064
 knowledge	839
 knowledgeable	7342
-knowledgeably	33463
+knowledgeably	7342
 knowles	22033
 knowlton	47097
 known	>know	47
@@ -28671,10 +28671,10 @@ laborer	6939
 laboring	>labor	1123
 laborious	18512
 laboriously	18512
-labour	16348
-laboured	>labour	16348
-labourer	32892
-labouring	>labour	16348
+labour	1123
+laboured	>labour	1123
+labourer	6939
+labouring	>labour	1123
 labourism	31024
 labrador	15572
 labrum	42802
@@ -28699,7 +28699,7 @@ lackadaisical	28654
 lackey	24957
 lacking	>lack	1229
 lackluster	16764
-lacklustre	19375
+lacklustre	16764
 laconic	23248
 laconically	35551
 lacquer	17476
@@ -28793,7 +28793,7 @@ lamely	9982
 lameness	36176
 lament	7387
 lamentable	25908
-lamentably	37707
+lamentably	25908
 lamentation	23933
 lamented	>lament	7387
 lamina	34065
@@ -29031,7 +29031,7 @@ lau	47552
 laud	13707
 lauda	31174
 laudable	19227
-laudably	45670
+laudably	19227
 laudanum	34444
 laudatory	28416
 lauded	>laud	13707
@@ -29039,7 +29039,7 @@ lauder	22796
 lauderdale	26022
 laugh	861
 laughable	16571
-laughably	31302
+laughably	16571
 laugher	37051
 laughing	>laugh	861
 laughingly	14892
@@ -29285,15 +29285,15 @@ leftist	9101
 leftmost	41320
 leftover	9769
 leftward	35534
-leftwards	38218
+leftwards	35534
 lefty	14835
 leg	856
 legacy	3189
 legal	883
 legalese	32056
-legalisation	35276
-legalise	21864
-legalised	>legalise	21864
+legalisation	15381
+legalise	10758
+legalised	>legalise	10758
 legalism	30496
 legalistic	23263
 legality	13905
@@ -29318,7 +29318,7 @@ leggy	24465
 leghorn	37156
 legibility	29095
 legible	19753
-legibly	44660
+legibly	19753
 legion	10204
 legionary	42200
 legionnaire	31307
@@ -29335,7 +29335,7 @@ legitimate	3195
 legitimately	3195
 legitimating	>legitimate	3195
 legitimation	24459
-legitimise	22200
+legitimise	11516
 legitimization	30191
 legitimize	11516
 legitimized	>legitimize	11516
@@ -29574,9 +29574,9 @@ libelous	34067
 liber	44756
 liberace	46447
 liberal	1993
-liberalisation	16871
-liberalise	25979
-liberalising	>liberalise	25979
+liberalisation	8845
+liberalise	16375
+liberalising	>liberalise	16375
 liberalism	8161
 liberality	36472
 liberalization	8845
@@ -29608,14 +29608,14 @@ librarianship	39500
 libraries	>library	2129
 library	2129
 libration	39695
-libre	46553
+libre	44756
 librettist	32753
 libretto	22650
 libya	7416
 libyan	16500
-licence	29631
+licence	2872
 licencee	46154
-licencing	>licence	29631
+licencing	>licence	2872
 license	2872
 licensed	>license	2872
 licensee	23069
@@ -29987,7 +29987,7 @@ living	>live	210
 living-room	99999
 livingston	17360
 livingstone	12862
-livre	38311
+livre	4667
 liz	4056
 liza	13477
 lizard	7802
@@ -30046,9 +30046,9 @@ lobular	43113
 lobule	44828
 local	423
 locale	9800
-localisation	29404
-localise	23827
-localised	>localise	23827
+localisation	21883
+localise	18618
+localised	>localise	12852
 localism	32852
 locality	11068
 localization	21883
@@ -30142,7 +30142,7 @@ logjam	23748
 logo	5920
 logocentric	35829
 logon	28897
-logue	44722
+logue	3423
 logwood	46698
 loin	14244
 loincloth	25444
@@ -30564,7 +30564,7 @@ lusterless	39394
 lustful	27649
 lustfully	27649
 lustily	19459
-lustre	33640
+lustre	15444
 lustreless	42896
 lustrous	19780
 lusty	19459
@@ -30595,7 +30595,7 @@ lvov	45504
 lw	47420
 lwt	27658
 lx	29819
-ly	49592
+ly	4157
 lyall	29147
 lybrand	17307
 lycanthrope	46436
@@ -30837,7 +30837,7 @@ magnetar	33786
 magnetic	4830
 magnetically	27247
 magnetics	>magnetic	4830
-magnetise	43173
+magnetise	31529
 magnetism	17795
 magnetite	36719
 magnetization	31705
@@ -31331,10 +31331,10 @@ margery	17771
 margin	3308
 marginal	6094
 marginalia	34514
-marginalisation	36741
-marginalise	22780
-marginalised	>marginalise	22780
-marginalising	>marginalise	22780
+marginalisation	16849
+marginalise	10985
+marginalised	>marginalise	10985
+marginalising	>marginalise	10985
 marginality	23500
 marginalization	16849
 marginalize	10985
@@ -31614,7 +31614,7 @@ mated	>mate	4061
 mater	13387
 materia	44012
 material	641
-materialise	11429
+materialise	8408
 materialism	12791
 materialist	20680
 materialistic	16990
@@ -31739,7 +31739,7 @@ maximalist	38322
 maximally	17160
 maximilian	26807
 maximisation	26825
-maximise	7248
+maximise	5895
 maximization	27609
 maximize	5895
 maximum	3603
@@ -31914,7 +31914,7 @@ meadowsweet	49123
 meads	>mead	27859
 meager	9607
 meagerly	9607
-meagre	38175
+meagre	9607
 meal	1710
 mealie	42160
 meals	>meal	1710
@@ -31945,7 +31945,7 @@ mearns	43093
 measles	17914
 measly	23217
 measurable	11403
-measurably	27513
+measurably	11403
 measure	941
 measured	>measure	941
 measureless	44856
@@ -31970,7 +31970,7 @@ mechanical	3729
 mechanically	3729
 mechanics	>mechanic	4260
 mechanisation	20985
-mechanised	23926
+mechanised	20087
 mechanism	2677
 mechanistic	21570
 mechanization	24231
@@ -32158,12 +32158,12 @@ memoir	5572
 memoirist	35765
 memorabilia	10676
 memorable	6013
-memorably	23965
+memorably	6013
 memorandum	10968
 memorial	4564
 memorialization	40832
 memorialize	17233
-memorise	18986
+memorise	8276
 memorization	20592
 memorize	8276
 memorized	>memorize	8276
@@ -32316,9 +32316,9 @@ mesh	7709
 meshing	>mesh	7709
 mesic	41465
 mesmeric	45133
-mesmerise	20234
-mesmerised	>mesmerise	20234
-mesmerising	>mesmerise	20234
+mesmerise	11762
+mesmerised	>mesmerise	11762
+mesmerising	>mesmerise	11762
 mesmerism	99999
 mesmerize	11762
 mesmerized	>mesmerize	11762
@@ -32353,7 +32353,7 @@ mestizo	19416
 met	>meet	288
 metabolic	10967
 metabolically	34623
-metabolise	41112
+metabolise	20429
 metabolism	9561
 metabolite	25912
 metabolize	20429
@@ -32746,7 +32746,7 @@ millie	13453
 milligan	24186
 milligram	26596
 milliliter	27900
-millilitre	35763
+millilitre	27900
 millimeter	12635
 millimetre	9848
 milliner	33021
@@ -32834,7 +32834,7 @@ mingling	>mingle	8350
 minh	17905
 mini	11257
 miniature	6061
-miniaturisation	39575
+miniaturisation	29306
 miniaturist	39237
 miniaturization	29306
 miniaturize	29849
@@ -32853,8 +32853,8 @@ minimalism	21610
 minimalist	15591
 minimalistic	46248
 minimally	4313
-minimisation	43450
-minimise	5827
+minimisation	25483
+minimise	3941
 minimization	25483
 minimize	3941
 minimized	>minimize	3941
@@ -32947,7 +32947,7 @@ misbegotten	30890
 misbehave	17441
 misbehaving	>misbehave	17441
 misbehavior	16895
-misbehaviour	20844
+misbehaviour	16895
 miscalculate	21305
 miscalculation	17335
 miscarriage	13038
@@ -32973,7 +32973,7 @@ miscreant	26021
 miscue	28980
 misdeed	17551
 misdemeanor	10750
-misdemeanour	14645
+misdemeanour	10750
 misdescribe	48772
 misdiagnosed	43425
 misdiagnosis	28857
@@ -32984,7 +32984,7 @@ miseducation	36650
 miser	27117
 miserable	5769
 miserables	39039
-miserably	14018
+miserably	5769
 misericord	48365
 miserliness	44116
 miserly	27117
@@ -33015,7 +33015,7 @@ misinterpret	14400
 misinterpretation	20698
 misjudge	18197
 misjudged	>misjudge	18197
-misjudgement	33323
+misjudgement	24189
 misjudgment	24189
 mislabeled	45272
 mislay	33589
@@ -33132,7 +33132,7 @@ mitosis	38192
 mitotic	35887
 mitra	47942
 mitral	35239
-mitre	33454
+mitre	26511
 mitred	43568
 mitsubishi	17034
 mitsui	39942
@@ -33174,8 +33174,8 @@ mob	5707
 mobbed	>mob	5707
 mobil	33108
 mobile	4686
-mobilisation	21681
-mobilise	12386
+mobilisation	10031
+mobilise	6235
 mobility	5701
 mobilization	10031
 mobilize	6235
@@ -33200,7 +33200,7 @@ model	504
 modeled	28041
 modeler	25499
 modeling	6704
-modeller	27287
+modeller	25499
 modelling	>model	504
 modem	5518
 modena	36720
@@ -33212,10 +33212,10 @@ moderator	12436
 modern	1046
 modern-day	99999
 moderne	43449
-modernisation	10434
-modernise	12559
-modernised	>modernise	12559
-modernising	>modernise	12559
+modernisation	8383
+modernise	10368
+modernised	>modernise	10368
+modernising	>modernise	10368
 modernism	10170
 modernist	9599
 modernistic	35747
@@ -33274,9 +33274,9 @@ moistened	>moisten	15144
 moistly	6541
 moistness	34673
 moisture	5447
-moisturise	45465
-moisturiser	27021
-moisturising	>moisturise	30437
+moisturise	25232
+moisturiser	15317
+moisturising	>moisturise	22415
 moisturize	25232
 moisturizer	15317
 moisturizing	>moisturize	22415
@@ -33429,7 +33429,7 @@ mononucleosis	32004
 monophyletic	46620
 monoplane	42877
 monopole	37695
-monopolise	19820
+monopolise	17391
 monopolist	27498
 monopolistic	23145
 monopolization	34529
@@ -33551,7 +33551,7 @@ mor	28073
 moraine	29572
 moral	1459
 morale	7507
-moralise	36412
+moralise	26962
 moralism	27204
 moralist	21627
 moralistic	20811
@@ -33719,7 +33719,7 @@ motorcyclist	25130
 motorhome	35823
 motoric	45999
 motoring	>motor	3138
-motorised	22926
+motorised	15679
 motorist	9411
 motorized	15679
 motorman	39833
@@ -33767,7 +33767,7 @@ mourne	29835
 mourner	12726
 mournful	15738
 mournfully	15738
-mourning	>mourn	6768
+mourning	>mourn	357
 mouse	3305
 mousetrap	24713
 moussa	30523
@@ -33923,7 +33923,7 @@ multicellular	31821
 multicenter	34825
 multichannel	48555
 multicolored	14843
-multicoloured	22992
+multicoloured	14843
 multicomponent	37150
 multicultural	6792
 multiculturalism	11084
@@ -33960,7 +33960,7 @@ multiplication	16434
 multiplicative	36971
 multiplicity	14352
 multiplier	19668
-multiply	6148
+multiply	1948
 multiplying	>multiply	6148
 multipoint	44448
 multipolar	27787
@@ -34058,7 +34058,7 @@ muscle	1713
 muscled	>muscle	1713
 muscleman	41212
 muscles	>muscle	1713
-muscly	46718
+muscly	1713
 muscovite	25826
 muscovy	29862
 muscular	6864
@@ -34381,7 +34381,7 @@ nathaniel	25192
 nation	412
 national	231
 nationalisation	13111
-nationalise	23352
+nationalise	18687
 nationalised	>nationalise	16825
 nationalism	5625
 nationalist	7163
@@ -34404,8 +34404,8 @@ natter	>nat	16552
 nattily	30403
 natty	30403
 natural	715
-naturalise	35258
-naturalised	>naturalise	35258
+naturalise	24356
+naturalised	>naturalise	18061
 naturalism	18993
 naturalist	10840
 naturalistic	14801
@@ -34568,7 +34568,7 @@ negligence	11719
 negligent	14020
 negligently	14020
 negligible	12050
-negligibly	45153
+negligibly	12050
 negotiable	19719
 negotiate	2541
 negotiated	>negotiate	2541
@@ -34586,10 +34586,10 @@ neighborhood	1134
 neighboring	4833
 neighborliness	31169
 neighborly	1424
-neighbour	1847
-neighbourhood	25261
-neighbouring	>neighbour	1847
-neighbourliness	33864
+neighbour	1424
+neighbourhood	1134
+neighbouring	>neighbour	1424
+neighbourliness	31169
 neighbourly	1847
 neil	2675
 neill	16668
@@ -34745,8 +34745,8 @@ neutered	>neuter	25438
 neutering	>neuter	25438
 neutral	4223
 neutralisation	18132
-neutralise	14998
-neutralised	>neutralise	14998
+neutralise	10512
+neutralised	>neutralise	10512
 neutrality	12204
 neutralization	30466
 neutralize	10512
@@ -34969,7 +34969,7 @@ nilsson	26759
 nim	47052
 nimble	14327
 nimbleness	40519
-nimbly	24581
+nimbly	14327
 nimbus	30764
 nimby	48968
 nimmo	41633
@@ -35051,7 +35051,7 @@ noble	5553
 nobleman	21602
 noblesse	28847
 noblewoman	33857
-nobly	26858
+nobly	5553
 nobody	1151
 nock	41601
 nocturnal	13312
@@ -35243,8 +35243,8 @@ norm	3387
 norma	16310
 normal	1217
 normalcy	14894
-normalisation	27662
-normalise	24769
+normalisation	16091
+normalise	13528
 normality	18894
 normalization	16091
 normalize	13528
@@ -35287,7 +35287,7 @@ northumberland	6642
 northumbria	16610
 northumbrian	17281
 northward	14152
-northwards	43874
+northwards	14152
 northwest	3403
 northwesterly	40321
 northwestern	6427
@@ -35340,7 +35340,7 @@ nothing	315
 nothingness	16067
 notice	1044
 noticeable	8488
-noticeably	11377
+noticeably	8488
 noticeboard	20560
 noticing	>notice	1044
 notifiable	38730
@@ -35363,7 +35363,7 @@ notwithstanding	10393
 nougat	41010
 nought	38124
 noun	13780
-nour	32120
+nour	1062
 nourish	10239
 nourished	>nourish	10239
 nourishing	>nourish	10239
@@ -35777,8 +35777,8 @@ odorant	43197
 odoriferous	40663
 odorless	24237
 odorous	32439
-odour	6254
-odourless	34619
+odour	5311
+odourless	24237
 odynophagia	45835
 odysseus	36667
 odyssey	14698
@@ -35806,7 +35806,7 @@ offal	32606
 offbeat	15164
 offcut	35987
 offenbach	43092
-offence	22003
+offence	2828
 offend	5207
 offended	>offend	5207
 offender	4722
@@ -36022,7 +36022,7 @@ ontological	15083
 ontology	21686
 onus	20348
 onward	12108
-onwards	23422
+onwards	12108
 onyx	26207
 oo	26718
 oocyst	40240
@@ -36133,9 +36133,9 @@ optics	9313
 optimal	7002
 optimality	30883
 optimally	7002
-optimisation	26615
-optimise	15792
-optimised	>optimise	15792
+optimisation	16923
+optimise	11612
+optimised	>optimise	11612
 optimism	5401
 optimist	11811
 optimistic	4141
@@ -36225,13 +36225,13 @@ organdy	40749
 organelle	34121
 organic	3070
 organically	17187
-organisation	751
+organisation	595
 organisational	40499
 organisationally	39472
-organise	1672
-organised	>organise	1672
-organiser	46049
-organising	>organise	1672
+organise	1643
+organised	>organise	1643
+organiser	5109
+organising	>organise	1643
 organism	4375
 organismal	39696
 organismic	37922
@@ -36343,7 +36343,7 @@ osaka	21790
 osbert	40681
 osborn	27758
 osborne	10498
-osbourne	46656
+osbourne	10498
 oscar	4558
 oscillate	19205
 oscillating	>oscillate	19205
@@ -36392,7 +36392,7 @@ osteotomy	39360
 ostinato	31410
 ostium	46598
 ostler	38330
-ostracise	33831
+ostracise	18362
 ostracism	25511
 ostracize	18362
 ostracized	>ostracize	18362
@@ -36442,7 +36442,7 @@ ould	31452
 ounce	8670
 oundle	39641
 oup	26484
-our	79
+our	32
 ours	4099
 ourself	38905
 ourselves	1766
@@ -36544,7 +36544,7 @@ outrageously	6077
 outrageousness	38112
 outran	>outrun	16586
 outrank	27828
-outre	36022
+outre	3698
 outreach	7906
 outrider	35655
 outrigger	29191
@@ -36584,7 +36584,7 @@ outturn	39916
 outvote	32577
 outward	8599
 outwardly	8599
-outwards	29133
+outwards	8599
 outweigh	8702
 outwit	20442
 outwith	25068
@@ -36662,7 +36662,7 @@ overeager	30596
 overeat	17831
 overeating	>overeat	17831
 overemphasis	27406
-overemphasise	35984
+overemphasise	20414
 overemphasize	20414
 overend	49267
 overenthusiastic	38996
@@ -36896,8 +36896,8 @@ oxidase	37519
 oxidation	18886
 oxidative	27841
 oxide	9787
-oxidise	28095
-oxidised	>oxidise	28095
+oxidise	21890
+oxidised	>oxidise	21890
 oxidize	21890
 oxidized	>oxidize	21890
 oxidizer	40927
@@ -37112,7 +37112,7 @@ palomino	27463
 palooka	44337
 palp	45905
 palpable	10039
-palpably	27999
+palpably	10039
 palpate	32148
 palpation	33120
 palpitate	37607
@@ -37272,9 +37272,9 @@ parallelism	22679
 parallelogram	34111
 paralympic	33230
 paralympics	>paralympic	32069
-paralyse	9462
-paralysed	>paralyse	9462
-paralysing	>paralyse	9462
+paralyse	7146
+paralysed	>paralyse	7146
+paralysing	>paralyse	7146
 paralysis	9996
 paralytic	33614
 paralyze	7146
@@ -37382,7 +37382,7 @@ parliament	5169
 parliamentarian	21097
 parliamentary	7657
 parlor	6423
-parlour	7817
+parlour	6423
 parlourmaid	43910
 parlous	38676
 parma	17605
@@ -37491,7 +37491,7 @@ paso	43090
 pasok	31067
 pass	441
 passable	21468
-passably	38694
+passably	21468
 passage	2210
 passageway	12440
 passbook	32633
@@ -37525,7 +37525,7 @@ pasteboard	37622
 pastel	7966
 pastern	47920
 pasteur	39730
-pasteurised	47748
+pasteurised	32966
 pasteurization	30638
 pasteurize	32932
 pasteurized	>pasteurize	32932
@@ -37734,7 +37734,7 @@ pea	5226
 peabody	25560
 peace	933
 peaceable	24719
-peaceably	28004
+peaceably	24719
 peaceful	3655
 peacefully	3655
 peacefulness	26586
@@ -37773,7 +37773,7 @@ peaty	43684
 peavey	31983
 pebble	11162
 pebbled	31443
-pebbly	29537
+pebbly	11162
 pec	27996
 pecan	8286
 peccadillo	37916
@@ -37892,7 +37892,7 @@ pemmican	41137
 pen	3583
 penaeid	46422
 penal	13769
-penalise	12032
+penalise	11309
 penalize	11309
 penalized	>penalize	11309
 penalty	2680
@@ -38026,7 +38026,7 @@ percentage	1787
 percentile	13660
 percept	38990
 perceptible	18899
-perceptibly	29190
+perceptibly	18899
 perception	1866
 perceptive	15291
 perceptively	15291
@@ -38048,7 +38048,7 @@ percussive	26364
 percutaneous	32120
 percy	10113
 perdition	27032
-pere	45177
+pere	2424
 peregrination	36177
 peregrine	17940
 pereira	29841
@@ -38233,8 +38233,8 @@ personable	19125
 personae	34855
 personage	19862
 personal	580
-personalise	33565
-personalised	>personalise	15028
+personalise	13434
+personalised	>personalise	13175
 personalism	35935
 personalistic	36824
 personality	2076
@@ -38338,7 +38338,7 @@ peto	29205
 petr	29785
 petra	24049
 petrarch	49853
-petre	30470
+petre	19939
 petrel	35526
 petri	21284
 petrie	36717
@@ -38488,7 +38488,7 @@ philosopher	5141
 philosophic	19302
 philosophical	4661
 philosophically	4661
-philosophise	41466
+philosophise	27347
 philosophize	27347
 philosophizing	>philosophize	27347
 philosophy	2252
@@ -38766,7 +38766,7 @@ pillaging	>pillage	21088
 pillar	6521
 pillared	41225
 pillbox	26240
-pilling	42227
+pilling	40589
 pillion	34360
 pillock	43764
 pillory	27004
@@ -38972,7 +38972,7 @@ placido	48656
 placing	>place	181
 placings	>placing	21070
 plage	46763
-plagiarise	46362
+plagiarise	25035
 plagiarism	18346
 plagiarist	36445
 plagiarize	25035
@@ -39074,7 +39074,7 @@ platz	39805
 plaudit	29504
 plausibility	20915
 plausible	7125
-plausibly	21427
+plausibly	7125
 play	200
 play-off	99999
 playa	30875
@@ -39127,7 +39127,7 @@ pleaser	26895
 pleasing	>please	1167
 pleasingly	9486
 pleasurable	14379
-pleasurably	37966
+pleasurably	14379
 pleasure	1882
 pleat	21373
 pleated	>pleat	18118
@@ -39340,9 +39340,9 @@ pol	19997
 poland	3454
 polar	6795
 polaris	27050
-polarisation	21111
-polarise	22856
-polarised	>polarise	22856
+polarisation	12692
+polarise	12148
+polarised	>polarise	12148
 polarity	18404
 polarization	12692
 polarize	12148
@@ -39383,8 +39383,8 @@ politic	27893
 political	277
 politically	277
 politician	1783
-politicise	32910
-politicised	>politicise	32910
+politicise	13302
+politicised	>politicise	13302
 politicization	17407
 politicize	13302
 politicized	>politicize	13302
@@ -39423,7 +39423,7 @@ polonium	37733
 polonius	48212
 poltergeist	34646
 poltroon	99999
-poly	18857
+poly	2789
 polyacrylamide	30957
 polyamide	44692
 polyandrous	46649
@@ -39579,8 +39579,8 @@ pops	>pop	2545
 popsicle	22105
 populace	11767
 popular	924
-popularisation	44573
-popularise	20270
+popularisation	31164
+popularise	13414
 popularity	3974
 popularization	31164
 popularize	13414
@@ -39699,7 +39699,7 @@ possessor	24323
 possessory	44089
 possibility	1195
 possible	459
-possibly	1696
+possibly	459
 possum	19614
 post	2148
 post-mortem	99999
@@ -39909,7 +39909,7 @@ prayerful	25957
 prayerfully	25957
 praying	>pray	2399
 prd	31809
-pre	15593
+pre	669
 pre-eminent	99999
 pre-empt	99999
 pre-tax	99999
@@ -40005,7 +40005,7 @@ predicative	31561
 predict	1613
 predictability	15556
 predictable	5738
-predictably	11657
+predictably	5738
 predicted	>predict	1613
 prediction	3608
 predictive	10404
@@ -40233,7 +40233,7 @@ presupposed	>presuppose	14031
 presupposition	20621
 presynaptic	31157
 preteen	19932
-pretence	37692
+pretence	11459
 pretend	2905
 pretended	>pretend	2905
 pretender	21892
@@ -40365,15 +40365,15 @@ prion	28183
 prior	2856
 prioress	43707
 priorities	>priority	2112
-prioritise	23304
-prioritised	>prioritise	23304
+prioritise	13446
+prioritised	>prioritise	13446
 prioritization	29607
 prioritize	13446
 prioritized	>prioritize	13446
 priority	2112
 priory	29789
 priscilla	35247
-prise	43121
+prise	3686
 prism	13056
 prismatic	29472
 prison	1282
@@ -40515,7 +40515,7 @@ profit	1704
 profit-taking	99999
 profitability	11207
 profitable	5352
-profitably	20030
+profitably	5352
 profiteer	28703
 profiteering	>profiteer	26278
 profiterole	41232
@@ -40715,7 +40715,7 @@ prosecuting	>prosecute	5089
 prosecution	3605
 prosecutor	2124
 prosecutorial	20012
-proselytise	46234
+proselytise	19449
 proselytism	40147
 proselytization	40590
 proselytize	19449
@@ -40996,8 +40996,8 @@ pubis	36263
 public	333
 publican	37870
 publication	2459
-publicise	10043
-publicised	>publicise	10043
+publicise	9776
+publicised	>publicise	9776
 publicist	11405
 publicity	4540
 publicize	9776
@@ -41082,8 +41082,8 @@ pulsation	27303
 pulse	4331
 pulsed	>pulse	4331
 pulsing	>pulse	4331
-pulverise	36565
-pulverised	>pulverise	36565
+pulverise	20292
+pulverised	>pulverise	20292
 pulverize	20292
 pulverized	>pulverize	20292
 puma	22654
@@ -41449,7 +41449,7 @@ quest	4067
 questing	>quest	4067
 question	197
 questionable	6242
-questionably	43529
+questionably	6242
 questioned	>question	197
 questioner	17753
 questioning	>question	197
@@ -41798,14 +41798,14 @@ rancho	27776
 rancid	18196
 rancor	19522
 rancorous	26782
-rancour	19755
+rancour	19522
 rand	24622
 randall	12821
 randell	47215
 randolph	13138
 random	3619
-randomise	30473
-randomised	>randomise	25211
+randomise	19033
+randomised	>randomise	18888
 randomization	23086
 randomize	19033
 randomized	>randomize	18888
@@ -41918,8 +41918,8 @@ ration	11504
 rational	4481
 rationale	6049
 rationalisation	12215
-rationalise	13827
-rationalised	>rationalise	13827
+rationalise	11922
+rationalised	>rationalise	11922
 rationalism	19529
 rationalist	23121
 rationalistic	32578
@@ -42001,7 +42001,7 @@ rcn	29188
 rd	36896
 rdc	47700
 rds	>rd	30184
-re	3625
+re	99
 re-elect	99999
 re-enter	99999
 re-examine	99999
@@ -42054,9 +42054,9 @@ real	305
 realign	19555
 realignment	15855
 realisable	26660
-realisation	7016
-realise	1018
-realised	>realise	1018
+realisation	5579
+realise	616
+realised	>realise	616
 realism	7175
 realist	9945
 realistic	3993
@@ -42108,13 +42108,13 @@ rearward	33356
 reason	359
 reasonable	2510
 reasonableness	21659
-reasonably	5072
+reasonably	2510
 reasoned	>reason	359
 reasoner	37883
 reasoning	>reason	359
 reasons	>reason	359
 reassemble	15828
-reassembly	36853
+reassembly	15828
 reassert	14206
 reassertion	29830
 reassess	14122
@@ -42250,11 +42250,11 @@ recluse	21060
 reclusive	17518
 recode	28587
 recognisable	44579
-recognise	1077
-recognised	>recognise	1077
+recognise	779
+recognised	>recognise	779
 recognition	2441
 recognizable	8269
-recognizably	25936
+recognizably	8269
 recognizance	32588
 recognize	779
 recognized	>recognize	779
@@ -42296,7 +42296,7 @@ reconnaissance	11909
 reconnect	13425
 reconnection	30058
 reconnoiter	33663
-reconnoitre	34243
+reconnoitre	33663
 reconquer	37085
 reconsider	7758
 reconsideration	20078
@@ -42682,7 +42682,7 @@ regrouping	>regroup	14053
 regrow	30447
 regrowth	26367
 regular	1370
-regularise	34933
+regularise	29422
 regularity	12202
 regularization	37553
 regularize	29422
@@ -42854,7 +42854,7 @@ relevant	2814
 relevantly	2814
 reliability	4202
 reliable	3504
-reliably	11630
+reliably	3504
 reliance	6942
 reliant	15558
 relic	8394
@@ -42899,7 +42899,7 @@ remanufactured	46133
 remapping	42723
 remark	3389
 remarkable	2708
-remarkably	5158
+remarkably	2708
 remarriage	23513
 remarried	>remarry	10958
 remarry	10958
@@ -43034,8 +43034,8 @@ reopening	>reopen	6671
 reorder	21748
 reordering	>reorder	21748
 reorganisation	7348
-reorganise	11984
-reorganised	>reorganise	11984
+reorganise	10863
+reorganised	>reorganise	10863
 reorganization	10427
 reorganize	10863
 reorganized	>reorganize	10863
@@ -43214,7 +43214,7 @@ reredo	47268
 rerouting	43109
 rerum	38455
 rerun	13741
-res	>re	3625
+res	>re	99
 resale	16743
 reschedule	16954
 rescheduling	>reschedule	16954
@@ -43318,7 +43318,7 @@ resourcing	>resource	769
 respect	1554
 respectability	14970
 respectable	7353
-respectably	31869
+respectably	7353
 respected	>respect	1554
 respecter	38221
 respectful	8374
@@ -43341,7 +43341,7 @@ responder	15870
 response	725
 responsibility	1067
 responsible	1365
-responsibly	13399
+responsibly	1365
 responsive	6912
 responsively	6912
 responsiveness	13943
@@ -43549,7 +43549,7 @@ revelational	45805
 revelatory	21741
 reveler	18580
 revell	44371
-reveller	45309
+reveller	18580
 revelry	22907
 revenant	42439
 revenge	5280
@@ -43598,9 +43598,9 @@ revisionism	23998
 revisionist	13827
 revisit	7933
 revisited	>revisit	7933
-revitalise	15435
-revitalised	>revitalise	15435
-revitalising	>revitalise	15435
+revitalise	10590
+revitalised	>revitalise	10590
+revitalising	>revitalise	10590
 revitalization	14567
 revitalize	10590
 revitalized	>revitalize	10590
@@ -43622,7 +43622,7 @@ revolted	>revolt	8955
 revolting	>revolt	8955
 revolution	2753
 revolutionary	4014
-revolutionise	14836
+revolutionise	11024
 revolutionist	40006
 revolutionize	11024
 revolutionized	>revolutionize	11024
@@ -43845,7 +43845,7 @@ rightmost	42423
 rightness	21900
 righto	41782
 rightward	35326
-rightwards	41665
+rightwards	35326
 rigid	5469
 rigidity	14794
 rigidly	5469
@@ -43942,7 +43942,7 @@ ritchie	16138
 rite	6510
 ritter	45411
 ritual	3404
-ritualised	34749
+ritualised	23454
 ritualistic	21168
 ritualistically	38712
 ritualization	44515
@@ -44149,8 +44149,8 @@ romano	28975
 romanov	11017
 romantic	3135
 romantically	18493
-romanticise	37743
-romanticised	>romanticise	37743
+romanticise	17903
+romanticised	>romanticise	17903
 romanticism	18771
 romanticist	43698
 romanticization	39782
@@ -44416,7 +44416,7 @@ ru	39037
 rub	2875
 rubato	41634
 rubber	4791
-rubberised	44748
+rubberised	32720
 rubberized	32720
 rubberneck	45523
 rubbernecker	44182
@@ -44469,7 +44469,7 @@ ruffed	>ruff	33498
 ruffian	26175
 ruffle	13470
 ruffled	>ruffle	13470
-ruffly	40384
+ruffly	13470
 rufous	31399
 rufus	10965
 rug	5095
@@ -44626,7 +44626,7 @@ sabot	37333
 sabotage	11586
 saboteur	24897
 sabra	38731
-sabre	27303
+sabre	15747
 sabrina	18171
 sac	17836
 saccharin	31034
@@ -44814,7 +44814,7 @@ saltiness	34715
 saltire	31769
 saltmarsh	39053
 saltpeter	37253
-saltpetre	38802
+saltpetre	37253
 saltshaker	37395
 saltwater	17750
 salty	9377
@@ -44899,7 +44899,7 @@ sanctus	47030
 sand	2205
 sandal	8141
 sandaled	40861
-sandalled	48738
+sandalled	40861
 sandalwood	26454
 sandbag	17565
 sandbagged	>sandbag	17565
@@ -44944,8 +44944,8 @@ sanitarian	28781
 sanitarium	28766
 sanitary	13757
 sanitation	10135
-sanitise	41535
-sanitised	>sanitise	35351
+sanitise	19369
+sanitised	>sanitise	19369
 sanitization	44233
 sanitize	19369
 sanitized	>sanitize	19369
@@ -45051,7 +45051,7 @@ satire	10491
 satiric	25495
 satirical	16899
 satirically	16899
-satirise	41778
+satirise	21669
 satirist	23377
 satirize	21669
 satisfaction	2779
@@ -45109,11 +45109,11 @@ savin	43202
 saving	>save	735
 savings	>saving	2193
 savior	9795
-saviour	11213
+saviour	9795
 savor	8306
 savory	15133
-savour	40287
-savoury	18810
+savour	8306
+savoury	15133
 savoy	36575
 savvier	40937
 savvy	9659
@@ -45175,7 +45175,7 @@ scallywag	45685
 scalp	8655
 scalpel	15111
 scalper	26571
-scaly	20772
+scaly	1223
 scam	9135
 scammer	30623
 scamp	34839
@@ -45183,8 +45183,8 @@ scamper	14986
 scampi	39481
 scan	4031
 scandal	3052
-scandalise	35334
-scandalised	>scandalise	35334
+scandalise	22597
+scandalised	>scandalise	22597
 scandalize	22597
 scandalized	>scandalize	22597
 scandalous	15369
@@ -45259,7 +45259,7 @@ sceptic	45147
 sceptical	37694
 sceptically	24708
 scepticism	38464
-sceptre	41872
+sceptre	26742
 sch	30706
 schadenfreude	33810
 schaefer	44287
@@ -45452,9 +45452,9 @@ scotty	30546
 scoundrel	18427
 scour	9501
 scoured	>scour	9501
-scourer	48322
+scourer	9855
 scourge	14709
-scouring	>scour	9501
+scouring	>scour	6707
 scouse	28693
 scouser	42596
 scout	7109
@@ -45574,7 +45574,7 @@ scrupulous	19556
 scrupulously	19556
 scrutable	99999
 scrutineer	40071
-scrutinise	11363
+scrutinise	7785
 scrutinize	7785
 scrutinized	>scrutinize	7785
 scrutiny	4964
@@ -45711,7 +45711,7 @@ seatwork	40557
 seaview	44152
 seawall	23592
 seaward	29540
-seawards	38305
+seawards	29540
 seawater	14585
 seaway	36209
 seaweed	13198
@@ -45769,7 +45769,7 @@ sectioned	>section	818
 sector	1974
 sectoral	22277
 secular	4219
-secularised	48506
+secularised	30575
 secularism	15937
 secularist	19512
 secularity	39147
@@ -46018,10 +46018,10 @@ senselessly	12428
 senselessness	35356
 sensibility	6698
 sensible	6126
-sensibly	18212
+sensibly	6126
 sensing	>sense	407
-sensitise	34746
-sensitised	>sensitise	34746
+sensitise	19314
+sensitised	>sensitise	19314
 sensitive	2506
 sensitively	2506
 sensitivity	4452
@@ -46051,7 +46051,7 @@ sentience	30102
 sentient	16780
 sentiment	4051
 sentimental	8266
-sentimentalise	48734
+sentimentalise	35690
 sentimentalism	36965
 sentimentalist	32722
 sentimentality	17949
@@ -46091,7 +46091,7 @@ septum	25663
 septuplet	32803
 sepulcher	33814
 sepulchral	34253
-sepulchre	38129
+sepulchre	33814
 seq	30318
 sequacious	99999
 sequel	8892
@@ -46120,7 +46120,7 @@ serb	10961
 serbia	8341
 serbian	7283
 serbs	>serb	7485
-sere	34987
+sere	18420
 serena	28441
 serenade	21111
 serendipitous	22960
@@ -46137,8 +46137,8 @@ sergei	17210
 sergio	27998
 sergiu	49248
 serial	6852
-serialisation	43297
-serialise	37795
+serialisation	41312
+serialise	32901
 serialism	42428
 serialization	41312
 serialize	32901
@@ -46653,7 +46653,7 @@ shorefront	44964
 shoreham	27448
 shoreline	9279
 shoreward	39213
-shorewards	49062
+shorewards	39213
 shorn	>shear	9594
 short	627
 short-lived	99999
@@ -47072,7 +47072,7 @@ single-minded	99999
 singleness	34211
 singlet	33056
 singleton	27692
-singly	1013
+singly	632
 singsong	26284
 singular	9212
 singularity	16837
@@ -47280,7 +47280,7 @@ skyscape	42262
 skyscraper	10626
 skywalk	45815
 skyward	15422
-skywards	33010
+skywards	15422
 skyway	32343
 sl	28426
 slab	7461
@@ -47805,10 +47805,10 @@ soccer	3353
 sociability	21715
 sociable	20210
 social	319
-socialisation	17213
-socialise	15327
-socialised	>socialise	15327
-socialising	>socialise	15327
+socialisation	9323
+socialise	8348
+socialised	>socialise	8348
+socialising	>socialise	8348
 socialism	7238
 socialist	5591
 socialistic	32973
@@ -47967,7 +47967,7 @@ somatostatin	31934
 somber	9562
 somberly	9562
 somberness	44055
-sombre	35855
+sombre	9562
 sombrely	34349
 sombrero	24779
 some	60
@@ -48287,9 +48287,9 @@ spearman	28018
 spearmint	32187
 spec	12763
 special	520
-specialisation	12629
-specialise	5113
-specialised	>specialise	5113
+specialisation	11978
+specialise	4111
+specialised	>specialise	4111
 specialism	16397
 specialist	2546
 speciality	23907
@@ -48440,7 +48440,7 @@ spin-off	99999
 spinach	7185
 spinal	7983
 spindle	18073
-spindly	18091
+spindly	18073
 spindrift	39868
 spine	4904
 spined	99999
@@ -48740,7 +48740,7 @@ squib	35719
 squid	11582
 squidgy	30890
 squiggle	25704
-squiggly	28463
+squiggly	25704
 squinch	35222
 squint	6372
 squinty	35518
@@ -48778,11 +48778,11 @@ sta	30863
 stab	5835
 stabbed	>stab	5835
 stabbing	>stab	5835
-stabilisation	20978
-stabilise	11908
-stabilised	>stabilise	11908
-stabiliser	24200
-stabilising	>stabilise	11908
+stabilisation	10908
+stabilise	5723
+stabilised	>stabilise	5723
+stabiliser	19773
+stabilising	>stabilise	5723
 stability	2962
 stabilization	10908
 stabilize	5723
@@ -48794,7 +48794,7 @@ stableboy	45230
 stableman	43815
 stablemate	40665
 stabling	>stable	2903
-stably	5835
+stably	2903
 stac	47878
 staccato	18265
 stacey	16688
@@ -48888,9 +48888,9 @@ stand-off	99999
 stand-up	99999
 standalone	42724
 standard	806
-standardisation	16412
-standardise	15673
-standardised	>standardise	15673
+standardisation	15351
+standardise	13182
+standardised	>standardise	6340
 standardization	15351
 standardize	13182
 standardized	>standardize	6340
@@ -49161,10 +49161,10 @@ stereotypically	13300
 stereotyping	>stereotype	4936
 stereotypy	46890
 sterile	9354
-sterilisation	24487
-sterilise	20127
-sterilised	>sterilise	20127
-steriliser	45677
+sterilisation	15940
+sterilise	14878
+sterilised	>sterilise	14878
+steriliser	41090
 sterility	22153
 sterilization	15940
 sterilize	14878
@@ -49224,8 +49224,8 @@ stifled	>stifle	8265
 stifling	>stifle	8265
 stigma	8507
 stigmata	28974
-stigmatise	33780
-stigmatised	>stigmatise	33780
+stigmatise	16222
+stigmatised	>stigmatise	16222
 stigmatization	27125
 stigmatize	16222
 stigmatized	>stigmatize	16222
@@ -49431,7 +49431,7 @@ strafford	48037
 straggle	20279
 straggler	20557
 straggling	>straggle	20279
-straggly	37377
+straggly	20279
 straight	1634
 straightaway	21213
 straightedge	35953
@@ -49655,7 +49655,7 @@ stub	15097
 stubbed	>stub	15097
 stubble	14422
 stubbled	>stubble	14422
-stubbly	34165
+stubbly	14422
 stubborn	7548
 stubbornly	7548
 stubbornness	18393
@@ -49735,8 +49735,8 @@ styled	>style	968
 styler	35240
 styles	>style	968
 styling	>style	968
-stylise	46797
-stylised	>stylise	22895
+stylise	43134
+stylised	>stylise	14263
 stylish	8712
 stylishly	8712
 stylishness	43145
@@ -49893,8 +49893,8 @@ subsidence	28965
 subsidiarity	31822
 subsidiary	7513
 subsiding	>subside	8793
-subsidise	10176
-subsidised	>subsidise	10176
+subsidise	7246
+subsidised	>subsidise	7246
 subsidization	33901
 subsidize	7246
 subsidized	>subsidize	7246
@@ -49943,7 +49943,7 @@ subtitled	>subtitle	11609
 subtitles	>subtitle	11609
 subtle	3435
 subtlety	11040
-subtly	9566
+subtly	3435
 subtopic	46302
 subtotal	38123
 subtract	10238
@@ -49981,7 +49981,7 @@ succinctly	15803
 succinylcholine	46575
 succor	26768
 succotash	36523
-succour	32973
+succour	26768
 succubus	41958
 succulence	43876
 succulent	16797
@@ -50055,7 +50055,7 @@ suisse	26886
 suit	1411
 suitability	18431
 suitable	4756
-suitably	18372
+suitably	4756
 suitcase	5600
 suite	4726
 suited	>suit	1411
@@ -50451,7 +50451,7 @@ sussex	3575
 sustain	2986
 sustainability	9092
 sustainable	4895
-sustainably	49040
+sustainably	4895
 sustained	>sustain	2986
 sustainer	39521
 sustainment	44270
@@ -50673,7 +50673,7 @@ symbiotically	41570
 symbol	2340
 symbolic	4160
 symbolically	12511
-symbolise	11633
+symbolise	6594
 symbolism	9014
 symbolist	29784
 symbolization	35954
@@ -50688,8 +50688,8 @@ symmetry	10174
 symonds	36321
 sympathetic	5209
 sympathetically	17526
-sympathise	13717
-sympathiser	20469
+sympathise	11121
+sympathiser	14727
 sympathize	11121
 sympathizer	14727
 sympathy	4270
@@ -50712,9 +50712,9 @@ synch	42812
 synchro	44231
 synchronic	33748
 synchronicity	28091
-synchronisation	37470
-synchronise	21008
-synchronised	>synchronise	21008
+synchronisation	23103
+synchronise	15464
+synchronised	>synchronise	15464
 synchronistic	46556
 synchronization	23103
 synchronize	15464
@@ -50764,9 +50764,9 @@ syntax	15676
 synth	34914
 synthase	31715
 synthesis	8268
-synthesise	16356
-synthesised	>synthesise	16356
-synthesiser	27153
+synthesise	10905
+synthesised	>synthesise	10905
+synthesiser	16622
 synthesize	10905
 synthesized	>synthesize	10905
 synthesizer	>synthesize	10905
@@ -50787,7 +50787,7 @@ systematic	5408
 systematical	99999
 systematically	7537
 systematics	>systematic	5408
-systematise	37788
+systematise	27762
 systematization	42299
 systematize	27762
 systematized	>systematize	27762
@@ -51000,7 +51000,7 @@ tangential	25263
 tangentially	25263
 tangerine	19431
 tangible	7176
-tangibly	33399
+tangibly	7176
 tangier	26729
 tangle	9440
 tangled	>tangle	9440
@@ -51024,7 +51024,7 @@ tanning	>tan	9634
 tannoy	24325
 tansley	47689
 tansy	38736
-tantalise	36160
+tantalise	15919
 tantalising	>tantalise	14701
 tantalisingly	14701
 tantalize	15919
@@ -51254,7 +51254,7 @@ technicality	17209
 technically	2064
 technician	4831
 technicolor	23985
-technicolour	34232
+technicolour	23985
 technics	40124
 technique	1335
 techniques	>technique	1335
@@ -51299,7 +51299,7 @@ teeth	>tooth	1854
 teething	32427
 teetotal	25302
 teetotaler	33063
-teetotaller	33159
+teetotaller	33063
 teff	46576
 tefillin	44281
 teflon	39662
@@ -51405,7 +51405,7 @@ temporality	23602
 temporally	6868
 temporarily	3150
 temporary	3150
-temporise	48490
+temporise	36279
 temporize	36279
 temporomandibular	36258
 tempt	5592
@@ -51527,7 +51527,7 @@ terrence	27992
 terrestrial	9615
 terri	29822
 terrible	1944
-terribly	4872
+terribly	1944
 terrier	15534
 terrific	4237
 terrifically	24962
@@ -51541,7 +51541,7 @@ territoriality	29622
 territorially	6790
 territory	2179
 terror	2732
-terrorise	20745
+terrorise	11381
 terrorism	2598
 terrorist	2841
 terroristic	32797
@@ -51704,8 +51704,8 @@ theoretic	35598
 theoretical	3781
 theoretically	3781
 theoretician	22785
-theorise	22185
-theorising	>theorise	22185
+theorise	10652
+theorising	>theorise	10652
 theorist	6290
 theorization	34397
 theorize	10652
@@ -51888,7 +51888,7 @@ thrall	21491
 thralldom	44298
 thrash	11448
 thrashing	>thrash	11448
-thre	49366
+thre	45449
 thread	4714
 threadbare	19064
 threaded	>thread	4714
@@ -52086,7 +52086,7 @@ tightness	18129
 tightrope	18172
 tights	>tight	2741
 tightwad	35599
-tigre	45766
+tigre	5908
 tigress	36123
 tigris	38018
 tike	44088
@@ -52120,7 +52120,7 @@ timber	4896
 timbered	>timber	4896
 timberland	27611
 timberline	30762
-timbre	18312
+timbre	4896
 timbuktu	48646
 time	52
 time-consuming	99999
@@ -52182,7 +52182,7 @@ tinkerer	29226
 tinkering	>tinker	11283
 tinkle	24868
 tinkling	>tinkle	22855
-tinkly	39878
+tinkly	24868
 tinned	>tin	5424
 tinnitus	15880
 tinny	21194
@@ -52344,7 +52344,7 @@ tole	35329
 toledo	26390
 tolerability	42040
 tolerable	15726
-tolerably	33743
+tolerably	15726
 tolerance	4670
 tolerant	9167
 tolerantly	9167
@@ -52605,7 +52605,7 @@ tousled	>tousle	24766
 tout	6885
 tow	9000
 toward	384
-towards	2004
+towards	384
 towboat	36369
 towed	>tow	9000
 towel	3682
@@ -52929,8 +52929,8 @@ trashy	21320
 trattoria	31174
 trauma	4824
 traumatic	7301
-traumatise	33311
-traumatised	>traumatise	33311
+traumatise	15005
+traumatised	>traumatise	15005
 traumatize	15005
 traumatized	>traumatize	15005
 travail	17612
@@ -52939,7 +52939,7 @@ traveled	22076
 traveler	3795
 travelers	>traveler	3795
 traveling	9505
-traveller	20361
+traveller	3795
 travelling	>travel	1081
 travelogue	25368
 travers	23201
@@ -52955,12 +52955,12 @@ trawler	18109
 trawling	>trawl	17677
 tray	4469
 traynor	48015
-tre	46702
+tre	9421
 treacherous	10946
 treacherously	10946
 treachery	17315
 treacle	36801
-treacly	46319
+treacly	36801
 treacy	49565
 tread	8263
 treadle	36546
@@ -53001,7 +53001,7 @@ trellised	>trellis	16828
 trem	31997
 tremble	5233
 trembling	>tremble	5233
-trembly	48483
+trembly	5233
 tremendous	2768
 tremendously	2768
 tremolite	46927
@@ -53071,7 +53071,7 @@ trickling	>trickle	8863
 trickster	17721
 tricky	6391
 tricolor	26833
-tricolour	35563
+tricolour	26833
 tricorder	32817
 tricuspid	46803
 tricycle	21368
@@ -53162,7 +53162,7 @@ triune	28842
 trivet	39843
 trivia	13495
 trivial	8180
-trivialise	32714
+trivialise	17203
 triviality	27515
 trivialization	32221
 trivialize	17203
@@ -53355,7 +53355,7 @@ tulip	12259
 tull	49564
 tulle	24894
 tulloch	42768
-tully	29753
+tully	24894
 tulsa	44966
 tum	25771
 tumble	5472
@@ -53369,7 +53369,7 @@ tumescent	44150
 tumid	99999
 tummy	13953
 tumor	4162
-tumour	4248
+tumour	4162
 tumult	17862
 tumultuous	12581
 tumulus	49028
@@ -53521,7 +53521,7 @@ twerp	33219
 twice	1410
 twickenham	13107
 twiddle	27648
-twiddly	46477
+twiddly	27648
 twig	9522
 twiggy	37094
 twilight	6896
@@ -53534,7 +53534,7 @@ twining	>twine	15215
 twinkie	35698
 twinkle	12769
 twinkling	>twinkle	12769
-twinkly	35801
+twinkly	12769
 twinned	>twin	2376
 twirl	10782
 twirler	40707
@@ -53741,10 +53741,10 @@ unable	2136
 unabridged	31491
 unaccented	42288
 unacceptable	6531
-unacceptably	26830
+unacceptably	6531
 unaccompanied	21435
 unaccountable	22263
-unaccountably	26010
+unaccountably	22263
 unaccounted	33109
 unaccredited	45119
 unaccustomed	17468
@@ -53766,7 +53766,7 @@ unalike	45666
 unallocated	49026
 unalloyed	29594
 unalterable	31236
-unalterably	34261
+unalterably	31236
 unaltered	25537
 unambiguous	15946
 unambiguously	15946
@@ -53807,13 +53807,13 @@ unattainable	19006
 unattended	16293
 unattractive	13841
 unaudited	47581
-unauthorised	12196
+unauthorised	10927
 unauthorized	10927
 unavailability	29313
 unavailable	9876
 unavailing	40093
 unavoidable	11557
-unavoidably	24411
+unavoidably	11557
 unaware	5941
 unawareness	37053
 unawares	28358
@@ -53823,7 +53823,7 @@ unbalanced	>unbalance	16943
 unbanning	44383
 unbaptized	43314
 unbearable	10284
-unbearably	22496
+unbearably	10284
 unbeatable	20703
 unbeaten	18753
 unbecoming	25108
@@ -53831,7 +53831,7 @@ unbeknown	39395
 unbeknownst	19906
 unbelief	28272
 unbelievable	6070
-unbelievably	13505
+unbelievably	6070
 unbeliever	24848
 unbelieving	31988
 unbelted	39951
@@ -53902,7 +53902,7 @@ uncharacteristic	19057
 uncharacteristically	17883
 uncharged	43334
 uncharitable	32805
-uncharitably	43430
+uncharitably	32805
 uncharted	16240
 unchartered	40083
 uncheck	31976
@@ -53934,10 +53934,10 @@ uncoiled	>uncoil	30562
 uncollected	30673
 uncollectible	41824
 uncolored	43762
-uncoloured	44511
+uncoloured	43762
 uncombed	31394
 uncomfortable	3640
-uncomfortably	12708
+uncomfortably	3640
 uncommercial	43283
 uncommitted	23244
 uncommon	6725
@@ -53968,7 +53968,7 @@ unconnected	20413
 unconquerable	35766
 unconquered	40328
 unconscionable	18598
-unconscionably	41550
+unconscionably	18598
 unconscious	5668
 unconsciously	5668
 unconsciousness	21438
@@ -53984,7 +53984,7 @@ uncontaminated	30059
 uncontentious	34663
 uncontested	23035
 uncontrollable	13161
-uncontrollably	16355
+uncontrollably	13161
 uncontrolled	13388
 uncontroversial	30009
 unconventional	9964
@@ -54051,7 +54051,7 @@ undemanding	30101
 undemocratic	18949
 undemonstrative	37084
 undeniable	11968
-undeniably	14818
+undeniably	11968
 undependable	37186
 under	225
 under-secretary	99999
@@ -54164,7 +54164,7 @@ underspend	47493
 understaffed	21010
 understand	320
 understandable	6914
-understandably	10243
+understandably	6914
 understanding	>understand	320
 understandingly	1298
 understate	12982
@@ -54298,7 +54298,7 @@ unenviable	26399
 unep	29211
 unequal	10746
 unequaled	27780
-unequalled	42000
+unequalled	27780
 unequally	10746
 unequipped	35192
 unequivocal	15678
@@ -54344,8 +54344,8 @@ unfashionable	24710
 unfasten	24905
 unfathomable	18629
 unfavorable	12203
-unfavorably	25466
-unfavourable	38979
+unfavorably	12203
+unfavourable	12203
 unfavourably	18818
 unfazed	48698
 unfeasible	32784
@@ -54382,9 +54382,9 @@ unforced	32914
 unforeseeable	29955
 unforeseen	14555
 unforgettable	12439
-unforgettably	36763
+unforgettably	12439
 unforgivable	20529
-unforgivably	42567
+unforgivably	20529
 unforgiven	42501
 unforgiving	15571
 unformed	26634
@@ -54491,7 +54491,7 @@ unilaterally	9366
 unilever	16418
 unilinear	41017
 unimaginable	12047
-unimaginably	26596
+unimaginably	12047
 unimaginative	24952
 unimagined	30163
 unimpaired	32785
@@ -54524,7 +54524,7 @@ uninsured	9783
 unintelligent	32237
 unintelligibility	45734
 unintelligible	18483
-unintelligibly	45669
+unintelligibly	18483
 unintended	10337
 unintentional	18131
 unintentionally	16125
@@ -54536,7 +54536,7 @@ uninvited	18978
 uninviting	31328
 uninvolved	26048
 union	1658
-unionised	37885
+unionised	17569
 unionism	27199
 unionist	24716
 unionization	25691
@@ -54582,7 +54582,7 @@ unix	2151
 unixware	18334
 unjust	10866
 unjustifiable	29731
-unjustifiably	36078
+unjustifiably	29731
 unjustified	19509
 unjustly	10866
 unkempt	18675
@@ -54666,7 +54666,7 @@ unmet	19728
 unmindful	32916
 unmissable	41647
 unmistakable	9884
-unmistakably	16196
+unmistakably	9884
 unmitigated	23666
 unmixed	33815
 unmodified	35324
@@ -54757,7 +54757,7 @@ unprecedented	4401
 unprecedentedly	4401
 unpredictability	17775
 unpredictable	6653
-unpredictably	25083
+unpredictably	6653
 unpredicted	39762
 unprejudiced	42758
 unpremeditated	41051
@@ -54815,7 +54815,7 @@ unrealized	21791
 unreason	37359
 unreasonable	9239
 unreasonableness	44783
-unreasonably	21434
+unreasonably	9239
 unreasoning	35397
 unreceptive	37043
 unrecognisable	23058
@@ -54872,7 +54872,7 @@ unrewarding	33994
 unrighteous	42259
 unripe	29956
 unrivaled	22850
-unrivalled	45131
+unrivalled	22850
 unroll	24145
 unrolled	41354
 unromantic	34554
@@ -54897,7 +54897,7 @@ unsatisfying	>unsatisfy	34515
 unsaturated	29270
 unsaved	40385
 unsavory	16968
-unsavoury	18835
+unsavoury	16968
 unsay	23772
 unsayable	39612
 unscarred	41109
@@ -54942,7 +54942,7 @@ unsettling	>unsettle	9564
 unshackled	40783
 unshaded	39606
 unshakable	23177
-unshakably	45644
+unshakably	23177
 unshakeable	37118
 unshaken	40172
 unshaped	45499
@@ -54972,7 +54972,7 @@ unsought	38331
 unsound	21539
 unsparing	39690
 unspeakable	14026
-unspeakably	29086
+unspeakably	14026
 unspecialized	44982
 unspecific	38993
 unspecified	13801
@@ -54994,7 +54994,7 @@ unstinted	48287
 unstinting	44027
 unstintingly	42521
 unstoppable	16065
-unstoppably	41700
+unstoppably	16065
 unstrap	38099
 unstressed	38550
 unstructured	19913
@@ -55009,7 +55009,7 @@ unsuccessful	7731
 unsuccessfully	7731
 unsuitability	41747
 unsuitable	16738
-unsuitably	37077
+unsuitably	16738
 unsuited	25453
 unsullied	30943
 unsung	19785
@@ -55051,7 +55051,7 @@ untestable	43153
 untested	16486
 untethered	29971
 unthinkable	9424
-unthinkably	41045
+unthinkably	9424
 unthinking	25017
 unthinkingly	25017
 unthreatening	99999
@@ -55104,7 +55104,7 @@ unusual	2037
 unusually	2037
 unusualness	42855
 unutterable	37267
-unutterably	41485
+unutterably	37267
 unvarnished	24447
 unvarying	31827
 unveil	6721
@@ -55255,7 +55255,7 @@ upturned	>upturn	17744
 upvc	30111
 upward	6144
 upwardly	6144
-upwards	10989
+upwards	6144
 upwelling	30285
 upwind	28691
 ur	28950
@@ -55268,9 +55268,9 @@ uranus	27487
 urban	1583
 urbane	21204
 urbanely	21204
-urbanisation	23831
-urbanise	39324
-urbanised	>urbanise	39324
+urbanisation	13960
+urbanise	30564
+urbanised	>urbanise	22258
 urbanism	25092
 urbanist	35907
 urbanite	24554
@@ -55361,8 +55361,8 @@ utensils	>utensil	12652
 uterine	17038
 utero	40971
 uterus	12381
-utilisation	15649
-utilise	6670
+utilisation	9879
+utilise	4264
 utilitarian	12219
 utilitarianism	30735
 utility	2578
@@ -55476,7 +55476,7 @@ valois	28903
 valor	17697
 valorization	32548
 valorous	40939
-valour	20905
+valour	17697
 valuable	2605
 valuables	19460
 valuation	10834
@@ -55523,7 +55523,7 @@ vanuatu	30330
 vapid	26818
 vapor	8212
 vaporetto	41618
-vaporise	37780
+vaporise	17597
 vaporization	38270
 vaporize	17597
 vaporized	>vaporize	17597
@@ -55536,7 +55536,7 @@ vardon	45447
 vargas	29142
 variability	8403
 variable	1862
-variably	38764
+variably	1862
 variance	5027
 variant	8882
 variate	37755
@@ -55719,7 +55719,7 @@ veranda	13474
 verandah	25168
 verb	8951
 verbal	4037
-verbalise	38795
+verbalise	20983
 verbalization	34005
 verbalize	20983
 verbalized	>verbalize	20983
@@ -55737,12 +55737,12 @@ verdict	4245
 verdigris	36794
 verdun	18131
 verdure	40395
-vere	23228
+vere	8715
 verge	6637
 verger	41336
 verifiability	45933
 verifiable	19236
-verifiably	41454
+verifiably	19236
 verification	11069
 verified	>verify	5634
 verifier	45913
@@ -55751,7 +55751,7 @@ verily	105
 verisimilar	99999
 verisimilitude	23574
 veritable	13248
-veritably	44445
+veritably	13248
 verity	25873
 verlaine	48884
 vermeer	36713
@@ -55884,8 +55884,8 @@ vickery	49237
 vicki	17706
 vicky	13019
 victim	1063
-victimisation	26331
-victimise	24245
+victimisation	10460
+victimise	10690
 victimization	10460
 victimize	10690
 victimized	>victimize	10690
@@ -56070,7 +56070,7 @@ vise	20511
 vishnu	44066
 visibility	7273
 visible	2304
-visibly	9780
+visibly	2304
 visigoth	31224
 vision	1216
 visionary	9013
@@ -56085,8 +56085,8 @@ visored	42100
 vista	8658
 vistula	42719
 visual	2156
-visualisation	26456
-visualise	11385
+visualisation	13979
+visualise	8673
 visuality	34331
 visualization	13979
 visualize	8673
@@ -56156,8 +56156,8 @@ vo	30475
 vocab	37221
 vocabulary	5564
 vocal	4488
-vocalisation	40893
-vocalise	38424
+vocalisation	23975
+vocalise	26536
 vocalist	14681
 vocalization	23975
 vocalize	26536
@@ -56213,7 +56213,7 @@ voltaic	44073
 voltaire	22502
 voltmeter	40791
 voluble	27932
-volubly	43080
+volubly	27932
 volume	1917
 volumetric	28922
 voluminous	15539
@@ -56584,8 +56584,8 @@ waterbird	41521
 waterborne	21868
 watercolor	6101
 watercolorist	28456
-watercolour	7379
-watercolourist	45883
+watercolour	6101
+watercolourist	28456
 watercooler	30742
 watercourse	28245
 watercraft	27559
@@ -56909,7 +56909,7 @@ westphalia	36712
 westphalian	36567
 westport	45810
 westward	12556
-westwards	14658
+westwards	12556
 westwood	22794
 wet	2471
 wetback	32455
@@ -57213,7 +57213,7 @@ wiggins	35219
 wiggle	10667
 wiggler	39434
 wiggling	>wiggle	10667
-wiggly	30190
+wiggly	10667
 wiggy	43122
 wight	9937
 wightman	38133
@@ -57495,7 +57495,7 @@ woad	47255
 wobble	12620
 wobbler	45110
 wobbling	>wobble	12620
-wobbly	14785
+wobbly	12620
 woburn	25077
 wodehouse	35245
 woden	45713
@@ -57530,7 +57530,7 @@ womack	46736
 woman	111
 womanhood	16162
 womanise	46463
-womaniser	35019
+womaniser	24928
 womanish	42958
 womanizer	24928
 womanizing	33853
@@ -57790,7 +57790,7 @@ wringing	>wring	10500
 wrinkle	7819
 wrinkled	>wrinkle	7819
 wrinkling	>wrinkle	7819
-wrinkly	32880
+wrinkly	7819
 wrist	3624
 wristband	28305
 wristwatch	17164
@@ -58315,7 +58315,7 @@ abrasions	>abrasion	18254
 abrasives	>abrasive	16344
 abridging	>abridge	26746
 abridges	>abridge	26746
-abridgements	>abridgement	39597
+abridgements	>abridgement	38637
 abridgments	>abridgment	38637
 abrogated	>abrogate	21800
 abrogating	>abrogate	21800
@@ -58478,7 +58478,7 @@ acidities	>acidity	17453
 ackers	>acker	45209
 acknowledges	>acknowledge	1654
 acknowledging	>acknowledge	1654
-acknowledgements	>acknowledgement	13380
+acknowledgements	>acknowledgement	9911
 acknowledgments	>acknowledgment	9911
 ackroyds	>ackroyd	28941
 acmes	>acme	28061
@@ -58518,8 +58518,8 @@ activists	>activist	2595
 actors	>actor	1497
 actresses	>actress	3236
 actuals	>actual	1739
-actualised	>actualise	49705
-actualising	>actualise	49705
+actualised	>actualise	22543
+actualising	>actualise	22543
 actualities	>actuality	15096
 actualizing	>actualize	22543
 actualizes	>actualize	22543
@@ -58780,8 +58780,8 @@ agitators	>agitator	21510
 agms	>agm	10749
 agnates	>agnate	44802
 agnostics	>agnostic	23380
-agonises	>agonise	24244
-agonisings	>agonising	14588
+agonises	>agonise	15401
+agonisings	>agonising	12407
 agonists	>agonist	33823
 agonizes	>agonize	15401
 agonies	>agony	7577
@@ -59054,9 +59054,9 @@ amnesties	>amnesty	10562
 amnestied	>amnesty	10562
 amnestying	>amnesty	10562
 amoebae	>amoeba	26479
-amortised	>amortise	40775
-amortising	>amortise	40775
-amortises	>amortise	40775
+amortised	>amortise	29906
+amortising	>amortise	29906
+amortises	>amortise	29906
 amortized	>amortize	29906
 amortizing	>amortize	29906
 amortizes	>amortize	29906
@@ -59071,7 +59071,7 @@ ampersands	>ampersand	40553
 amphetamines	>amphetamine	18794
 amphibians	>amphibian	16433
 amphitheaters	>amphitheater	14626
-amphitheatres	>amphitheatre	19285
+amphitheatres	>amphitheatre	14626
 amphoras	>amphora	31838
 ampler	>ample	6289
 amplifications	>amplification	17701
@@ -59107,11 +59107,11 @@ analgesics	>analgesic	20632
 analogizing	>analogize	34765
 analogizes	>analogize	34765
 analogized	>analogize	34765
-analogues	>analogue	19447
+analogues	>analogue	9985
 analogies	>analogy	5913
 analysands	>analysand	42751
-analysing	>analyse	12788
-analyses	>analyse	12788
+analysing	>analyse	2316
+analyses	>analyse	2316
 analysers	>analyser	17321
 analysts	>analyst	1672
 analytes	>analyte	41566
@@ -59163,7 +59163,7 @@ angles	>angle	2989
 anglers	>angler	6803
 anglians	>anglian	10468
 anglicans	>anglican	14186
-anglicising	>anglicise	48878
+anglicising	>anglicise	44956
 anglicizing	>anglicize	44956
 anglicizes	>anglicize	44956
 anglos	>anglo	11347
@@ -59223,9 +59223,9 @@ ants	>ant	5811
 anted	>ant	5811
 anting	>ant	5811
 antacids	>antacid	26085
-antagonising	>antagonise	19892
-antagonised	>antagonise	19892
-antagonises	>antagonise	19892
+antagonising	>antagonise	17720
+antagonised	>antagonise	17720
+antagonises	>antagonise	17720
 antagonisms	>antagonism	13988
 antagonists	>antagonist	15957
 antagonized	>antagonize	17720
@@ -59335,9 +59335,9 @@ aphids	>aphid	18204
 aphorisms	>aphorism	20331
 aphrodisiacs	>aphrodisiac	23447
 apocalypses	>apocalypse	18413
-apologised	>apologise	5315
-apologising	>apologise	5315
-apologises	>apologise	5315
+apologised	>apologise	3739
+apologising	>apologise	3739
+apologises	>apologise	3739
 apologists	>apologist	18916
 apologized	>apologize	3739
 apologizing	>apologize	3739
@@ -59379,7 +59379,7 @@ appendices	>appendix	12249
 appertaining	>appertain	23727
 appertains	>appertain	23727
 appertained	>appertain	23727
-appetisers	>appetiser	42293
+appetisers	>appetiser	9260
 appetites	>appetite	5205
 appetizers	>appetizer	9260
 applauding	>applaud	5722
@@ -59472,7 +59472,7 @@ arbitrations	>arbitration	8897
 arbitrators	>arbitrator	16096
 arbors	>arbor	16473
 arboretums	>arboretum	22153
-arbours	>arbour	35695
+arbours	>arbour	16473
 arbuthnots	>arbuthnot	30159
 arcs	>arc	5923
 arcking	>arc	5923
@@ -59502,7 +59502,7 @@ archivists	>archivist	19864
 archways	>archway	18366
 arctics	>arctic	6116
 ardens	>arden	23829
-ardours	>ardour	20938
+ardours	>ardour	20355
 arenas	>arena	3590
 arfs	>arf	29881
 argentines	>argentine	11059
@@ -59545,9 +59545,9 @@ armloads	>armload	25824
 armoring	>armor	5785
 armors	>armor	5785
 armorials	>armorial	44383
-armouring	>armour	41329
-armours	>armour	41329
-armourers	>armourer	42604
+armouring	>armour	5785
+armours	>armour	5785
+armourers	>armourer	32275
 armouries	>armoury	13778
 armpits	>armpit	13086
 armrests	>armrest	18702
@@ -59863,9 +59863,9 @@ authors	>author	685
 authoring	>author	685
 authored	>author	685
 authoresses	>authoress	39432
-authorisations	>authorisation	12295
-authorising	>authorise	5775
-authorises	>authorise	5775
+authorisations	>authorisation	9750
+authorising	>authorise	4767
+authorises	>authorise	4767
 authoritarians	>authoritarian	7061
 authorities	>authority	832
 authorizations	>authorization	9750
@@ -60213,8 +60213,8 @@ bantustans	>bantustan	47974
 banyans	>banyan	34800
 baobabs	>baobab	36926
 baps	>bap	46365
-baptising	>baptise	16416
-baptises	>baptise	16416
+baptising	>baptise	12832
+baptises	>baptise	12832
 baptisms	>baptism	11608
 baptists	>baptist	7211
 baptisteries	>baptistery	40946
@@ -60557,8 +60557,8 @@ behaving	>behave	3660
 behaved	>behave	3660
 behaves	>behave	3660
 behaviors	>behavior	658
-behaviours	>behaviour	10352
-behaviourists	>behaviourist	24074
+behaviours	>behaviour	658
+behaviourists	>behaviourist	22841
 beheads	>behead	18382
 beheadings	>beheading	26380
 behemoths	>behemoth	13240
@@ -61750,9 +61750,9 @@ brushings	>brushing	28428
 brushstrokes	>brushstroke	21100
 brushworks	>brushwork	23967
 brutals	>brutal	4697
-brutalised	>brutalise	38499
-brutalises	>brutalise	38499
-brutalising	>brutalise	38499
+brutalised	>brutalise	19138
+brutalises	>brutalise	19138
+brutalising	>brutalise	19138
 brutalities	>brutality	8623
 brutalizing	>brutalize	19138
 brutalizes	>brutalize	19138
@@ -62176,7 +62176,7 @@ calibans	>caliban	31124
 calibrating	>calibrate	14027
 calibrates	>calibrate	14027
 calibrations	>calibration	16497
-calibres	>calibre	38624
+calibres	>calibre	10694
 calicos	>calico	23048
 californians	>californian	11488
 calipering	>caliper	22257
@@ -62284,9 +62284,9 @@ cankering	>canker	28745
 cannas	>canna	28043
 canneries	>cannery	23135
 cannibals	>cannibal	17643
-cannibalising	>cannibalise	37149
-cannibalised	>cannibalise	37149
-cannibalises	>cannibalise	37149
+cannibalising	>cannibalise	22996
+cannibalised	>cannibalise	22996
+cannibalises	>cannibalise	22996
 cannibalizing	>cannibalize	22996
 cannibalized	>cannibalize	22996
 cannibalizes	>cannibalize	22996
@@ -62306,9 +62306,9 @@ canoes	>canoe	6612
 canoed	>canoe	6612
 canoeists	>canoeist	30459
 canons	>canon	8526
-canonisations	>canonisation	42068
-canonised	>canonise	36136
-canonises	>canonise	36136
+canonisations	>canonisation	25563
+canonised	>canonise	23777
+canonises	>canonise	23777
 canonists	>canonist	39829
 canonizations	>canonization	25563
 canonizing	>canonize	23777
@@ -62358,10 +62358,10 @@ capered	>caper	13269
 capetians	>capetian	31361
 capillaries	>capillary	21650
 capitals	>capital	1061
-capitalisations	>capitalisation	23783
-capitalised	>capitalise	11696
-capitalising	>capitalise	11696
-capitalises	>capitalise	11696
+capitalisations	>capitalisation	16857
+capitalised	>capitalise	7953
+capitalising	>capitalise	7953
+capitalises	>capitalise	7953
 capitalisms	>capitalism	5107
 capitalists	>capitalist	7856
 capitalizations	>capitalization	16857
@@ -62501,7 +62501,7 @@ carpetbagging	>carpetbag	39913
 carpetbaggers	>carpetbagger	30042
 carpetings	>carpeting	14859
 carrs	>carr	9216
-carres	>carre	41903
+carres	>carre	26406
 carrels	>carrel	34321
 carreras	>carrera	27230
 carriages	>carriage	6534
@@ -62607,13 +62607,13 @@ catalans	>catalan	22463
 catalinas	>catalina	45786
 catalogs	>catalog	4443
 cataloged	>catalog	4443
-catalogues	>catalogue	6793
-catalogued	>catalogue	6793
+catalogues	>catalogue	4443
+catalogued	>catalogue	4443
 cataloguers	>cataloguer	47671
 catalpas	>catalpa	40784
-catalysed	>catalyse	25099
-catalyses	>catalyse	25099
-catalysing	>catalyse	25099
+catalysed	>catalyse	22190
+catalyses	>catalyse	22190
+catalysing	>catalyse	22190
 catalysts	>catalyst	7915
 catalyzes	>catalyze	22190
 catalyzed	>catalyze	22190
@@ -62643,10 +62643,10 @@ catechized	>catechize	43888
 catechizes	>catechize	43888
 catecholamines	>catecholamine	37588
 catechumens	>catechumen	42244
-categorisations	>categorisation	22229
-categorised	>categorise	11914
-categorising	>categorise	11914
-categorises	>categorise	11914
+categorisations	>categorisation	15587
+categorised	>categorise	7985
+categorising	>categorise	7985
+categorises	>categorise	7985
 categorizations	>categorization	15587
 categorizing	>categorize	7985
 categorizes	>categorize	7985
@@ -62690,8 +62690,8 @@ causing	>cause	601
 causeways	>causeway	20171
 causewayed	>causeway	20171
 caustics	>caustic	18453
-cauterised	>cauterise	48859
-cauterising	>cauterise	48859
+cauterised	>cauterise	33877
+cauterising	>cauterise	33877
 cauterized	>cauterize	33877
 cauterizing	>cauterize	33877
 cauterizes	>cauterize	33877
@@ -62773,7 +62773,7 @@ centers	>center	530
 centimeters	>centimeter	10718
 centimetres	>centimetre	8893
 centipedes	>centipede	38565
-centralises	>centralise	19865
+centralises	>centralise	16971
 centralists	>centralist	42373
 centralities	>centrality	12978
 centralizes	>centralize	16971
@@ -62890,7 +62890,7 @@ changelings	>changeling	22591
 changeovers	>changeover	23764
 changers	>changer	19477
 channels	>channel	2518
-channellings	>channelling	37709
+channellings	>channelling	37336
 channings	>channing	30579
 chansons	>chanson	40925
 chanted	>chant	6880
@@ -62918,10 +62918,10 @@ charabancs	>charabanc	38282
 characters	>character	786
 charactering	>character	786
 charactered	>character	786
-characterisations	>characterisation	12551
-characterised	>characterise	4638
-characterises	>characterise	4638
-characterising	>characterise	4638
+characterisations	>characterisation	8311
+characterised	>characterise	2859
+characterises	>characterise	2859
+characterising	>characterise	2859
 characteristics	>characteristic	2032
 characterizations	>characterization	8311
 characterized	>characterize	2859
@@ -63213,7 +63213,7 @@ christened	>christen	17282
 christens	>christen	17282
 christenings	>christening	23437
 christians	>christian	1271
-christianised	>christianise	46613
+christianised	>christianise	33480
 christianising	>christianise	46613
 christmases	>christmas	1232
 christologies	>christology	30852
@@ -63339,8 +63339,8 @@ citrons	>citron	33639
 cityscapes	>cityscape	20926
 civets	>civet	33760
 civilians	>civilian	3219
-civilisations	>civilisation	7162
-civilises	>civilise	34323
+civilisations	>civilisation	3459
+civilises	>civilise	27624
 civilities	>civility	12195
 civilizations	>civilization	3459
 civilizes	>civilize	27624
@@ -63362,9 +63362,9 @@ clambers	>clamber	12625
 clammying	>clammy	19376
 clamored	>clamor	12008
 clamors	>clamor	12008
-clamouring	>clamour	14466
-clamoured	>clamour	14466
-clamours	>clamour	14466
+clamouring	>clamour	12008
+clamoured	>clamour	12008
+clamours	>clamour	12008
 clamped	>clamp	8228
 clamps	>clamp	8228
 clampdowns	>clampdown	32835
@@ -63813,8 +63813,8 @@ colonials	>colonial	3321
 colonialisms	>colonialism	10777
 colonialists	>colonialist	27181
 colonics	>colonic	36469
-colonising	>colonise	15908
-colonises	>colonise	15908
+colonising	>colonise	13280
+colonises	>colonise	13280
 colonists	>colonist	9569
 colonizations	>colonization	10613
 colonizes	>colonize	13280
@@ -63830,10 +63830,10 @@ colosseums	>colosseum	28100
 colossians	>colossian	45396
 colostomies	>colostomy	32675
 colours	>colour	642
-colourants	>colourant	48160
-colourations	>colouration	42676
-colourings	>colouring	37680
-colourists	>colourist	34093
+colourants	>colourant	36735
+colourations	>colouration	19029
+colourings	>colouring	12898
+colourists	>colourist	24591
 colourways	>colourway	28646
 colts	>colt	15287
 colting	>colt	15287
@@ -63909,7 +63909,7 @@ commentating	>commentate	35536
 commentated	>commentate	35536
 commentates	>commentate	35536
 commentators	>commentator	5355
-commercialising	>commercialise	39137
+commercialising	>commercialise	18042
 commercializing	>commercialize	18042
 commercializes	>commercialize	18042
 commies	>commie	26719
@@ -63977,9 +63977,9 @@ compares	>compare	831
 comparisons	>comparison	2166
 compartments	>compartment	6561
 compartmented	>compartment	6561
-compartmentalised	>compartmentalise	36979
-compartmentalises	>compartmentalise	36979
-compartmentalising	>compartmentalise	36979
+compartmentalised	>compartmentalise	22604
+compartmentalises	>compartmentalise	22604
+compartmentalising	>compartmentalise	22604
 compartmentalizing	>compartmentalize	22604
 compartmentalizes	>compartmentalize	22604
 compasses	>compass	7958
@@ -64100,9 +64100,9 @@ concentrations	>concentration	2752
 concentrators	>concentrator	36396
 concepts	>concept	1158
 conceptions	>conception	4636
-conceptualised	>conceptualise	22839
-conceptualising	>conceptualise	22839
-conceptualises	>conceptualise	22839
+conceptualised	>conceptualise	11003
+conceptualising	>conceptualise	11003
+conceptualises	>conceptualise	11003
 conceptualists	>conceptualist	38951
 conceptualizations	>conceptualization	12703
 conceptualizing	>conceptualize	11003
@@ -64444,7 +64444,7 @@ contessas	>contessa	35110
 contests	>contest	3062
 contestants	>contestant	8743
 contexts	>context	1427
-contextualised	>contextualise	43483
+contextualised	>contextualise	36583
 contextualising	>contextualise	43483
 contextualizing	>contextualize	49418
 contigs	>contig	31910
@@ -64567,7 +64567,7 @@ cooks	>cook	1419
 cookbooks	>cookbook	8124
 cookers	>cooker	13730
 cookhouses	>cookhouse	38559
-cookies	>cooky	24995
+cookies	>cookie	3269
 cools	>cool	1451
 coolest	>cool	1451
 coolants	>coolant	21189
@@ -65077,9 +65077,9 @@ cricketers	>cricketer	40816
 criers	>crier	24583
 crimes	>crime	828
 criminals	>criminal	1953
-criminalised	>criminalise	35127
-criminalising	>criminalise	35127
-criminalises	>criminalise	35127
+criminalised	>criminalise	18938
+criminalising	>criminalise	18938
+criminalises	>criminalise	18938
 criminalized	>criminalize	18938
 criminalizing	>criminalize	18938
 criminalizes	>criminalize	18938
@@ -65111,9 +65111,9 @@ crits	>crit	29150
 criterias	>criteria	2574
 critics	>critic	1355
 criticalities	>criticality	32176
-criticised	>criticise	3439
-criticising	>criticise	3439
-criticises	>criticise	3439
+criticised	>criticise	2550
+criticising	>criticise	2550
+criticises	>criticise	2550
 criticisms	>criticism	2093
 criticized	>criticize	2550
 criticizing	>criticize	2550
@@ -65251,8 +65251,8 @@ cryptanalysts	>cryptanalyst	46993
 cryptograms	>cryptogram	38785
 cryptographers	>cryptographer	37653
 crystals	>crystal	3574
-crystallises	>crystallise	19421
-crystallising	>crystallise	19421
+crystallises	>crystallise	14941
+crystallising	>crystallise	14941
 crystallites	>crystallite	47043
 crystallizations	>crystallization	28058
 crystallizing	>crystallize	14941
@@ -65395,8 +65395,8 @@ cussings	>cussing	41625
 custards	>custard	13196
 custodians	>custodian	14618
 custodianships	>custodianship	44496
-customising	>customise	24852
-customises	>customise	24852
+customising	>customise	11372
+customises	>customise	11372
 customizing	>customize	11372
 customizes	>customize	11372
 cuts	>cut	414
@@ -65704,7 +65704,7 @@ decelerated	>decelerate	22875
 decelerates	>decelerate	22875
 decelerations	>deceleration	23140
 decencies	>decency	10391
-decentralising	>decentralise	23638
+decentralising	>decentralise	23572
 decentralizing	>decentralize	23572
 decentralizes	>decentralize	23572
 deceptions	>deception	8186
@@ -65840,7 +65840,7 @@ defecting	>defect	5946
 defections	>defection	13837
 defectives	>defective	10995
 defectors	>defector	15798
-defences	>defence	21674
+defences	>defence	657
 defended	>defend	1750
 defends	>defend	1750
 defendants	>defendant	3356
@@ -65915,8 +65915,8 @@ degradations	>degradation	7764
 degrades	>degrade	8440
 degreasers	>degreaser	39778
 degrees	>degree	789
-dehumanised	>dehumanise	35875
-dehumanises	>dehumanise	35875
+dehumanised	>dehumanise	20438
+dehumanises	>dehumanise	20438
 dehumanizes	>dehumanize	20438
 dehumidifiers	>dehumidifier	35836
 dehydrates	>dehydrate	17223
@@ -66001,7 +66001,7 @@ demes	>deme	32246
 demed	>deme	32246
 demeaned	>demean	17616
 demeans	>demean	17616
-demeanours	>demeanour	15033
+demeanours	>demeanour	8554
 dementias	>dementia	11181
 demerged	>demerge	49188
 demerging	>demerge	49188
@@ -66017,16 +66017,16 @@ demoing	>demo	12334
 demobbed	>demob	35530
 demobs	>demob	35530
 demobbing	>demob	35530
-demobilised	>demobilise	39608
-demobilising	>demobilise	39608
+demobilised	>demobilise	27171
+demobilising	>demobilise	27171
 demobilizations	>demobilization	25187
 demobilized	>demobilize	27171
 demobilizing	>demobilize	27171
 demobilizes	>demobilize	27171
 democracies	>democracy	1502
 democrats	>democrat	903
-democratising	>democratise	35529
-democratised	>democratise	35529
+democratising	>democratise	17881
+democratised	>democratise	17881
 democratizes	>democratize	17881
 demographers	>demographer	17942
 demolishing	>demolish	9728
@@ -66269,8 +66269,8 @@ despoilers	>despoiler	43157
 despoliations	>despoliation	44304
 despots	>despot	21224
 desserts	>dessert	4269
-destabilises	>destabilise	22811
-destabilised	>destabilise	22811
+destabilises	>destabilise	11302
+destabilised	>destabilise	11302
 destabilizations	>destabilization	23000
 destabilizes	>destabilize	11302
 destinations	>destination	3883
@@ -66462,8 +66462,8 @@ diggers	>digger	16976
 diggings	>digging	12994
 diggorys	>diggory	31784
 digits	>digit	8519
-digitising	>digitise	45156
-digitises	>digitise	45156
+digitising	>digitise	17645
+digitises	>digitise	17645
 digitizing	>digitize	17645
 digitizes	>digitize	17645
 digitizers	>digitizer	36490
@@ -66738,9 +66738,9 @@ disentitling	>disentitle	49414
 disestablished	>disestablish	42696
 disestablishing	>disestablish	42696
 disestablishes	>disestablish	42696
-disfavoured	>disfavour	33433
-disfavouring	>disfavour	33433
-disfavours	>disfavour	33433
+disfavoured	>disfavour	28920
+disfavouring	>disfavour	28920
+disfavours	>disfavour	28920
 disfigures	>disfigure	18538
 disfigurements	>disfigurement	26165
 disfranchised	>disfranchise	99999
@@ -66765,8 +66765,8 @@ disheartens	>dishearten	18344
 dishevelling	>dishevel	99999
 dishevels	>dishevel	99999
 dishonesties	>dishonesty	17519
-dishonours	>dishonour	22127
-dishonouring	>dishonour	22127
+dishonours	>dishonour	21366
+dishonouring	>dishonour	21366
 dishtowels	>dishtowel	30628
 dishwashers	>dishwasher	11700
 dishiest	>dishy	39411
@@ -67272,9 +67272,9 @@ drainpipes	>drainpipe	27328
 drakes	>drake	30272
 drams	>dram	23352
 dramas	>drama	2631
-dramatisations	>dramatisation	38177
-dramatising	>dramatise	21448
-dramatises	>dramatise	21448
+dramatisations	>dramatisation	24174
+dramatising	>dramatise	12771
+dramatises	>dramatise	12771
 dramatists	>dramatist	21749
 dramatizations	>dramatization	24174
 dramatizing	>dramatize	12771
@@ -67949,17 +67949,17 @@ empaneling	>empanel	39044
 empanels	>empanel	39044
 empaneled	>empanel	39044
 empaths	>empath	37068
-empathising	>empathise	33663
-empathises	>empathise	33663
-empathised	>empathise	33663
+empathising	>empathise	16751
+empathises	>empathise	16751
+empathised	>empathise	16751
 empathizing	>empathize	16751
 empathizes	>empathize	16751
 empathized	>empathize	16751
 empathies	>empathy	7585
 emperors	>emperor	7060
-emphasised	>emphasise	2686
-emphasises	>emphasise	2686
-emphasising	>emphasise	2686
+emphasised	>emphasise	1975
+emphasises	>emphasise	1975
+emphasising	>emphasise	1975
 emphasized	>emphasize	1975
 emphasizes	>emphasize	1975
 emphasizing	>emphasize	1975
@@ -68071,9 +68071,9 @@ endearments	>endearment	24643
 endeavors	>endeavor	5892
 endeavoring	>endeavor	5892
 endeavored	>endeavor	5892
-endeavours	>endeavour	31964
-endeavouring	>endeavour	31964
-endeavoured	>endeavour	31964
+endeavours	>endeavour	5892
+endeavouring	>endeavour	5892
+endeavoured	>endeavour	5892
 endemics	>endemic	12069
 enders	>ender	39603
 endgames	>endgame	24114
@@ -68105,9 +68105,9 @@ endured	>endure	3650
 endures	>endure	3650
 enemas	>enema	25615
 enemies	>enemy	1596
-energised	>energise	22455
-energising	>energise	22455
-energises	>energise	22455
+energised	>energise	9205
+energising	>energise	9205
+energises	>energise	9205
 energizes	>energize	9205
 energizers	>energizer	27240
 enervates	>enervate	33185
@@ -68173,10 +68173,10 @@ enmities	>enmity	17158
 ennobled	>ennoble	25832
 ennobles	>ennoble	25832
 enormities	>enormity	15686
-enquired	>enquire	29201
-enquires	>enquire	29201
+enquired	>enquire	6687
+enquires	>enquire	6687
 enquirers	>enquirer	13831
-enquiries	>enquiry	24159
+enquiries	>enquiry	3367
 enraging	>enrage	12957
 enrages	>enrage	12957
 enrapturing	>enrapture	26757
@@ -68308,7 +68308,7 @@ epaulettes	>epaulette	40497
 ephemerals	>ephemeral	14116
 ephesians	>ephesian	29065
 epics	>epic	8602
-epicentres	>epicentre	34707
+epicentres	>epicentre	16896
 epicycles	>epicycle	45838
 epidemics	>epidemic	4919
 epidemiologists	>epidemiologist	15563
@@ -68332,9 +68332,9 @@ epistles	>epistle	25162
 epitaphs	>epitaph	19769
 epithets	>epithet	14731
 epitomes	>epitome	15775
-epitomised	>epitomise	15018
-epitomises	>epitomise	15018
-epitomising	>epitomise	15018
+epitomised	>epitomise	12479
+epitomises	>epitomise	12479
+epitomising	>epitomise	12479
 epitomized	>epitomize	12479
 epitomizes	>epitomize	12479
 epitomizing	>epitomize	12479
@@ -68401,7 +68401,7 @@ ermines	>ermine	31127
 erodes	>erode	6821
 erosions	>erosion	5930
 erotics	>erotic	7874
-eroticised	>eroticise	49918
+eroticised	>eroticise	38290
 eroticising	>eroticise	49918
 eroticises	>eroticise	49918
 erred	>err	13165
@@ -68511,9 +68511,9 @@ etymologies	>etymology	23015
 eucharists	>eucharist	13476
 eugenicists	>eugenicist	44616
 eukaryotes	>eukaryote	36073
-eulogised	>eulogise	44472
-eulogising	>eulogise	44472
-eulogises	>eulogise	44472
+eulogised	>eulogise	26118
+eulogising	>eulogise	26118
+eulogises	>eulogise	26118
 eulogizing	>eulogize	26118
 eulogized	>eulogize	26118
 eulogizes	>eulogize	26118
@@ -68543,7 +68543,7 @@ evaluates	>evaluate	2339
 evaluations	>evaluation	2354
 evaluators	>evaluator	15891
 evangelicals	>evangelical	6254
-evangelised	>evangelise	41356
+evangelised	>evangelise	25624
 evangelists	>evangelist	12170
 evangelized	>evangelize	25624
 evangelizes	>evangelize	25624
@@ -69025,9 +69025,9 @@ faltered	>falter	9324
 falters	>falter	9324
 familias	>familia	48822
 familiars	>familiar	1492
-familiarising	>familiarise	19670
-familiarised	>familiarise	19670
-familiarises	>familiarise	19670
+familiarising	>familiarise	17746
+familiarised	>familiarise	17746
+familiarises	>familiarise	17746
 familiarities	>familiarity	8057
 familiarized	>familiarize	17746
 familiarizing	>familiarize	17746
@@ -69048,9 +69048,9 @@ fanlights	>fanlight	43921
 fannies	>fanny	22232
 fantails	>fantail	34007
 fantasias	>fantasia	26327
-fantasising	>fantasise	22452
-fantasised	>fantasise	22452
-fantasises	>fantasise	22452
+fantasising	>fantasise	11858
+fantasised	>fantasise	11858
+fantasises	>fantasise	11858
 fantasists	>fantasist	40102
 fantasizing	>fantasize	11858
 fantasizes	>fantasize	11858
@@ -69123,10 +69123,10 @@ faves	>fave	40930
 favelas	>favela	24042
 favors	>favor	2500
 favorites	>favorite	1593
-favours	>favour	28142
-favouring	>favour	28142
-favourites	>favourite	22274
-favouritisms	>favouritism	19946
+favours	>favour	2500
+favouring	>favour	2500
+favourites	>favourite	1593
+favouritisms	>favouritism	17614
 fawns	>fawn	18845
 fawned	>fawn	18845
 faxes	>fax	5729
@@ -69229,14 +69229,14 @@ ferrules	>ferrule	38514
 ferried	>ferry	6492
 ferrying	>ferry	6492
 ferryboats	>ferryboat	34064
-fertilisations	>fertilisation	23198
-fertilises	>fertilise	23467
-fertilising	>fertilise	23467
-fertilisers	>fertiliser	9068
+fertilisations	>fertilisation	13121
+fertilises	>fertilise	13459
+fertilising	>fertilise	13459
+fertilisers	>fertiliser	6367
 fertilizations	>fertilization	13121
 fertilizes	>fertilize	13459
 fertilizers	>fertilizer	6367
-fervours	>fervour	11217
+fervours	>fervour	11027
 fescues	>fescue	27132
 fessed	>fess	27500
 festing	>fest	45700
@@ -69274,7 +69274,7 @@ fibs	>fib	29376
 fibbing	>fib	29376
 fibbed	>fib	29376
 fibers	>fiber	2594
-fibres	>fibre	24899
+fibres	>fibre	2594
 fibreboards	>fibreboard	45925
 fibreglassing	>fibreglass	20228
 fibrils	>fibril	39016
@@ -69341,7 +69341,7 @@ fillers	>filler	14680
 fillets	>fillet	10721
 filleting	>fillet	10721
 filleted	>fillet	10721
-fillings	>filling	7254
+fillings	>filling	6952
 fillies	>filly	20635
 films	>film	593
 film-makers	>film-maker	99999
@@ -69563,8 +69563,8 @@ flaunts	>flaunt	13345
 flautists	>flautist	43327
 flavonoids	>flavonoid	25218
 flavors	>flavor	3118
-flavours	>flavour	3966
-flavourings	>flavouring	23930
+flavours	>flavour	3118
+flavourings	>flavouring	23009
 flaws	>flaw	5399
 flawing	>flaw	5399
 flaxed	>flax	21983
@@ -69953,8 +69953,8 @@ forks	>fork	3758
 forking	>fork	3758
 forkfuls	>forkful	42265
 forklifts	>forklift	19751
-formalising	>formalise	19232
-formalises	>formalise	19232
+formalising	>formalise	17424
+formalises	>formalise	17424
 formalisms	>formalism	22167
 formalists	>formalist	38567
 formalities	>formality	11999
@@ -70000,7 +70000,7 @@ forwarded	>forward	815
 forwarders	>forwarder	40392
 fosses	>foss	41025
 fossed	>foss	41025
-fossilises	>fossilise	49678
+fossilises	>fossilise	31133
 fossilizes	>fossilize	31133
 fossilizing	>fossilize	31133
 fostered	>foster	4359
@@ -70077,8 +70077,8 @@ franker	>frank	8225
 franking	>frank	8225
 frankes	>franke	43260
 frankfurters	>frankfurter	34806
-fraternising	>fraternise	44636
-fraternised	>fraternise	44636
+fraternising	>fraternise	31364
+fraternised	>fraternise	31364
 fraternities	>fraternity	9247
 fraternizing	>fraternize	31364
 fraternized	>fraternize	31364
@@ -70416,8 +70416,8 @@ galoshes	>galosh	29684
 galumphing	>galumph	43687
 galumphed	>galumph	43687
 galumphs	>galumph	43687
-galvanising	>galvanise	20490
-galvanises	>galvanise	20490
+galvanising	>galvanise	14044
+galvanises	>galvanise	14044
 galvanizes	>galvanize	14044
 gamming	>gam	32203
 gammed	>gam	32203
@@ -70607,9 +70607,9 @@ genes	>gene	2287
 genealogists	>genealogist	32076
 genealogies	>genealogy	14582
 generals	>general	804
-generalisations	>generalisation	12216
-generalising	>generalise	15274
-generalises	>generalise	15274
+generalisations	>generalisation	8708
+generalising	>generalise	10707
+generalises	>generalise	10707
 generalists	>generalist	20021
 generalities	>generality	17375
 generalizations	>generalization	8708
@@ -70799,8 +70799,8 @@ gladiators	>gladiator	22393
 gladnesses	>gladness	29623
 glammed	>glam	22038
 glams	>glam	22038
-glamorising	>glamorise	40507
-glamorised	>glamorise	40507
+glamorising	>glamorise	24565
+glamorised	>glamorise	24565
 glamorized	>glamorize	24565
 glamorizes	>glamorize	24565
 glamorizing	>glamorize	24565
@@ -71698,9 +71698,9 @@ harbingering	>harbinger	16191
 harbingered	>harbinger	16191
 harboring	>harbor	5726
 harbors	>harbor	5726
-harbouring	>harbour	36866
-harbours	>harbour	36866
-harboured	>harbour	36866
+harbouring	>harbour	5726
+harbours	>harbour	5726
+harboured	>harbour	5726
 hardbacks	>hardback	25942
 hardbacked	>hardback	25942
 hardboards	>hardboard	36341
@@ -71732,8 +71732,8 @@ harming	>harm	3651
 harms	>harm	3651
 harmonics	>harmonic	14496
 harmonicas	>harmonica	16925
-harmonising	>harmonise	15174
-harmonises	>harmonise	15174
+harmonising	>harmonise	14919
+harmonises	>harmonise	14919
 harmonizations	>harmonization	24268
 harmonizing	>harmonize	14919
 harmonizes	>harmonize	14919
@@ -72271,8 +72271,8 @@ homilies	>homily	17700
 hominids	>hominid	22266
 homos	>homo	20144
 homogenates	>homogenate	45803
-homogenised	>homogenise	46048
-homogenising	>homogenise	46048
+homogenised	>homogenise	23413
+homogenising	>homogenise	23413
 homogenizations	>homogenization	26675
 homogenizes	>homogenize	23413
 homographs	>homograph	99999
@@ -72309,8 +72309,8 @@ honkies	>honky	30222
 honors	>honor	2057
 honorariums	>honorarium	32525
 honorifics	>honorific	29695
-honours	>honour	32290
-honourables	>honourable	33544
+honours	>honour	2057
+honourables	>honourable	7084
 hooing	>hoo	28768
 hoods	>hood	5182
 hooding	>hood	5182
@@ -72387,8 +72387,8 @@ hosepipes	>hosepipe	22599
 hosepiping	>hosepipe	22599
 hospices	>hospice	10316
 hospitals	>hospital	647
-hospitalisations	>hospitalisation	33290
-hospitalised	>hospitalise	26096
+hospitalisations	>hospitalisation	11450
+hospitalised	>hospitalise	10071
 hospitalities	>hospitality	8356
 hospitalizations	>hospitalization	11450
 hospitalizes	>hospitalize	10071
@@ -72499,9 +72499,9 @@ hulls	>hull	6683
 hulling	>hull	6683
 hummed	>hum	6823
 hums	>hum	6823
-humanises	>humanise	37917
-humanised	>humanise	37917
-humanising	>humanise	37917
+humanises	>humanise	18160
+humanised	>humanise	18160
+humanising	>humanise	18160
 humanists	>humanist	15277
 humanitarians	>humanitarian	5270
 humanizes	>humanize	18160
@@ -72528,8 +72528,8 @@ humors	>humor	3057
 humoring	>humor	3057
 humored	>humor	3057
 humorists	>humorist	20709
-humours	>humour	3219
-humouring	>humour	3219
+humours	>humour	3057
+humouring	>humour	3057
 humps	>hump	13883
 humping	>hump	13883
 humpbacks	>humpback	21537
@@ -72596,9 +72596,9 @@ hutts	>hutt	44183
 hyacinths	>hyacinth	21107
 hybrids	>hybrid	6840
 hybridisations	>hybridisation	18094
-hybridised	>hybridise	30205
-hybridising	>hybridise	30205
-hybridises	>hybridise	30205
+hybridised	>hybridise	28384
+hybridising	>hybridise	28384
+hybridises	>hybridise	28384
 hybridizations	>hybridization	21995
 hybridizing	>hybridize	28384
 hybridizes	>hybridize	28384
@@ -72613,7 +72613,7 @@ hydrofoils	>hydrofoil	37891
 hydrogels	>hydrogel	46356
 hydrogens	>hydrogen	5103
 hydrologists	>hydrologist	27839
-hydrolysed	>hydrolyse	47593
+hydrolysed	>hydrolyse	43944
 hydrolyses	>hydrolyse	47593
 hydrolysing	>hydrolyse	47593
 hydrophones	>hydrophone	43273
@@ -72656,9 +72656,9 @@ hyphenates	>hyphenate	44526
 hyphenations	>hyphenation	46525
 hypnotherapists	>hypnotherapist	40348
 hypnotics	>hypnotic	14877
-hypnotised	>hypnotise	23224
-hypnotises	>hypnotise	23224
-hypnotising	>hypnotise	23224
+hypnotised	>hypnotise	18341
+hypnotises	>hypnotise	18341
+hypnotising	>hypnotise	18341
 hypnotists	>hypnotist	27760
 hypnotizing	>hypnotize	18341
 hypnotizes	>hypnotize	18341
@@ -72668,9 +72668,9 @@ hypocrisies	>hypocrisy	9213
 hypocrites	>hypocrite	15627
 hypodermics	>hypodermic	23618
 hypoglycaemics	>hypoglycaemic	44296
-hypothesised	>hypothesise	23355
-hypothesising	>hypothesise	23355
-hypothesises	>hypothesise	23355
+hypothesised	>hypothesise	8799
+hypothesising	>hypothesise	8799
+hypothesises	>hypothesise	8799
 hypothesizing	>hypothesize	8799
 hypothesizes	>hypothesize	8799
 hypotheticals	>hypothetical	8049
@@ -72706,8 +72706,8 @@ iding	>id	8858
 idbs	>idb	29558
 ides	>ide	28882
 ideals	>ideal	2815
-idealisations	>idealisation	41585
-idealising	>idealise	41697
+idealisations	>idealisation	24641
+idealising	>idealise	17388
 idealisms	>idealism	11045
 idealists	>idealist	17991
 idealizations	>idealization	24641
@@ -72728,9 +72728,9 @@ idiots	>idiot	5944
 idles	>idle	8146
 idlers	>idler	36265
 idols	>idol	9381
-idolised	>idolise	25893
-idolising	>idolise	25893
-idolises	>idolise	25893
+idolised	>idolise	18359
+idolising	>idolise	18359
+idolises	>idolise	18359
 idolized	>idolize	18359
 idolizing	>idolize	18359
 idolizes	>idolize	18359
@@ -72820,8 +72820,8 @@ immigrated	>immigrate	13831
 immigrating	>immigrate	13831
 immigrates	>immigrate	13831
 imminents	>imminent	6712
-immobilising	>immobilise	20455
-immobilises	>immobilise	20455
+immobilising	>immobilise	16616
+immobilises	>immobilise	16616
 immobilizes	>immobilize	16616
 immobilizing	>immobilize	16616
 immolated	>immolate	36015
@@ -72829,16 +72829,16 @@ immolating	>immolate	36015
 immolates	>immolate	36015
 immoralities	>immorality	19298
 immortals	>immortal	11365
-immortalised	>immortalise	21384
-immortalises	>immortalise	21384
-immortalising	>immortalise	21384
+immortalised	>immortalise	17923
+immortalises	>immortalise	17923
+immortalising	>immortalise	17923
 immortalized	>immortalize	17923
 immortalizing	>immortalize	17923
 immortalizes	>immortalize	17923
 immovables	>immovable	22467
-immunisations	>immunisation	23141
-immunised	>immunise	25764
-immunising	>immunise	25764
+immunisations	>immunisation	13077
+immunised	>immunise	18368
+immunising	>immunise	18368
 immunities	>immunity	6941
 immunizations	>immunization	13077
 immunizing	>immunize	18368
@@ -73110,8 +73110,8 @@ inditing	>indite	99999
 indited	>indite	99999
 indites	>indite	99999
 individuals	>individual	762
-individualising	>individualise	37384
-individualises	>individualise	37384
+individualising	>individualise	19755
+individualises	>individualise	19755
 individualists	>individualist	20896
 individualities	>individuality	10589
 individualizing	>individualize	19755
@@ -73142,8 +73142,8 @@ indulgences	>indulgence	12489
 indurated	>indurate	99999
 indurating	>indurate	99999
 indurates	>indurate	99999
-industrialising	>industrialise	36171
-industrialises	>industrialise	36171
+industrialising	>industrialise	23391
+industrialises	>industrialise	23391
 industrialists	>industrialist	14888
 industrializes	>industrialize	23391
 industries	>industry	551
@@ -73409,8 +73409,8 @@ instincts	>instinct	4239
 instituted	>institute	7980
 instituting	>institute	7980
 institutionals	>institutional	3206
-institutionalising	>institutionalise	20962
-institutionalises	>institutionalise	20962
+institutionalising	>institutionalise	11149
+institutionalises	>institutionalise	11149
 institutionalizing	>institutionalize	11149
 institutionalizes	>institutionalize	11149
 instructed	>instruct	4243
@@ -73553,13 +73553,13 @@ interned	>intern	8079
 interning	>intern	8079
 interns	>intern	8079
 internals	>internal	1728
-internalising	>internalise	33059
-internalises	>internalise	33059
+internalising	>internalise	10853
+internalises	>internalise	10853
 internalizations	>internalization	24179
 internalizes	>internalize	10853
 internationales	>internationale	26286
-internationalising	>internationalise	37329
-internationalised	>internationalise	37329
+internationalising	>internationalise	26874
+internationalised	>internationalise	26874
 internationalists	>internationalist	22904
 internationalized	>internationalize	26874
 internationalizing	>internationalize	26874
@@ -73731,8 +73731,8 @@ ios	>io	44237
 iodides	>iodide	29055
 ions	>ion	10273
 ionians	>ionian	43092
-ionising	>ionise	39229
-ionises	>ionise	39229
+ionising	>ionise	21826
+ionises	>ionise	21826
 ionizations	>ionization	25838
 ionizes	>ionize	21826
 iotas	>iota	22753
@@ -73806,7 +73806,7 @@ issuers	>issuer	14047
 isted	>ist	36640
 ists	>ist	36640
 italians	>italian	2637
-italicising	>italicise	36747
+italicising	>italicise	32360
 italicizing	>italicize	32360
 italicizes	>italicize	32360
 itched	>itch	11994
@@ -73922,9 +73922,9 @@ jemmies	>jemmy	43179
 jenkinsons	>jenkinson	33815
 jenners	>jenner	42801
 jennies	>jenny	3882
-jeopardised	>jeopardise	11690
-jeopardising	>jeopardise	11690
-jeopardises	>jeopardise	11690
+jeopardised	>jeopardise	7976
+jeopardising	>jeopardise	7976
+jeopardises	>jeopardise	7976
 jeopardized	>jeopardize	7976
 jeopardizing	>jeopardize	7976
 jeopardizes	>jeopardize	7976
@@ -73954,7 +73954,7 @@ jeunes	>jeune	47714
 jews	>jew	1794
 jewelling	>jewel	6074
 jewells	>jewell	45142
-jewellers	>jeweller	45083
+jewellers	>jeweller	13520
 jezebels	>jezebel	40688
 jibbed	>jib	29467
 jibs	>jib	29467
@@ -74074,7 +74074,7 @@ jubilees	>jubilee	21864
 juddered	>judder	39060
 judders	>judder	39060
 judges	>judge	1115
-judgements	>judgement	14669
+judgements	>judgement	1900
 judgeships	>judgeship	24729
 judgments	>judgment	1900
 judiciaries	>judiciary	9959
@@ -74406,13 +74406,13 @@ kws	>kw	26144
 kier	>ky	42706
 labs	>lab	2089
 labels	>label	2619
-labellings	>labelling	37662
+labellings	>labelling	17997
 labials	>labial	41163
 labors	>labor	1123
 laboratories	>laboratory	3132
 laborers	>laborer	6939
-labours	>labour	16348
-labourers	>labourer	32892
+labours	>labour	1123
+labourers	>labourer	6939
 labradors	>labrador	15572
 laburnums	>laburnum	34368
 labyrinths	>labyrinth	11521
@@ -74730,7 +74730,7 @@ leftovers	>leftover	9769
 lefties	>lefty	14835
 legs	>leg	856
 legacies	>legacy	3189
-legalising	>legalise	21864
+legalising	>legalise	10758
 legalities	>legality	13905
 legalizing	>legalize	10758
 legalizes	>legalize	10758
@@ -74757,9 +74757,9 @@ legits	>legit	48010
 legitimated	>legitimate	3195
 legitimates	>legitimate	3195
 legitimations	>legitimation	24459
-legitimises	>legitimise	22200
-legitimised	>legitimise	22200
-legitimising	>legitimise	22200
+legitimises	>legitimise	11516
+legitimised	>legitimise	11516
+legitimising	>legitimise	11516
 legitimizes	>legitimize	11516
 legos	>lego	24575
 legumes	>legume	16783
@@ -74852,9 +74852,9 @@ libelled	>libel	15335
 libels	>libel	15335
 libelling	>libel	15335
 liberals	>liberal	1993
-liberalisations	>liberalisation	16871
-liberalised	>liberalise	25979
-liberalises	>liberalise	25979
+liberalisations	>liberalisation	8845
+liberalised	>liberalise	16375
+liberalises	>liberalise	16375
 liberalizes	>liberalize	16375
 liberates	>liberate	7492
 liberationists	>liberationist	48259
@@ -74867,12 +74867,12 @@ liberties	>liberty	3835
 libidos	>libido	17995
 librarians	>librarian	7502
 librations	>libration	39695
-libres	>libre	46553
+libres	>libre	44756
 librettists	>librettist	32753
 librettos	>libretto	22650
 libyans	>libyan	16500
-licences	>licence	29631
-licenced	>licence	29631
+licences	>licence	2872
+licenced	>licence	2872
 licencees	>licencee	46154
 licenses	>license	2872
 licensees	>licensee	23069
@@ -75073,7 +75073,7 @@ liveries	>livery	22338
 liveseys	>livesey	30176
 livings	>living	1329
 living-rooms	>living-room	99999
-livres	>livre	38311
+livres	>livre	4667
 lizards	>lizard	7802
 lizzies	>lizzy	18000
 llamas	>llama	18027
@@ -75107,9 +75107,9 @@ lobsters	>lobster	6212
 lobules	>lobule	44828
 locals	>local	423
 locales	>locale	9800
-localisations	>localisation	29404
-localising	>localise	23827
-localises	>localise	23827
+localisations	>localisation	21883
+localising	>localise	18618
+localises	>localise	18618
 localities	>locality	11068
 localizing	>localize	18618
 localizes	>localize	18618
@@ -75354,7 +75354,7 @@ lushest	>lush	6765
 lusts	>lust	7684
 lusting	>lust	7684
 lusted	>lust	7684
-lustres	>lustre	33640
+lustres	>lustre	15444
 lustier	>lusty	19459
 lutes	>lute	23381
 luthers	>luther	14916
@@ -75440,9 +75440,9 @@ magmas	>magma	19802
 magnates	>magnate	16243
 magnesiums	>magnesium	12167
 magnets	>magnet	6272
-magnetised	>magnetise	43173
-magnetises	>magnetise	43173
-magnetising	>magnetise	43173
+magnetised	>magnetise	31529
+magnetises	>magnetise	31529
+magnetising	>magnetise	31529
 magnetites	>magnetite	36719
 magnetizations	>magnetization	31705
 magnetizing	>magnetize	31529
@@ -75680,7 +75680,7 @@ margarines	>margarine	10482
 margaritas	>margarita	15897
 margins	>margin	3308
 marginals	>marginal	6094
-marginalises	>marginalise	22780
+marginalises	>marginalise	10985
 marginalizing	>marginalize	10985
 marginalizes	>marginalize	10985
 marguerites	>marguerite	42553
@@ -75812,9 +75812,9 @@ matchings	>matching	6593
 matchmakers	>matchmaker	21603
 matchsticks	>matchstick	24329
 maters	>mater	13387
-materialised	>materialise	11429
-materialises	>materialise	11429
-materialising	>materialise	11429
+materialised	>materialise	8408
+materialises	>materialise	8408
+materialising	>materialise	8408
 materialists	>materialist	20680
 materialities	>materiality	20673
 materialized	>materialize	8408
@@ -75858,9 +75858,9 @@ mavericks	>maverick	12248
 maws	>maw	20963
 maxims	>maxim	15719
 maximalists	>maximalist	38322
-maximising	>maximise	7248
-maximised	>maximise	7248
-maximises	>maximise	7248
+maximising	>maximise	5895
+maximised	>maximise	5895
+maximises	>maximise	5895
 maximizing	>maximize	5895
 maximizes	>maximize	5895
 maximized	>maximize	5895
@@ -75996,9 +75996,9 @@ memorials	>memorial	4564
 memorialized	>memorialize	17233
 memorializing	>memorialize	17233
 memorializes	>memorialize	17233
-memorised	>memorise	18986
-memorising	>memorise	18986
-memorises	>memorise	18986
+memorised	>memorise	8276
+memorising	>memorise	8276
+memorises	>memorise	8276
 memorizing	>memorize	8276
 memorizes	>memorize	8276
 memories	>memory	891
@@ -76081,8 +76081,8 @@ messiahs	>messiah	19660
 messier	>messy	6651
 mestizos	>mestizo	19416
 mets	>met	10641
-metabolised	>metabolise	41112
-metabolising	>metabolise	41112
+metabolised	>metabolise	20429
+metabolising	>metabolise	20429
 metabolisms	>metabolism	9561
 metabolites	>metabolite	25912
 metabolized	>metabolize	20429
@@ -76259,7 +76259,7 @@ millets	>millet	17910
 millibars	>millibar	41317
 milligans	>milligan	24186
 milligrams	>milligram	26596
-millilitres	>millilitre	35763
+millilitres	>millilitre	27900
 millimetres	>millimetre	9848
 milliners	>milliner	33021
 millings	>milling	16391
@@ -76312,9 +76312,9 @@ minicars	>minicar	46320
 minicomputers	>minicomputer	29940
 minims	>minim	46046
 minimalists	>minimalist	15591
-minimising	>minimise	5827
-minimised	>minimise	5827
-minimises	>minimise	5827
+minimising	>minimise	3941
+minimised	>minimise	3941
+minimises	>minimise	3941
 minimizing	>minimize	3941
 minimizes	>minimize	3941
 minima	>minimum	3633
@@ -76367,7 +76367,7 @@ misappropriates	>misappropriate	32767
 misappropriations	>misappropriation	31946
 misbehaved	>misbehave	17441
 misbehaves	>misbehave	17441
-misbehaviours	>misbehaviour	20844
+misbehaviours	>misbehaviour	16895
 miscalculated	>miscalculate	21305
 miscalculating	>miscalculate	21305
 miscalculates	>miscalculate	21305
@@ -76397,7 +76397,7 @@ miscues	>miscue	28980
 miscued	>miscue	28980
 misdeeds	>misdeed	17551
 misdemeanors	>misdemeanor	10750
-misdemeanours	>misdemeanour	14645
+misdemeanours	>misdemeanour	10750
 misdescribes	>misdescribe	48772
 misdescribed	>misdescribe	48772
 misdirects	>misdirect	25645
@@ -76428,7 +76428,7 @@ misinterpreting	>misinterpret	14400
 misinterpretations	>misinterpretation	20698
 misjudging	>misjudge	18197
 misjudges	>misjudge	18197
-misjudgements	>misjudgement	33323
+misjudgements	>misjudgement	24189
 misjudgments	>misjudgment	24189
 mislaid	>mislay	33589
 mislaying	>mislay	33589
@@ -76512,8 +76512,8 @@ mitched	>mitch	10992
 mites	>mite	12112
 mitigated	>mitigate	8991
 mitigates	>mitigate	8991
-mitres	>mitre	33454
-mitreing	>mitre	33454
+mitres	>mitre	26511
+mitreing	>mitre	26511
 mitts	>mitt	16039
 mittens	>mitten	16533
 mixes	>mix	1759
@@ -76532,10 +76532,10 @@ moats	>moat	16816
 mobs	>mob	5707
 mobbing	>mob	5707
 mobiles	>mobile	4686
-mobilisations	>mobilisation	21681
-mobilised	>mobilise	12386
-mobilising	>mobilise	12386
-mobilises	>mobilise	12386
+mobilisations	>mobilisation	10031
+mobilised	>mobilise	6235
+mobilising	>mobilise	6235
+mobilises	>mobilise	6235
 mobilities	>mobility	5701
 mobilizations	>mobilization	10031
 mobilizes	>mobilize	6235
@@ -76553,7 +76553,7 @@ modalities	>modality	12761
 modes	>mode	2793
 models	>model	504
 modelled	>model	504
-modellers	>modeller	27287
+modellers	>modeller	25499
 modems	>modem	5518
 moderates	>moderate	3264
 moderated	>moderate	3264
@@ -76561,9 +76561,9 @@ moderations	>moderation	10954
 moderators	>moderator	12436
 moderns	>modern	1046
 modernes	>moderne	43449
-modernisations	>modernisation	10434
-modernises	>modernise	12559
-modernisings	>modernising	37813
+modernisations	>modernisation	8383
+modernises	>modernise	10368
+modernisings	>modernising	30996
 modernisms	>modernism	10170
 modernists	>modernist	9599
 modernities	>modernity	8291
@@ -76591,9 +76591,9 @@ moires	>moire	32733
 moister	>moist	6541
 moistening	>moisten	15144
 moistens	>moisten	15144
-moisturises	>moisturise	45465
-moisturised	>moisturise	45465
-moisturisers	>moisturiser	27021
+moisturises	>moisturise	25232
+moisturised	>moisturise	25232
+moisturisers	>moisturiser	15317
 moisturized	>moisturize	25232
 moisturizes	>moisturize	25232
 moisturizers	>moisturizer	15317
@@ -76675,9 +76675,9 @@ monologuing	>monologue	10344
 monomers	>monomer	38833
 monoplanes	>monoplane	42877
 monopoles	>monopole	37695
-monopolised	>monopolise	19820
-monopolising	>monopolise	19820
-monopolises	>monopolise	19820
+monopolised	>monopolise	17391
+monopolising	>monopolise	17391
+monopolises	>monopolise	17391
 monopolists	>monopolist	27498
 monopolizes	>monopolize	17391
 monopolizing	>monopolize	17391
@@ -76744,9 +76744,9 @@ mors	>mor	28073
 moraines	>moraine	29572
 morals	>moral	1459
 morales	>morale	7507
-moralising	>moralise	36412
-moralises	>moralise	36412
-moralised	>moralise	36412
+moralising	>moralise	26962
+moralises	>moralise	26962
+moralised	>moralise	26962
 moralisms	>moralism	27204
 moralists	>moralist	21627
 moralities	>morality	5115
@@ -76880,7 +76880,7 @@ mourned	>mourn	6768
 mourns	>mourn	6768
 mournes	>mourne	29835
 mourners	>mourner	12726
-mournings	>mourning	9222
+mournings	>mourning	357
 mice	>mouse	3305
 mousing	>mouse	3305
 moused	>mouse	3305
@@ -77169,7 +77169,7 @@ nating	>nate	30764
 nations	>nation	412
 nationals	>national	231
 nationalisations	>nationalisation	13111
-nationalising	>nationalise	23352
+nationalising	>nationalise	18687
 nationalisms	>nationalism	5625
 nationalists	>nationalist	7163
 nationalizations	>nationalization	19410
@@ -77181,8 +77181,8 @@ nattering	>natter	35002
 nattered	>natter	35002
 natters	>natter	35002
 nattier	>natty	30403
-naturalising	>naturalise	35258
-naturalises	>naturalise	35258
+naturalising	>naturalise	24356
+naturalises	>naturalise	24356
 naturalists	>naturalist	10840
 naturalizations	>naturalization	17034
 naturalizes	>naturalize	24356
@@ -77275,9 +77275,9 @@ neighs	>neigh	34014
 neighbors	>neighbor	1424
 neighbored	>neighbor	1424
 neighborhoods	>neighborhood	1134
-neighbours	>neighbour	1847
-neighboured	>neighbour	1847
-neighbourhoods	>neighbourhood	25261
+neighbours	>neighbour	1424
+neighboured	>neighbour	1424
+neighbourhoods	>neighbourhood	1134
 nellies	>nelly	28752
 nematodes	>nematode	20211
 neos	>neo	38966
@@ -77327,8 +77327,8 @@ neurotransmitters	>neurotransmitter	17712
 neuters	>neuter	25438
 neutrals	>neutral	4223
 neutralisations	>neutralisation	18132
-neutralising	>neutralise	14998
-neutralises	>neutralise	14998
+neutralising	>neutralise	10512
+neutralises	>neutralise	10512
 neutralizations	>neutralization	30466
 neutralizes	>neutralize	10512
 neutrinos	>neutrino	11328
@@ -77504,9 +77504,9 @@ noosing	>noose	14639
 nordics	>nordic	14742
 norms	>norm	3387
 normals	>normal	1217
-normalised	>normalise	24769
-normalising	>normalise	24769
-normalises	>normalise	24769
+normalised	>normalise	13528
+normalising	>normalise	13528
+normalises	>normalise	13528
 normalities	>normality	18894
 normalizing	>normalize	13528
 normalizes	>normalize	13528
@@ -77766,7 +77766,7 @@ odeons	>odeon	26248
 odometers	>odometer	24399
 odors	>odor	5311
 odorants	>odorant	43197
-odours	>odour	6254
+odours	>odour	5311
 odysseys	>odyssey	14698
 oes	>oe	30522
 oemed	>oem	11047
@@ -77777,7 +77777,7 @@ offed	>off	205
 offs	>off	205
 offals	>offal	32606
 offcuts	>offcut	35987
-offences	>offence	22003
+offences	>offence	2828
 offends	>offend	5207
 offenders	>offender	4722
 offenses	>offense	2828
@@ -77918,9 +77918,9 @@ opts	>opt	4704
 opt-outs	>opt-out	99999
 opticals	>optical	5497
 opticians	>optician	29296
-optimisations	>optimisation	26615
-optimising	>optimise	15792
-optimises	>optimise	15792
+optimisations	>optimisation	16923
+optimising	>optimise	11612
+optimises	>optimise	11612
 optimists	>optimist	11811
 optimizes	>optimize	11612
 optoelectronics	>optoelectronic	39805
@@ -77973,9 +77973,9 @@ orfes	>orfe	31508
 organs	>organ	3394
 organelles	>organelle	34121
 organics	>organic	3070
-organisations	>organisation	751
-organises	>organise	1672
-organisers	>organiser	46049
+organisations	>organisation	595
+organises	>organise	1643
+organisers	>organiser	5109
 organisms	>organism	4375
 organists	>organist	20945
 organizations	>organization	595
@@ -78034,9 +78034,9 @@ ossuaries	>ossuary	34725
 osteopaths	>osteopath	40842
 ostinatos	>ostinato	31410
 ostlers	>ostler	38330
-ostracised	>ostracise	33831
-ostracising	>ostracise	33831
-ostracises	>ostracise	33831
+ostracised	>ostracise	18362
+ostracising	>ostracise	18362
+ostracises	>ostracise	18362
 ostracizing	>ostracize	18362
 ostracizes	>ostracize	18362
 ostriches	>ostrich	18490
@@ -78252,9 +78252,9 @@ overdues	>overdue	10973
 overeats	>overeat	17831
 overate	>overeat	17831
 overeaten	>overeat	17831
-overemphasised	>overemphasise	35984
-overemphasises	>overemphasise	35984
-overemphasising	>overemphasise	35984
+overemphasised	>overemphasise	20414
+overemphasises	>overemphasise	20414
+overemphasising	>overemphasise	20414
 overemphasized	>overemphasize	20414
 overemphasizing	>overemphasize	20414
 overemphasizes	>overemphasize	20414
@@ -78443,8 +78443,8 @@ oxcarts	>oxcart	43107
 oxidants	>oxidant	35610
 oxidations	>oxidation	18886
 oxides	>oxide	9787
-oxidising	>oxidise	28095
-oxidises	>oxidise	28095
+oxidising	>oxidise	21890
+oxidises	>oxidise	21890
 oxidizes	>oxidize	21890
 oxleys	>oxley	39941
 oxos	>oxo	40783
@@ -78603,7 +78603,7 @@ panes	>pane	10912
 panegyrics	>panegyric	39590
 panels	>panel	1607
 panelists	>panelist	12291
-panellings	>panelling	41805
+panellings	>panelling	16574
 panellists	>panellist	36633
 pangs	>pang	14395
 pangas	>panga	37628
@@ -78686,7 +78686,7 @@ paralleling	>parallel	5840
 parallelled	>parallel	5840
 parallelisms	>parallelism	22679
 parallelograms	>parallelogram	34111
-paralyses	>paralyse	9462
+paralyses	>paralyse	7146
 paralyzes	>paralyze	7146
 paramedicals	>paramedical	36208
 parameters	>parameter	5398
@@ -78750,7 +78750,7 @@ parleys	>parley	33587
 parliaments	>parliament	5169
 parliamentarians	>parliamentarian	21097
 parlors	>parlor	6423
-parlours	>parlour	7817
+parlours	>parlour	6423
 parlourmaids	>parlourmaid	43910
 parmas	>parma	17605
 parmesans	>parmesan	12650
@@ -79024,9 +79024,9 @@ pelts	>pelt	15181
 pelvises	>pelvis	13634
 pens	>pen	3583
 penning	>pen	3583
-penalised	>penalise	12032
-penalising	>penalise	12032
-penalises	>penalise	12032
+penalised	>penalise	11309
+penalising	>penalise	11309
+penalises	>penalise	11309
 penalizes	>penalize	11309
 penalizing	>penalize	11309
 penalties	>penalty	2680
@@ -79189,8 +79189,8 @@ persists	>persist	4351
 persons	>person	345
 personas	>persona	7526
 personages	>personage	19862
-personalising	>personalise	33565
-personalises	>personalise	33565
+personalising	>personalise	13434
+personalises	>personalise	13434
 personalities	>personality	2076
 personalizing	>personalize	13434
 personalizes	>personalize	13434
@@ -79311,9 +79311,9 @@ philodendrons	>philodendron	34567
 philologists	>philologist	32271
 philosophes	>philosophe	36450
 philosophers	>philosopher	5141
-philosophising	>philosophise	41466
-philosophised	>philosophise	41466
-philosophises	>philosophise	41466
+philosophising	>philosophise	27347
+philosophised	>philosophise	27347
+philosophises	>philosophise	27347
 philosophizes	>philosophize	27347
 philosophized	>philosophize	27347
 philosophies	>philosophy	2252
@@ -79595,8 +79595,8 @@ placentas	>placenta	19963
 placentals	>placental	30134
 placers	>placer	28730
 plages	>plage	46763
-plagiarising	>plagiarise	46362
-plagiarised	>plagiarise	46362
+plagiarising	>plagiarise	25035
+plagiarised	>plagiarise	25035
 plagiarisms	>plagiarism	18346
 plagiarists	>plagiarist	36445
 plagiarizing	>plagiarize	25035
@@ -79827,9 +79827,9 @@ pokers	>poker	8134
 pokings	>poking	43438
 pols	>pol	19997
 polars	>polar	6795
-polarisations	>polarisation	21111
-polarising	>polarise	22856
-polarises	>polarise	22856
+polarisations	>polarisation	12692
+polarising	>polarise	12148
+polarises	>polarise	12148
 polarities	>polarity	18404
 polarizations	>polarization	12692
 polarizes	>polarize	12148
@@ -79856,7 +79856,7 @@ politest	>polite	5492
 politer	>polite	5492
 politenesses	>politeness	16740
 politicians	>politician	1783
-politicising	>politicise	32910
+politicising	>politicise	13302
 politicizations	>politicization	17407
 politicizes	>politicize	13302
 politicos	>politico	19689
@@ -79971,9 +79971,9 @@ poppies	>poppy	12051
 poppiest	>poppy	12051
 popsicles	>popsicle	22105
 populars	>popular	924
-popularisations	>popularisation	44573
-popularised	>popularise	20270
-popularising	>popularise	20270
+popularisations	>popularisation	31164
+popularised	>popularise	13414
+popularising	>popularise	13414
 popularizations	>popularization	31164
 popularizing	>popularize	13414
 popularizes	>popularize	13414
@@ -80379,7 +80379,7 @@ presumptions	>presumption	9906
 presupposes	>presuppose	14031
 presupposing	>presuppose	14031
 presuppositions	>presupposition	20621
-pretences	>pretence	37692
+pretences	>pretence	11459
 pretends	>pretend	2905
 pretenders	>pretender	21892
 pretenses	>pretense	11459
@@ -80459,14 +80459,14 @@ printmakers	>printmaker	25862
 printouts	>printout	14163
 prions	>prion	28183
 priors	>prior	2856
-prioritising	>prioritise	23304
-prioritises	>prioritise	23304
+prioritising	>prioritise	13446
+prioritises	>prioritise	13446
 prioritizing	>prioritize	13446
 prioritizes	>prioritize	13446
 priories	>priory	29789
-prised	>prise	43121
-prising	>prise	43121
-prises	>prise	43121
+prised	>prise	3686
+prising	>prise	3686
+prises	>prise	3686
 prisms	>prism	13056
 prisons	>prison	1282
 prisoners	>prisoner	2419
@@ -80699,9 +80699,9 @@ prosecuted	>prosecute	5089
 prosecutes	>prosecute	5089
 prosecutions	>prosecution	3605
 prosecutors	>prosecutor	2124
-proselytising	>proselytise	46234
-proselytises	>proselytise	46234
-proselytised	>proselytise	46234
+proselytising	>proselytise	19449
+proselytises	>proselytise	19449
+proselytised	>proselytise	19449
 proselytized	>proselytize	19449
 proselytizes	>proselytize	19449
 proselytizers	>proselytizer	34568
@@ -80834,8 +80834,8 @@ pubs	>pub	7430
 pubes	>pube	49653
 publicans	>publican	37870
 publications	>publication	2459
-publicising	>publicise	10043
-publicises	>publicise	10043
+publicising	>publicise	9776
+publicises	>publicise	9776
 publicists	>publicist	11405
 publicizing	>publicize	9776
 publicizes	>publicize	9776
@@ -80884,8 +80884,8 @@ pulsates	>pulsate	19837
 pulsations	>pulsation	27303
 pulses	>pulse	4331
 pulsings	>pulsing	25407
-pulverises	>pulverise	36565
-pulverising	>pulverise	36565
+pulverises	>pulverise	20292
+pulverising	>pulverise	20292
 pulverizing	>pulverize	20292
 pulverizes	>pulverize	20292
 pumas	>puma	22654
@@ -81402,8 +81402,8 @@ ratios	>ratio	3088
 rations	>ration	11504
 rationales	>rationale	6049
 rationalisations	>rationalisation	12215
-rationalising	>rationalise	13827
-rationalises	>rationalise	13827
+rationalising	>rationalise	11922
+rationalises	>rationalise	11922
 rationalists	>rationalist	23121
 rationalities	>rationality	11259
 rationalizations	>rationalization	16414
@@ -81502,9 +81502,9 @@ realigning	>realign	19555
 realigned	>realign	19555
 realigns	>realign	19555
 realignments	>realignment	15855
-realisations	>realisation	7016
-realising	>realise	1018
-realises	>realise	1018
+realisations	>realisation	5579
+realising	>realise	616
+realises	>realise	616
 realisms	>realism	7175
 realists	>realist	9945
 realities	>reality	1032
@@ -81686,8 +81686,8 @@ reclines	>recline	15819
 recluses	>recluse	21060
 recoded	>recode	28587
 recoding	>recode	28587
-recognising	>recognise	1077
-recognises	>recognise	1077
+recognising	>recognise	779
+recognises	>recognise	779
 recognitions	>recognition	2441
 recognizances	>recognizance	32588
 recognizing	>recognize	779
@@ -81738,9 +81738,9 @@ reconnects	>reconnect	13425
 reconnoitering	>reconnoiter	33663
 reconnoitered	>reconnoiter	33663
 reconnoiters	>reconnoiter	33663
-reconnoitring	>reconnoitre	34243
-reconnoitred	>reconnoitre	34243
-reconnoitres	>reconnoitre	34243
+reconnoitring	>reconnoitre	33663
+reconnoitred	>reconnoitre	33663
+reconnoitres	>reconnoitre	33663
 reconquered	>reconquer	37085
 reconquering	>reconquer	37085
 reconquers	>reconquer	37085
@@ -82051,9 +82051,9 @@ regrows	>regrow	30447
 regrown	>regrow	30447
 regrew	>regrow	30447
 regulars	>regular	1370
-regularised	>regularise	34933
-regularising	>regularise	34933
-regularises	>regularise	34933
+regularised	>regularise	29422
+regularising	>regularise	29422
+regularises	>regularise	29422
 regularities	>regularity	12202
 regularizations	>regularization	37553
 regularizing	>regularize	29422
@@ -82334,8 +82334,8 @@ reopenings	>reopening	22362
 reordered	>reorder	21748
 reorders	>reorder	21748
 reorganisations	>reorganisation	7348
-reorganising	>reorganise	11984
-reorganises	>reorganise	11984
+reorganising	>reorganise	10863
+reorganises	>reorganise	10863
 reorganizations	>reorganization	10427
 reorganizing	>reorganize	10863
 reorganizes	>reorganize	10863
@@ -82775,7 +82775,7 @@ revelled	>revel	9865
 revelling	>revel	9865
 revels	>revel	9865
 revelations	>revelation	4184
-revellers	>reveller	45309
+revellers	>reveller	18580
 revelries	>revelry	22907
 revenants	>revenant	42439
 revenged	>revenge	5280
@@ -82813,7 +82813,7 @@ revisions	>revision	5994
 revisionists	>revisionist	13827
 revisiting	>revisit	7933
 revisits	>revisit	7933
-revitalises	>revitalise	15435
+revitalises	>revitalise	10590
 revitalizes	>revitalize	10590
 revivals	>revival	5417
 revivalists	>revivalist	29841
@@ -82827,9 +82827,9 @@ revokes	>revoke	12572
 revolts	>revolt	8955
 revolutions	>revolution	2753
 revolutionaries	>revolutionary	4014
-revolutionised	>revolutionise	14836
-revolutionising	>revolutionise	14836
-revolutionises	>revolutionise	14836
+revolutionised	>revolutionise	11024
+revolutionising	>revolutionise	11024
+revolutionises	>revolutionise	11024
 revolutionizing	>revolutionize	11024
 revolutionizes	>revolutionize	11024
 revolves	>revolve	7394
@@ -83082,8 +83082,8 @@ romancing	>romance	4016
 romanced	>romance	4016
 romanians	>romanian	13486
 romantics	>romantic	3135
-romanticising	>romanticise	37743
-romanticises	>romanticise	37743
+romanticising	>romanticise	17903
+romanticises	>romanticise	17903
 romanticists	>romanticist	43698
 romanticizes	>romanticize	17903
 romanticizing	>romanticize	17903
@@ -83336,7 +83336,7 @@ sabotaged	>sabotage	11586
 sabotaging	>sabotage	11586
 sabotages	>sabotage	11586
 saboteurs	>saboteur	24897
-sabres	>sabre	27303
+sabres	>sabre	15747
 sacs	>sac	17836
 saccharines	>saccharine	31086
 sachets	>sachet	28644
@@ -83491,7 +83491,7 @@ sandier	>sandy	6261
 saner	>sane	9556
 sanest	>sane	9556
 sangers	>sanger	48086
-sanitises	>sanitise	41535
+sanitises	>sanitise	19369
 sanitizes	>sanitize	19369
 sanitizers	>sanitizer	31835
 sankeys	>sankey	27400
@@ -83533,9 +83533,9 @@ satiating	>satiate	29496
 satieties	>satiety	31498
 satins	>satin	9368
 satires	>satire	10491
-satirises	>satirise	41778
-satirised	>satirise	41778
-satirising	>satirise	41778
+satirises	>satirise	21669
+satirised	>satirise	21669
+satirising	>satirise	21669
 satirists	>satirist	23377
 satirized	>satirize	21669
 satirizes	>satirize	21669
@@ -83574,15 +83574,15 @@ savannahs	>savannah	23227
 savants	>savant	21472
 saves	>save	735
 savers	>saver	15278
-saviours	>saviour	11213
+saviours	>saviour	9795
 savoring	>savor	8306
 savored	>savor	8306
 savors	>savor	8306
 savories	>savory	15133
-savouring	>savour	40287
-savoured	>savour	40287
-savours	>savour	40287
-savouries	>savoury	18810
+savouring	>savour	8306
+savoured	>savour	8306
+savours	>savour	8306
+savouries	>savoury	15133
 savoys	>savoy	36575
 savviest	>savvy	9659
 savvying	>savvy	9659
@@ -83631,8 +83631,8 @@ scampering	>scamper	14986
 scampers	>scamper	14986
 scans	>scan	4031
 scandals	>scandal	3052
-scandalising	>scandalise	35334
-scandalises	>scandalise	35334
+scandalising	>scandalise	22597
+scandalises	>scandalise	22597
 scandalizing	>scandalize	22597
 scandalizes	>scandalize	22597
 scandinavians	>scandinavian	13917
@@ -83691,7 +83691,7 @@ scents	>scent	4460
 scenting	>scent	4460
 sceptics	>sceptic	45147
 scepticisms	>scepticism	38464
-sceptres	>sceptre	41872
+sceptres	>sceptre	26742
 schs	>sch	30706
 schaffers	>schaffer	41445
 scheds	>sched	18253
@@ -83787,11 +83787,11 @@ scotomas	>scotoma	46932
 scotties	>scotty	30546
 scoundrels	>scoundrel	18427
 scours	>scour	9501
-scourers	>scourer	48322
+scourers	>scourer	9855
 scourges	>scourge	14709
 scourged	>scourge	14709
 scourging	>scourge	14709
-scourings	>scouring	30171
+scourings	>scouring	6707
 scousers	>scouser	42596
 scouts	>scout	7109
 scouted	>scout	7109
@@ -83894,9 +83894,9 @@ scrupled	>scruple	23324
 scrupling	>scruple	23324
 scrutineers	>scrutineer	40071
 scrutineering	>scrutineer	40071
-scrutinised	>scrutinise	11363
-scrutinising	>scrutinise	11363
-scrutinises	>scrutinise	11363
+scrutinised	>scrutinise	7785
+scrutinising	>scrutinise	7785
+scrutinises	>scrutinise	7785
 scrutinizing	>scrutinize	7785
 scrutinizes	>scrutinize	7785
 scrutinies	>scrutiny	4964
@@ -84122,8 +84122,8 @@ sensations	>sensation	4378
 senses	>sense	407
 sensed	>sense	407
 sensibilities	>sensibility	6698
-sensitising	>sensitise	34746
-sensitises	>sensitise	34746
+sensitising	>sensitise	19314
+sensitises	>sensitise	19314
 sensitives	>sensitive	2506
 sensitivities	>sensitivity	4452
 sensitizing	>sensitize	19314
@@ -84132,8 +84132,8 @@ sensors	>sensor	4935
 sensualities	>sensuality	17015
 sentencers	>sentencer	31040
 sentiments	>sentiment	4051
-sentimentalised	>sentimentalise	48734
-sentimentalising	>sentimentalise	48734
+sentimentalised	>sentimentalise	35690
+sentimentalising	>sentimentalise	35690
 sentimentalists	>sentimentalist	32722
 sentimentalized	>sentimentalize	35690
 sentimentalizing	>sentimentalize	35690
@@ -84152,7 +84152,7 @@ sepias	>sepia	23610
 sepoys	>sepoy	44410
 septs	>sept	2625
 septuagenarians	>septuagenarian	35152
-sepulchres	>sepulchre	38129
+sepulchres	>sepulchre	33814
 sequels	>sequel	8892
 sequences	>sequence	3143
 sequencers	>sequencer	27666
@@ -84175,9 +84175,9 @@ serges	>serge	30485
 sergeants	>sergeant	6639
 serials	>serial	6852
 serialled	>serial	6852
-serialisations	>serialisation	43297
-serialised	>serialise	37795
-serialising	>serialise	37795
+serialisations	>serialisation	41312
+serialised	>serialise	32901
+serialising	>serialise	32901
 serializing	>serialize	32901
 serializes	>serialize	32901
 serifs	>serif	32014
@@ -85373,7 +85373,7 @@ sobers	>sober	7423
 sobriquets	>sobriquet	29557
 socs	>soc	26492
 sociabilities	>sociability	21715
-socialises	>socialise	15327
+socialises	>socialise	8348
 socialisms	>socialism	7238
 socialists	>socialist	5591
 socialites	>socialite	17802
@@ -85637,9 +85637,9 @@ spearheads	>spearhead	11058
 spearmen	>spearman	28018
 specs	>spec	12763
 specials	>special	520
-specialisations	>specialisation	12629
-specialising	>specialise	5113
-specialises	>specialise	5113
+specialisations	>specialisation	11978
+specialising	>specialise	4111
+specialises	>specialise	4111
 specialisms	>specialism	16397
 specialists	>specialist	2546
 specialities	>speciality	23907
@@ -85986,8 +85986,8 @@ squishes	>squish	19433
 ssaps	>ssap	30569
 stabs	>stab	5835
 stabbings	>stabbing	19551
-stabilises	>stabilise	11908
-stabilisers	>stabiliser	24200
+stabilises	>stabilise	5723
+stabilisers	>stabiliser	19773
 stabilities	>stability	2962
 stabilizes	>stabilize	5723
 stabilizers	>stabilizer	19773
@@ -86057,8 +86057,8 @@ stood	>stand	281
 stands	>stand	281
 stand-offs	>stand-off	99999
 stand-ups	>stand-up	99999
-standardising	>standardise	15673
-standardises	>standardise	15673
+standardising	>standardise	13182
+standardises	>standardise	13182
 standardizations	>standardization	15351
 standardizing	>standardize	13182
 standardizes	>standardize	13182
@@ -86204,10 +86204,10 @@ stereos	>stereo	6158
 stereopticons	>stereopticon	43138
 stereotypes	>stereotype	4936
 stereotypies	>stereotypy	46890
-sterilisations	>sterilisation	24487
-sterilising	>sterilise	20127
-sterilises	>sterilise	20127
-sterilisers	>steriliser	45677
+sterilisations	>sterilisation	15940
+sterilising	>sterilise	14878
+sterilises	>sterilise	14878
+sterilisers	>steriliser	41090
 sterilizations	>sterilization	15940
 sterilizing	>sterilize	14878
 sterilizes	>sterilize	14878
@@ -86246,8 +86246,8 @@ stiffeners	>stiffener	43040
 stiffnesses	>stiffness	11547
 stifles	>stifle	8265
 stigmas	>stigma	8507
-stigmatising	>stigmatise	33780
-stigmatises	>stigmatise	33780
+stigmatising	>stigmatise	16222
+stigmatises	>stigmatise	16222
 stigmatizes	>stigmatize	16222
 stiled	>stile	27139
 stilettos	>stiletto	18996
@@ -86656,8 +86656,8 @@ subsets	>subset	11933
 subsetted	>subset	11933
 subsides	>subside	8793
 subsidiaries	>subsidiary	7513
-subsidising	>subsidise	10176
-subsidises	>subsidise	10176
+subsidising	>subsidise	7246
+subsidises	>subsidise	7246
 subsidizes	>subsidize	7246
 subsidies	>subsidy	4252
 subsisting	>subsist	17205
@@ -86716,9 +86716,9 @@ successors	>successor	5433
 succoring	>succor	26768
 succored	>succor	26768
 succors	>succor	26768
-succoured	>succour	32973
-succours	>succour	32973
-succouring	>succour	32973
+succoured	>succour	26768
+succours	>succour	26768
+succouring	>succour	26768
 succulents	>succulent	16797
 succumbed	>succumb	7888
 succumbing	>succumb	7888
@@ -87177,19 +87177,19 @@ sylphs	>sylph	41806
 symbionts	>symbiont	31282
 symbols	>symbol	2340
 symbolics	>symbolic	4160
-symbolises	>symbolise	11633
-symbolised	>symbolise	11633
-symbolising	>symbolise	11633
+symbolises	>symbolise	6594
+symbolised	>symbolise	6594
+symbolising	>symbolise	6594
 symbolists	>symbolist	29784
 symbolized	>symbolize	6594
 symbolizes	>symbolize	6594
 symbolizing	>symbolize	6594
 symes	>syme	48891
 symmetries	>symmetry	10174
-sympathised	>sympathise	13717
-sympathises	>sympathise	13717
-sympathising	>sympathise	13717
-sympathisers	>sympathiser	20469
+sympathised	>sympathise	11121
+sympathises	>sympathise	11121
+sympathising	>sympathise	11121
+sympathisers	>sympathiser	14727
 sympathized	>sympathize	11121
 sympathizes	>sympathize	11121
 sympathizing	>sympathize	11121
@@ -87209,8 +87209,8 @@ syncs	>sync	13010
 synched	>synch	42812
 synchros	>synchro	44231
 synchronicities	>synchronicity	28091
-synchronising	>synchronise	21008
-synchronises	>synchronise	21008
+synchronising	>synchronise	15464
+synchronises	>synchronise	15464
 synchronizing	>synchronize	15464
 synchronizes	>synchronize	15464
 synchronies	>synchrony	28349
@@ -87230,9 +87230,9 @@ synopses	>synopsis	18889
 syntactics	>syntactic	24684
 synths	>synth	34914
 syntheses	>synthesis	8268
-synthesising	>synthesise	16356
-synthesises	>synthesise	16356
-synthesisers	>synthesiser	27153
+synthesising	>synthesise	10905
+synthesises	>synthesise	10905
+synthesisers	>synthesiser	16622
 synthesizing	>synthesize	10905
 synthesizes	>synthesize	10905
 synthesizers	>synthesizer	16622
@@ -87246,9 +87246,9 @@ syringed	>syringe	10644
 syringing	>syringe	10644
 syringes	>syringe	10644
 syrups	>syrup	6827
-systematised	>systematise	37788
-systematising	>systematise	37788
-systematises	>systematise	37788
+systematised	>systematise	27762
+systematising	>systematise	27762
+systematises	>systematise	27762
 systematizing	>systematize	27762
 systematizes	>systematize	27762
 systemics	>systemic	8194
@@ -87377,8 +87377,8 @@ tanneries	>tannery	31699
 tannins	>tannin	22455
 tannoys	>tannoy	24325
 tannoyed	>tannoy	24325
-tantalised	>tantalise	36160
-tantalises	>tantalise	36160
+tantalised	>tantalise	15919
+tantalises	>tantalise	15919
 tantalizes	>tantalize	15919
 tantalized	>tantalize	15919
 tantrums	>tantrum	12534
@@ -87530,7 +87530,7 @@ teenyboppers	>teenybopper	42386
 teepees	>teepee	28351
 teetered	>teeter	11462
 teeters	>teeter	11462
-teetotallers	>teetotaller	33159
+teetotallers	>teetotaller	33063
 teles	>tele	41382
 telecasting	>telecast	18741
 telecasts	>telecast	18741
@@ -87585,8 +87585,8 @@ templetons	>templeton	13460
 tempos	>tempo	9998
 temporalities	>temporality	23602
 temporaries	>temporary	3150
-temporised	>temporise	48490
-temporising	>temporise	48490
+temporised	>temporise	36279
+temporising	>temporise	36279
 temporizing	>temporize	36279
 temporized	>temporize	36279
 temporizes	>temporize	36279
@@ -87659,9 +87659,9 @@ terrines	>terrine	28754
 territorials	>territorial	6790
 territories	>territory	2179
 terrors	>terror	2732
-terrorised	>terrorise	20745
-terrorising	>terrorise	20745
-terrorises	>terrorise	20745
+terrorised	>terrorise	11381
+terrorising	>terrorise	11381
+terrorises	>terrorise	11381
 terrorists	>terrorist	2841
 terrorizing	>terrorize	11381
 terrorizes	>terrorize	11381
@@ -87726,8 +87726,8 @@ theologians	>theologian	6820
 theologies	>theology	3833
 theorems	>theorem	17159
 theoreticians	>theoretician	22785
-theorised	>theorise	22185
-theorises	>theorise	22185
+theorised	>theorise	10652
+theorises	>theorise	10652
 theorists	>theorist	6290
 theorizations	>theorization	34397
 theorizes	>theorize	10652
@@ -87923,7 +87923,7 @@ tims	>tim	2509
 timbales	>timbale	36792
 timbers	>timber	4896
 timberlands	>timberland	27611
-timbres	>timbre	18312
+timbres	>timbre	4896
 timebombs	>timebomb	42957
 timeframes	>timeframe	25472
 timekeepers	>timekeeper	31747
@@ -88406,7 +88406,7 @@ trashes	>trash	4408
 trashcans	>trashcan	30824
 trashings	>trashing	36153
 traumas	>trauma	4824
-traumatising	>traumatise	33311
+traumatising	>traumatise	15005
 traumatizes	>traumatize	15005
 traumatizing	>traumatize	15005
 travails	>travail	17612
@@ -88414,7 +88414,7 @@ travailing	>travail	17612
 travailed	>travail	17612
 travelled	>travel	1081
 travels	>travel	1081
-travellers	>traveller	20361
+travellers	>traveller	3795
 travelogues	>travelogue	25368
 traversals	>traversal	42769
 traversed	>traverse	9649
@@ -88513,8 +88513,8 @@ tricksters	>trickster	17721
 trickier	>tricky	6391
 trickiest	>tricky	6391
 tricolors	>tricolor	26833
-tricolours	>tricolour	35563
-tricoloured	>tricolour	35563
+tricolours	>tricolour	26833
+tricoloured	>tricolour	26833
 tricycles	>tricycle	21368
 tricyclics	>tricyclic	39968
 tridents	>trident	30507
@@ -88571,9 +88571,9 @@ triumphed	>triumph	4638
 triumphing	>triumph	4638
 triumphants	>triumphant	10088
 trivets	>trivet	39843
-trivialises	>trivialise	32714
-trivialising	>trivialise	32714
-trivialised	>trivialise	32714
+trivialises	>trivialise	17203
+trivialising	>trivialise	17203
+trivialised	>trivialise	17203
 trivialities	>triviality	27515
 trivialized	>trivialize	17203
 trivializing	>trivialize	17203
@@ -88710,7 +88710,7 @@ tumbles	>tumble	5472
 tumblers	>tumbler	17098
 tummies	>tummy	13953
 tumors	>tumor	4162
-tumours	>tumour	4248
+tumours	>tumour	4162
 tumults	>tumult	17862
 tuns	>tun	42292
 tunas	>tuna	5993
@@ -89158,7 +89158,7 @@ unpredictabilities	>unpredictability	17775
 unquotes	>unquote	48256
 unravelled	>unravel	8661
 unravels	>unravel	8661
-unravellings	>unravelling	35895
+unravellings	>unravelling	23439
 unrealities	>unreality	24037
 unreeling	>unreel	37448
 unreels	>unreel	37448
@@ -89265,7 +89265,7 @@ upturns	>upturn	23530
 upturning	>upturn	23530
 upwellings	>upwelling	30285
 uring	>ur	28950
-urbanising	>urbanise	39324
+urbanising	>urbanise	30564
 urbanites	>urbanite	24554
 urbanities	>urbanity	32128
 urbanizing	>urbanize	30564
@@ -89304,10 +89304,10 @@ usurps	>usurp	15488
 usurpations	>usurpation	26185
 usurpers	>usurper	30183
 uts	>ut	42733
-utilisations	>utilisation	15649
-utilised	>utilise	6670
-utilising	>utilise	6670
-utilises	>utilise	6670
+utilisations	>utilisation	9879
+utilised	>utilise	4264
+utilising	>utilise	4264
+utilises	>utilise	4264
 utilitarians	>utilitarian	12219
 utilities	>utility	2578
 utilizing	>utilize	4264
@@ -89357,7 +89357,7 @@ validations	>validation	10883
 valises	>valise	22696
 valiums	>valium	22894
 valleys	>valley	2793
-valours	>valour	20905
+valours	>valour	17697
 valuations	>valuation	10834
 values	>value	499
 valuers	>valuer	17343
@@ -89382,9 +89382,9 @@ vanquishing	>vanquish	24737
 vanquishes	>vanquish	24737
 vantages	>vantage	9005
 vapors	>vapor	8212
-vaporised	>vaporise	37780
-vaporises	>vaporise	37780
-vaporising	>vaporise	37780
+vaporised	>vaporise	17597
+vaporises	>vaporise	17597
+vaporising	>vaporise	17597
 vaporizes	>vaporize	17597
 vaporizing	>vaporize	17597
 vapours	>vapour	7949
@@ -89477,9 +89477,9 @@ verandas	>veranda	13474
 verandahs	>verandah	25168
 verbs	>verb	8951
 verbals	>verbal	4037
-verbalising	>verbalise	38795
-verbalised	>verbalise	38795
-verbalises	>verbalise	38795
+verbalising	>verbalise	20983
+verbalised	>verbalise	20983
+verbalises	>verbalise	20983
 verbalizing	>verbalize	20983
 verbalizes	>verbalize	20983
 verbenas	>verbena	28466
@@ -89559,8 +89559,8 @@ vicinities	>vicinity	9483
 vicissitudes	>vicissitude	21864
 vicked	>vick	43996
 victims	>victim	1063
-victimised	>victimise	24245
-victimising	>victimise	24245
+victimised	>victimise	10690
+victimising	>victimise	10690
 victimizations	>victimization	10460
 victimizing	>victimize	10690
 victimizes	>victimize	10690
@@ -89658,10 +89658,10 @@ visitations	>visitation	10409
 visitings	>visiting	5622
 visors	>visor	13899
 vistas	>vista	8658
-visualisations	>visualisation	26456
-visualised	>visualise	11385
-visualising	>visualise	11385
-visualises	>visualise	11385
+visualisations	>visualisation	13979
+visualised	>visualise	8673
+visualising	>visualise	8673
+visualises	>visualise	8673
 visualizations	>visualization	13979
 visualizing	>visualize	8673
 visualizes	>visualize	8673
@@ -89697,10 +89697,10 @@ vivos	>vivo	30162
 vixens	>vixen	22382
 viziers	>vizier	33802
 vocabularies	>vocabulary	5564
-vocalisations	>vocalisation	40893
-vocalising	>vocalise	38424
-vocalises	>vocalise	38424
-vocalised	>vocalise	38424
+vocalisations	>vocalisation	23975
+vocalising	>vocalise	26536
+vocalises	>vocalise	26536
+vocalised	>vocalise	26536
 vocalists	>vocalist	14681
 vocalizations	>vocalization	23975
 vocalizing	>vocalize	26536
@@ -89973,8 +89973,8 @@ watchtowers	>watchtower	25527
 watchwords	>watchword	25629
 water-clocks	>water-clock	99999
 waterbirds	>waterbird	41521
-watercolours	>watercolour	7379
-watercolourists	>watercolourist	45883
+watercolours	>watercolour	6101
+watercolourists	>watercolourist	28456
 watercourses	>watercourse	28245
 waterfalls	>waterfall	8091
 waterholes	>waterhole	36580
@@ -90499,9 +90499,9 @@ wolfed	>wolf	4150
 wolfing	>wolf	4150
 wolfs	>wolf	4150
 wolfhounds	>wolfhound	35666
-womanising	>womanise	46463
+womanising	>womanise	33853
 womanised	>womanise	46463
-womanisers	>womaniser	35019
+womanisers	>womaniser	24928
 wombs	>womb	9091
 wombed	>womb	9091
 wombats	>wombat	32338

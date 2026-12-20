@@ -8,6 +8,7 @@ import LookupSheet from './LookupSheet'
 import ReadAloudBar, { PAUSE_EVENT } from './ReadAloudBar'
 import TranslateSheet from './TranslateSheet'
 import QuizView from './QuizView'
+import ChapterPreview from './ChapterPreview'
 import { useWordMarks } from './useWordMarks'
 
 export interface LookupState {
@@ -44,7 +45,7 @@ export default function Reader({ bookId }: { bookId: number }) {
   const chapters = content?.chapters ?? []
   const current = chapter !== null ? chapters[chapter] : undefined
   const [aloud, setAloud] = useState(false)
-  const { hardCount } = useWordMarks(articleRef, current, settings)
+  const { hardCount, glosses, previewWords } = useWordMarks(articleRef, current, settings)
 
   // Scroll to the saved paragraph once the chapter is rendered.
   useLayoutEffect(() => {
@@ -209,7 +210,8 @@ export default function Reader({ bookId }: { bookId: number }) {
 
   const readerStyle = {
     fontSize: settings.fontSize,
-    lineHeight: settings.lineHeight,
+    // Glosses sit between the lines, so they need some minimum space.
+    lineHeight: settings.showGloss ? Math.max(2, settings.lineHeight) : settings.lineHeight,
   }
 
   return (
@@ -288,6 +290,10 @@ export default function Reader({ bookId }: { bookId: number }) {
               </div>
             </div>
             <div className="row">
+              <span>難字上方顯示中文</span>
+              <Toggle on={settings.showGloss} onChange={(v) => updateSettings({ showGloss: v })} />
+            </div>
+            <div className="row">
               <span>標示難字{settings.highlightHard && hardCount ? `（本章 ${hardCount} 個）` : ''}</span>
               <Toggle
                 on={settings.highlightHard}
@@ -321,11 +327,19 @@ export default function Reader({ bookId }: { bookId: number }) {
 
       <article ref={articleRef} className="reader-text" style={readerStyle} onClick={onArticleClick} lang="en">
         <h2 className="chapter-heading">{current.title}</h2>
+        {settings.showPreview && <ChapterPreview key={chapter} words={previewWords} bookTitle={book.title} />}
         {current.paragraphs.map((p, i) => (
           <p key={i} data-i={i}>
             {p}
           </p>
         ))}
+        <div className="gloss-layer" aria-hidden="true" lang="zh-Hant">
+          {glosses.map((g, i) => (
+            <span key={i} className="gloss" style={{ left: g.left, top: g.top }}>
+              {g.text}
+            </span>
+          ))}
+        </div>
         {settings.aiEnabled && current.paragraphs.join(' ').split(' ').length > 150 && (
           <button className="quiz-entry" onClick={() => setQuizOpen(true)}>
             🧠 讀完這章了？來做理解測驗

@@ -12,6 +12,10 @@ export interface Settings {
   vocabSize: number
   highlightHard: boolean
   highlightLearning: boolean
+  /** Show a short Chinese gloss above difficult words. */
+  showGloss: boolean
+  /** Show the pre-reading word list at the start of each chapter. */
+  showPreview: boolean
   /** Name of the chosen English voice ('' = automatic). */
   ttsVoice: string
   ttsRate: number
@@ -30,6 +34,8 @@ const DEFAULTS: Settings = {
   vocabSize: 5000,
   highlightHard: true,
   highlightLearning: true,
+  showGloss: true,
+  showPreview: true,
   ttsVoice: '',
   ttsRate: 0.9,
   shadowPause: 1.3,
