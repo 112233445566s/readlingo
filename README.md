@@ -17,6 +17,10 @@ A personal web app (PWA) for learning English by reading books.
 - Short Chinese glosses above difficult words (from the offline dictionary), once per word per paragraph.
 - Pre-reading list at the start of each chapter: its 15 most repeated difficult words, which can be added to the word list in one tap.
 
+**Voices**
+- Words play recordings by real people from [Wikimedia Commons](https://commons.wikimedia.org/), credited in the lookup sheet and cached after the first play.
+- Sentences can use the [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) voice model (Apache 2.0), which runs on the device. It is opt-in: a one-time 326 MB download, and it needs WebGPU. Without it, the system voice is used.
+
 **v3 features (AI, using your own Claude API key; off by default, turn on in Settings → AI 功能)**
 - AI explanation in the lookup sheet: what the word or phrase means in this sentence, with an example and a translation of the sentence. The note is saved to the word list.
 - Select three or more words, then tap "翻譯" to stream a Traditional Chinese translation.

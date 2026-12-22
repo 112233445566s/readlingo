@@ -5,6 +5,7 @@ import { VitePWA } from 'vite-plugin-pwa'
 // Served from https://<user>.github.io/readlingo/
 export default defineConfig({
   base: '/readlingo/',
+  worker: { format: 'es' },
   plugins: [
     react(),
     VitePWA({
@@ -28,8 +29,20 @@ export default defineConfig({
       workbox: {
         // The app shell is precached; dictionary shards are cached as they are used.
         globPatterns: ['**/*.{js,css,html,svg,png,ico}'],
-        globIgnores: ['dict/**'],
+        globIgnores: ['dict/**', 'assets/tts.worker-*'],
         runtimeCaching: [
+          {
+            // The natural voice's code: only fetched by people who switch it on.
+            urlPattern: ({ url }) =>
+              url.pathname.includes('/assets/tts.worker-') ||
+              url.href.startsWith('https://cdn.jsdelivr.net/npm/@huggingface/transformers@'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'natural-voice-code',
+              expiration: { maxEntries: 6 },
+              cacheableResponse: { statuses: [200] },
+            },
+          },
           {
             urlPattern: ({ url }) => url.pathname.includes('/dict/'),
             handler: 'CacheFirst',

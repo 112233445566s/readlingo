@@ -16,6 +16,8 @@ export interface Settings {
   showGloss: boolean
   /** Show the pre-reading word list at the start of each chapter. */
   showPreview: boolean
+  /** Play words with recordings by real people when there is one. */
+  humanWords: boolean
   /** Name of the chosen English voice ('' = automatic). */
   ttsVoice: string
   ttsRate: number
@@ -36,6 +38,7 @@ const DEFAULTS: Settings = {
   highlightLearning: true,
   showGloss: true,
   showPreview: true,
+  humanWords: true,
   ttsVoice: '',
   ttsRate: 0.9,
   shadowPause: 1.3,

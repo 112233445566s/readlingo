@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type RefObject } from 'react'
 import { splitSentences } from '../difficulty'
-import { canSpeak, englishVoices, speak, stopSpeaking } from '../speech'
+import { useNatural } from '../naturalVoice'
+import { canSpeak, englishVoices, prepareSpeech, speak, stopSpeaking } from '../speech'
 import { updateSettings, useSettings } from '../settings'
 
 type Status = 'idle' | 'playing' | 'waiting' | 'paused' | 'ended' | 'error'
@@ -26,6 +27,7 @@ export default function ReadAloudBar({
   onClose: () => void
 }) {
   const settings = useSettings()
+  const natural = useNatural()
   const [status, setStatus] = useState<Status>('idle')
   const [mode, setMode] = useState<'continuous' | 'shadow'>('continuous')
   const [waitMs, setWaitMs] = useState(0)
@@ -128,6 +130,9 @@ export default function ReadAloudBar({
       onStart: () => {
         started = true
         startedAt = Date.now()
+        const upcoming = next(p)
+        const text = upcoming && sentenceRange(upcoming)?.toString()
+        if (text && /[a-z0-9]/i.test(text)) prepareSpeech(text)
       },
       onError: () => {
         if (my !== token.current) return
@@ -201,6 +206,9 @@ export default function ReadAloudBar({
           <span>換你說 🎙️</span>
           <div className="shadow-timer" key={`${pos.current?.p}-${pos.current?.s}`} style={{ animationDuration: `${waitMs}ms` }} />
         </div>
+      )}
+      {status === 'playing' && natural.enabled && natural.status === 'loading' && (
+        <div className="shadow-prompt">正在準備自然語音…</div>
       )}
       {status === 'ended' && <div className="shadow-prompt">本章讀完了</div>}
       {status === 'error' && (

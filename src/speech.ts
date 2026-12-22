@@ -1,4 +1,6 @@
-// Text-to-speech via the browser's built-in speech synthesis.
+// Everything the app says out loud: recordings, the natural voice, or the system voice.
+import { getNatural, naturalClip } from './naturalVoice'
+import { findRecording, mayHaveRecording, type Recording } from './recordings'
 import { getSettings } from './settings'
 
 let voicesCache: SpeechSynthesisVoice[] = []
@@ -54,11 +56,95 @@ export interface SpeakOptions {
   onEnd?: () => void
   /** Speech failed (no voice, engine error). Not called when we cancel it ourselves. */
   onError?: () => void
+  /** A recording by a real person is being played. */
+  onRecording?: (r: Recording) => void
 }
 
-/** Speak text, cancelling anything already speaking. */
+const player = new Audio()
+/** Bumped by every speak/stop, so late results of an earlier request are ignored. */
+let session = 0
+
+/**
+ * Speak text, cancelling anything already speaking. Words use a recording by
+ * a real person if there is one; otherwise the natural voice if it is
+ * switched on; otherwise the system voice.
+ */
 export function speak(text: string, opts: SpeakOptions = {}) {
-  if (!canSpeak()) return
+  stopSpeaking()
+  const my = session
+  const rate = opts.rate ?? getSettings().ttsRate
+  const tryRecording = getSettings().humanWords && mayHaveRecording(text)
+  if (!tryRecording && !getNatural().enabled) {
+    speakWithSystem(text, rate, opts)
+    return
+  }
+  unlockAudio()
+  void (async () => {
+    if (tryRecording) {
+      const r = await findRecording(text).catch(() => null)
+      if (my !== session) return
+      if (r) {
+        const ok = await playUrl(r.url, my, opts)
+        if (my !== session) return
+        if (ok) {
+          opts.onRecording?.(r)
+          return
+        }
+      }
+    }
+    if (getNatural().enabled) {
+      const url = await naturalClip(text, rate).catch(() => null)
+      if (my !== session) return
+      if (url && (await playUrl(url, my, opts))) return
+      if (my !== session) return
+    }
+    speakWithSystem(text, rate, opts)
+  })()
+}
+
+/** Generate upcoming sentences ahead of time, so reading aloud has no gaps. */
+export function prepareSpeech(text: string) {
+  if (getNatural().enabled) naturalClip(text, getSettings().ttsRate).catch(() => {})
+}
+
+/** Play a clip. Resolves to false if it can't be played. */
+async function playUrl(url: string, my: number, opts: SpeakOptions): Promise<boolean> {
+  player.onended = () => {
+    if (my === session) opts.onEnd?.()
+  }
+  player.src = url
+  try {
+    await player.play()
+    if (my === session) opts.onStart?.()
+    return true
+  } catch {
+    player.onended = null
+    return false
+  }
+}
+
+let unlocked = false
+/**
+ * Phones only allow sound that starts from a tap. Ours may start a moment
+ * later (after a download), so use the tap to start silence on both engines.
+ */
+function unlockAudio() {
+  if (unlocked) return
+  unlocked = true
+  player.src = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA=='
+  player.play().catch(() => {})
+  if (canSpeak()) {
+    const silent = new SpeechSynthesisUtterance(' ')
+    silent.volume = 0
+    window.speechSynthesis.speak(silent)
+  }
+}
+
+function speakWithSystem(text: string, rate: number, opts: SpeakOptions) {
+  if (!canSpeak()) {
+    opts.onError?.()
+    return
+  }
   const synth = window.speechSynthesis
   synth.cancel()
   const u = new SpeechSynthesisUtterance(text)
@@ -69,7 +155,7 @@ export function speak(text: string, opts: SpeakOptions = {}) {
   } catch {
     // An unusable voice object must not break the app; fall back to the default voice.
   }
-  u.rate = opts.rate ?? getSettings().ttsRate
+  u.rate = rate
   if (opts.onStart) u.onstart = opts.onStart
   let failed = false
   u.onerror = (e) => {
@@ -87,5 +173,8 @@ export function speak(text: string, opts: SpeakOptions = {}) {
 }
 
 export function stopSpeaking() {
+  session++
+  player.onended = null
+  player.pause()
   if (canSpeak()) window.speechSynthesis.cancel()
 }

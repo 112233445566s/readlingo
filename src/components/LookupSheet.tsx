@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { Explanation } from '../ai'
 import { loadAi, useAiConfig } from '../aiConfig'
 import { normalize, type DictEntry } from '../dict'
+import type { Recording } from '../recordings'
 import { canSpeak, speak } from '../speech'
 import { useSettings } from '../settings'
 import { markKnown, saveAiNote } from '../words'
@@ -10,6 +11,7 @@ import type { LookupState } from './Reader'
 export default function LookupSheet({ state, onClose }: { state: LookupState; onClose: () => void }) {
   const [showEn, setShowEn] = useState(false)
   const [known, setKnown] = useState(false)
+  const [recording, setRecording] = useState<Recording | null>(null)
   const { aiEnabled } = useSettings()
   const { result, loading, surface } = state
   const entry = result?.entry
@@ -55,11 +57,17 @@ export default function LookupSheet({ state, onClose }: { state: LookupState; on
               {entry.phonetic && <div className="phonetic">/{entry.phonetic}/</div>}
             </div>
             {canSpeak() && (
-              <button className="speak-btn" onClick={() => speak(entry.word)} aria-label="發音">
+              <button className="speak-btn" onClick={() => speak(entry.word, { onRecording: setRecording })} aria-label="發音">
                 🔊
               </button>
             )}
           </div>
+
+          {recording && (
+            <a className="small muted recording-credit" href={recording.page} target="_blank" rel="noreferrer">
+              真人錄音：{recording.credit}（Wikimedia Commons）
+            </a>
+          )}
 
           <Definition entry={entry} />
           {entry.tags.length > 0 && <Tags tags={entry.tags} />}

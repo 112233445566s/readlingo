@@ -1320,3 +1320,9 @@ div.preview-toggle {
   padding: 6px 10px;
   font-size: 0.85rem;
 }
+
+.recording-credit {
+  display: inline-block;
+  margin-top: 6px;
+  text-decoration: underline;
+}
